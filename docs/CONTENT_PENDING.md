@@ -5,7 +5,7 @@ Nada nesta lista foi inferido como fato profissional novo. Texto atual é refer�
 | Etapa | Material necessário | Situação e cuidado |
 | --- | --- | --- |
 | 02 | Posicionamento confirmado no briefing da Etapa 02: sênior, 8+ anos web, sistemas financeiros, integrações bancárias/Pix, multi-tenant, APIs, segurança; C++/Rust, gráficos, engines e jogos como trabalho independente. | Redação aplicada no hero. Assinatura “Da interface ao hardware.” aprovada pelo proprietário (2026-12-07). **Ainda pendente:** confirmar se “Disponível para oportunidades” segue atual e que tipo de oportunidade buscar. |
-| 04 / 04.1 | 12 experiências conhecidas, de abril de 2019 a novembro de 2026, incluindo Nkey e dois vínculos distintos com a Cadmus. Cargos de Fidúcia, Caixa e RD confirmados na Etapa 04.1. | Aplicados cinco destaques e sete registros compactos. **Pendente:** responsabilidades e tecnologias da Nkey; confirmar existência e dados de possíveis experiências anteriores a abril de 2019. Não declarar histórico completo nem inferir justificativas para sobreposição de períodos. Validação de conteúdo ainda parcial. |
+| 04 / 04.1 | 12 experiências conhecidas, de abril de 2019 a novembro de 2026, incluindo Nkey e dois vínculos distintos com a Cadmus. Cargos de Fidúcia, Caixa e RD confirmados na Etapa 04.1. | Aplicados cinco destaques e sete registros compactos. **Pendente:** confirmar existência e dados de possíveis experiências anteriores a abril de 2019. Não declarar histórico completo nem inferir justificativas para sobreposição de períodos. Validação de conteúdo ainda parcial. |
 | 05 — AGI Engine | Motivação, autoria, arquitetura, renderizador, física, ferramentas, decisões alternativas, capturas e medições reproduzíveis de CPU/GPU/VRAM. | Site menciona C++20/Direct3D 12 e física. Afirmações precisam de evidência para o estudo de caso. |
 | 06 — Vale Verde | Escopo real dos sistemas, arquitetura Rust/WASM, salvamento, compatibilidade, dificuldades, capturas e demo aprovada. | Link de jogo existe; funcionamento completo e sistemas não auditados nesta etapa. |
 | 07 — Cerne | Público, fluxo dos laboratórios, modelo didático versus execução real, serviço local/GDB, requisitos e limitações. | Distinguir ensino/simulação de medição nativa. |
@@ -24,7 +24,7 @@ Pendências não bloqueiam a conclusão da auditoria. Na Etapa 02, bastará prim
 
 ## Etapa 04.1 — pendências após a complementação
 
-- Nkey: cargo Desenvolvedor Full-Stack, abril a novembro de 2026, remoto confirmados. Faltam responsabilidades e tecnologias; o site apresenta somente os dados confirmados, sem placeholder.
+- Nkey: cargo Desenvolvedor Full-Stack, abril a novembro de 2026, remoto confirmados. Complementação confirmada pelo proprietário: Python, RAG, prospecção de leads, chatbots e integrações com WhatsApp. Conteúdo aplicado; pendência de responsabilidades/tecnologias encerrada, sem inferir frameworks ou resultados.
 - Confirmar se existem experiências anteriores a abril de 2019 e fornecer empresas, cargos, datas e responsabilidades publicáveis. A seleção não é apresentada como histórico completo.
 - Cadmus 2026 (maio–agosto, remoto) e Cadmus 2019–2020 são registros distintos. Sobreposição com Nkey preservada sem explicação inferida.
 - Fidúcia: cargo exato confirmado e conteúdo complementado (multi-subcontas, permissões granulares, Clean Architecture, LGPD, BACEN, jobs e Flutter/REST). Caixa, RD, act digital e Accenture complementadas conforme briefing de 2026-12-07.

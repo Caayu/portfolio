@@ -4,7 +4,7 @@
 
 ## Alterações
 
-Cinco destaques e sete registros compactos, total de 12 experiências. Cadmus 2026 abre o eixo de eventos/dados com régua amarela e a mesma composição de duas colunas existente. Fidúcia mantém a tipografia principal; Caixa/RD continuam em dupla; Accenture preserva a matéria multiplataforma. Nkey apresenta apenas cargo, período e remoto. Cadmus 2019–2020 e sobreposição entre os períodos de 2026 preservadas sem inferências.
+Cinco destaques e sete registros compactos, total de 12 experiências. Cadmus 2026 abre o eixo de eventos/dados com régua amarela e a mesma composição de duas colunas existente. Fidúcia mantém a tipografia principal; Caixa/RD continuam em dupla; Accenture preserva a matéria multiplataforma. Nkey recebeu complemento posterior confirmado pelo proprietário: Python, RAG, prospecção de leads, chatbots e integrações com WhatsApp; cargo, período e remoto mantidos. Ver `nkey/` para a evidência pontual. Cadmus 2019–2020 e sobreposição entre os períodos de 2026 preservadas sem inferências.
 
 Cargos e responsabilidades complementados conforme o briefing. Recorte abril de 2019–novembro de 2026, sempre como seleção. Pendências detalhadas em `CONTENT_PENDING.md`, sem placeholders ou avisos internos na interface. Tecnologias organizadas em interfaces, serviços/APIs, eventos/dados e jogos/gráficos; os exemplos do antigo bloco backend foram condensados para dar lugar a .NET/GraphQL e ao domínio Java/Spring Boot/Kafka/eventos. Grade 2×2 no desktop, uma coluna no mobile. Nenhuma dependência, imagem, fonte ou script de runtime adicionado.
 
@@ -31,4 +31,8 @@ TBT 0. Transferência inicial: 269.002 → 269.342 bytes mobile; 354.378 → 354
 
 Usar `../tools/serve2.mjs` para servir o arquivo do commit de referência em `../etapa041-before` na porta 5121 (100 ms), checkout atual em 5122 (0 ms) e 5124 (100 ms), conforme o procedimento da Etapa 04. Executar `node docs/evidence/etapa-04/refino-conteudo/tools/checks41.mjs`. Para Lighthouse: `node ../.audit-tools/lh-compare-sim.mjs docs/evidence/etapa-04/refino-conteudo antes=http://localhost:5121/ depois=http://localhost:5124/`. Ferramentas de desenvolvimento existentes fora do site, sem novas dependências. Neste ambiente, Chrome/servidores precisam de acesso local fora do isolamento de rede.
 
-Validação de conteúdo ainda parcial: responsabilidades e tecnologias da Nkey; existência/dados de experiências anteriores a abril de 2019. A seleção não representa histórico completo. Sem leitor de tela, Safari/Firefox ou aparelho físico. Métricas locais, não produção. Nenhuma alteração na main, publicação ou início da Etapa 05.
+Validação de conteúdo ainda parcial: existência/dados de experiências anteriores a abril de 2019. Responsabilidades e tecnologias da Nkey complementadas. A seleção não representa histórico completo. Sem leitor de tela, Safari/Firefox ou aparelho físico. Métricas locais, não produção. Nenhuma alteração na main, publicação ou início da Etapa 05.
+
+### Complemento Nkey
+
+Alteração textual posterior à medição Lighthouse acima (commit `3a93613`): Python, RAG, prospecção de leads, chatbots e integrações com WhatsApp. Validação pontual de quebra de texto, overflow e presença sem JS nos cinco viewports; sem repetição da auditoria ou do Lighthouse por esta edição de um parágrafo. Capturas e resultados em `nkey/`.
