@@ -6,7 +6,7 @@ Cada etapa será executada separadamente, mediante autorização explícita do p
 | --- | --- | --- | --- |
 | 01 | Auditoria e fundação | Git preservado, branch própria, auditorias, screenshots, baseline e documentos persistidos. | Concluída |
 | 02 | Hero e posicionamento profissional | Texto validado que conecta senioridade web e investigação independente; hierarquia/CTA revistos nos cinco tamanhos, preservando o toro e a identidade. | Concluída (ver STATUS) |
-| 03 | Nova exposição dos projetos, sem carrossel obrigatório | Cinco projetos descobertos e comparáveis; links claros e acesso por teclado; layout definido a partir do conteúdo. | Aguardando autorização |
+| 03 | Nova exposição dos projetos, sem carrossel obrigatório | Cinco projetos descobertos e comparáveis; links claros e acesso por teclado; layout definido a partir do conteúdo. | Concluída (ver STATUS) |
 | 04 | Experiência profissional | Cargos, períodos, responsabilidades e impactos fornecidos/confirmados; distinção entre trabalho profissional e independente. | Aguardando autorização |
 | 05 | Estudo de caso da AGI Engine | Problema, arquitetura, decisões, limites e evidências técnicas verificáveis; URL compartilhável. | Aguardando autorização |
 | 06 | Estudo de caso do Vale Verde | Sistemas de jogo, Rust/WASM, persistência e demonstração documentados a partir de evidência autorizada. | Aguardando autorização |

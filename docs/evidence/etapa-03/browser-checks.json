@@ -1,0 +1,746 @@
+{
+ "date": "2026-12-07T16:38:55.449Z",
+ "screens": [
+  {
+   "w": 1920,
+   "h": 1080,
+   "errors": [],
+   "structure": [
+    {
+     "id": "agi-engine",
+     "h3": "AGI Engine",
+     "kind": "Engine 3D",
+     "lede": true,
+     "tech": 4,
+     "img": {
+      "alt": true,
+      "w": "950",
+      "h": "534",
+      "lazy": "lazy"
+     },
+     "github": "https://github.com/Caayu/agi-engine",
+     "demo": null
+    },
+    {
+     "id": "fazendinha",
+     "h3": "Fazendinha Vale Verde",
+     "kind": "Jogo de navegador",
+     "lede": true,
+     "tech": 2,
+     "img": {
+      "alt": true,
+      "w": "480",
+      "h": "270",
+      "lazy": "lazy"
+     },
+     "github": "https://github.com/Caayu/fazendinha",
+     "demo": "https://caayu.github.io/fazendinha/"
+    },
+    {
+     "id": "cerne",
+     "h3": "Cerne",
+     "kind": "Plataforma de estudo",
+     "lede": true,
+     "tech": 3,
+     "img": {
+      "alt": true,
+      "w": "950",
+      "h": "660",
+      "lazy": "lazy"
+     },
+     "github": "https://github.com/Caayu/cerne-dev",
+     "demo": null
+    },
+    {
+     "id": "material-studio",
+     "h3": "AGI Material Studio",
+     "kind": "Ferramenta gráfica experimental",
+     "lede": true,
+     "tech": 3,
+     "img": {
+      "alt": true,
+      "w": "950",
+      "h": "607",
+      "lazy": "lazy"
+     },
+     "github": "https://github.com/Caayu/agi-material-studio",
+     "demo": null
+    },
+    {
+     "id": "vendaguard",
+     "h3": "VendaGuard",
+     "kind": "Design system",
+     "lede": true,
+     "tech": 3,
+     "img": {
+      "alt": true,
+      "w": "370",
+      "h": "48",
+      "lazy": "lazy"
+     },
+     "github": "https://github.com/Caayu/venda-guard",
+     "demo": null
+    }
+   ],
+   "headings": [
+    "H2:Projetos selecionados.",
+    "H3:AGI Engine",
+    "H3:Fazendinha Vale Verde",
+    "H3:Cerne",
+    "H3:AGI Material Studio",
+    "H3:VendaGuard"
+   ],
+   "keyboard": {
+    "links": 13,
+    "allInSection": true,
+    "allOutlined": true,
+    "allScrolledIntoView": true,
+    "order": [
+     "01AGI EngineEngine 3D",
+     "02Fazendinha Vale VerdeJogo de navegador",
+     "03CernePlataforma de estudo",
+     "04AGI Material StudioFerramenta gráfica",
+     "05VendaGuardDesign system",
+     "Código no GitHubCaayu/agi-engine",
+     "Jogar no navegador",
+     "Código no GitHubCaayu/fazendinha",
+     "Abrir captura do Cerne em tamanho real",
+     "Código no GitHubCaayu/cerne-dev",
+     "Abrir captura do Material Studio em tamanho ",
+     "Código no GitHubCaayu/agi-material-studio",
+     "Código no GitHubCaayu/venda-guard"
+    ]
+   },
+   "touchTargetsUnder44": "n/a (ponteiro fino)",
+   "anchors": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "overflow": false,
+   "canvasVisible": true,
+   "copyStatus": "E-mail copiado.",
+   "removed": {
+    "dialog": true,
+    "rail": true,
+    "noscriptList": true
+   },
+   "heroIdenticalToApproved": true,
+   "heroHeight": [
+    824,
+    824
+   ]
+  },
+  {
+   "w": 1440,
+   "h": 900,
+   "errors": [],
+   "structure": [
+    {
+     "id": "agi-engine",
+     "h3": "AGI Engine",
+     "kind": "Engine 3D",
+     "lede": true,
+     "tech": 4,
+     "img": {
+      "alt": true,
+      "w": "950",
+      "h": "534",
+      "lazy": "lazy"
+     },
+     "github": "https://github.com/Caayu/agi-engine",
+     "demo": null
+    },
+    {
+     "id": "fazendinha",
+     "h3": "Fazendinha Vale Verde",
+     "kind": "Jogo de navegador",
+     "lede": true,
+     "tech": 2,
+     "img": {
+      "alt": true,
+      "w": "480",
+      "h": "270",
+      "lazy": "lazy"
+     },
+     "github": "https://github.com/Caayu/fazendinha",
+     "demo": "https://caayu.github.io/fazendinha/"
+    },
+    {
+     "id": "cerne",
+     "h3": "Cerne",
+     "kind": "Plataforma de estudo",
+     "lede": true,
+     "tech": 3,
+     "img": {
+      "alt": true,
+      "w": "950",
+      "h": "660",
+      "lazy": "lazy"
+     },
+     "github": "https://github.com/Caayu/cerne-dev",
+     "demo": null
+    },
+    {
+     "id": "material-studio",
+     "h3": "AGI Material Studio",
+     "kind": "Ferramenta gráfica experimental",
+     "lede": true,
+     "tech": 3,
+     "img": {
+      "alt": true,
+      "w": "950",
+      "h": "607",
+      "lazy": "lazy"
+     },
+     "github": "https://github.com/Caayu/agi-material-studio",
+     "demo": null
+    },
+    {
+     "id": "vendaguard",
+     "h3": "VendaGuard",
+     "kind": "Design system",
+     "lede": true,
+     "tech": 3,
+     "img": {
+      "alt": true,
+      "w": "370",
+      "h": "48",
+      "lazy": "lazy"
+     },
+     "github": "https://github.com/Caayu/venda-guard",
+     "demo": null
+    }
+   ],
+   "headings": [
+    "H2:Projetos selecionados.",
+    "H3:AGI Engine",
+    "H3:Fazendinha Vale Verde",
+    "H3:Cerne",
+    "H3:AGI Material Studio",
+    "H3:VendaGuard"
+   ],
+   "keyboard": {
+    "links": 13,
+    "allInSection": true,
+    "allOutlined": true,
+    "allScrolledIntoView": true,
+    "order": [
+     "01AGI EngineEngine 3D",
+     "02Fazendinha Vale VerdeJogo de navegador",
+     "03CernePlataforma de estudo",
+     "04AGI Material StudioFerramenta gráfica",
+     "05VendaGuardDesign system",
+     "Código no GitHubCaayu/agi-engine",
+     "Jogar no navegador",
+     "Código no GitHubCaayu/fazendinha",
+     "Abrir captura do Cerne em tamanho real",
+     "Código no GitHubCaayu/cerne-dev",
+     "Abrir captura do Material Studio em tamanho ",
+     "Código no GitHubCaayu/agi-material-studio",
+     "Código no GitHubCaayu/venda-guard"
+    ]
+   },
+   "touchTargetsUnder44": "n/a (ponteiro fino)",
+   "anchors": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "overflow": false,
+   "canvasVisible": true,
+   "copyStatus": "E-mail copiado.",
+   "removed": {
+    "dialog": true,
+    "rail": true,
+    "noscriptList": true
+   },
+   "heroIdenticalToApproved": true,
+   "heroHeight": [
+    746,
+    746
+   ]
+  },
+  {
+   "w": 768,
+   "h": 1024,
+   "errors": [],
+   "structure": [
+    {
+     "id": "agi-engine",
+     "h3": "AGI Engine",
+     "kind": "Engine 3D",
+     "lede": true,
+     "tech": 4,
+     "img": {
+      "alt": true,
+      "w": "950",
+      "h": "534",
+      "lazy": "lazy"
+     },
+     "github": "https://github.com/Caayu/agi-engine",
+     "demo": null
+    },
+    {
+     "id": "fazendinha",
+     "h3": "Fazendinha Vale Verde",
+     "kind": "Jogo de navegador",
+     "lede": true,
+     "tech": 2,
+     "img": {
+      "alt": true,
+      "w": "480",
+      "h": "270",
+      "lazy": "lazy"
+     },
+     "github": "https://github.com/Caayu/fazendinha",
+     "demo": "https://caayu.github.io/fazendinha/"
+    },
+    {
+     "id": "cerne",
+     "h3": "Cerne",
+     "kind": "Plataforma de estudo",
+     "lede": true,
+     "tech": 3,
+     "img": {
+      "alt": true,
+      "w": "950",
+      "h": "660",
+      "lazy": "lazy"
+     },
+     "github": "https://github.com/Caayu/cerne-dev",
+     "demo": null
+    },
+    {
+     "id": "material-studio",
+     "h3": "AGI Material Studio",
+     "kind": "Ferramenta gráfica experimental",
+     "lede": true,
+     "tech": 3,
+     "img": {
+      "alt": true,
+      "w": "950",
+      "h": "607",
+      "lazy": "lazy"
+     },
+     "github": "https://github.com/Caayu/agi-material-studio",
+     "demo": null
+    },
+    {
+     "id": "vendaguard",
+     "h3": "VendaGuard",
+     "kind": "Design system",
+     "lede": true,
+     "tech": 3,
+     "img": {
+      "alt": true,
+      "w": "370",
+      "h": "48",
+      "lazy": "lazy"
+     },
+     "github": "https://github.com/Caayu/venda-guard",
+     "demo": null
+    }
+   ],
+   "headings": [
+    "H2:Projetos selecionados.",
+    "H3:AGI Engine",
+    "H3:Fazendinha Vale Verde",
+    "H3:Cerne",
+    "H3:AGI Material Studio",
+    "H3:VendaGuard"
+   ],
+   "keyboard": {
+    "links": 13,
+    "allInSection": true,
+    "allOutlined": true,
+    "allScrolledIntoView": true,
+    "order": [
+     "01AGI EngineEngine 3D",
+     "02Fazendinha Vale VerdeJogo de navegador",
+     "03CernePlataforma de estudo",
+     "04AGI Material StudioFerramenta gráfica",
+     "05VendaGuardDesign system",
+     "Código no GitHubCaayu/agi-engine",
+     "Jogar no navegador",
+     "Código no GitHubCaayu/fazendinha",
+     "Abrir captura do Cerne em tamanho real",
+     "Código no GitHubCaayu/cerne-dev",
+     "Abrir captura do Material Studio em tamanho ",
+     "Código no GitHubCaayu/agi-material-studio",
+     "Código no GitHubCaayu/venda-guard"
+    ]
+   },
+   "touchTargetsUnder44": [],
+   "anchors": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "overflow": false,
+   "canvasVisible": true,
+   "copyStatus": "E-mail copiado.",
+   "removed": {
+    "dialog": true,
+    "rail": true,
+    "noscriptList": true
+   },
+   "heroIdenticalToApproved": true,
+   "heroHeight": [
+    702,
+    702
+   ]
+  },
+  {
+   "w": 390,
+   "h": 844,
+   "errors": [],
+   "structure": [
+    {
+     "id": "agi-engine",
+     "h3": "AGI Engine",
+     "kind": "Engine 3D",
+     "lede": true,
+     "tech": 4,
+     "img": {
+      "alt": true,
+      "w": "950",
+      "h": "534",
+      "lazy": "lazy"
+     },
+     "github": "https://github.com/Caayu/agi-engine",
+     "demo": null
+    },
+    {
+     "id": "fazendinha",
+     "h3": "Fazendinha Vale Verde",
+     "kind": "Jogo de navegador",
+     "lede": true,
+     "tech": 2,
+     "img": {
+      "alt": true,
+      "w": "480",
+      "h": "270",
+      "lazy": "lazy"
+     },
+     "github": "https://github.com/Caayu/fazendinha",
+     "demo": "https://caayu.github.io/fazendinha/"
+    },
+    {
+     "id": "cerne",
+     "h3": "Cerne",
+     "kind": "Plataforma de estudo",
+     "lede": true,
+     "tech": 3,
+     "img": {
+      "alt": true,
+      "w": "950",
+      "h": "660",
+      "lazy": "lazy"
+     },
+     "github": "https://github.com/Caayu/cerne-dev",
+     "demo": null
+    },
+    {
+     "id": "material-studio",
+     "h3": "AGI Material Studio",
+     "kind": "Ferramenta gráfica experimental",
+     "lede": true,
+     "tech": 3,
+     "img": {
+      "alt": true,
+      "w": "950",
+      "h": "607",
+      "lazy": "lazy"
+     },
+     "github": "https://github.com/Caayu/agi-material-studio",
+     "demo": null
+    },
+    {
+     "id": "vendaguard",
+     "h3": "VendaGuard",
+     "kind": "Design system",
+     "lede": true,
+     "tech": 3,
+     "img": {
+      "alt": true,
+      "w": "370",
+      "h": "48",
+      "lazy": "lazy"
+     },
+     "github": "https://github.com/Caayu/venda-guard",
+     "demo": null
+    }
+   ],
+   "headings": [
+    "H2:Projetos selecionados.",
+    "H3:AGI Engine",
+    "H3:Fazendinha Vale Verde",
+    "H3:Cerne",
+    "H3:AGI Material Studio",
+    "H3:VendaGuard"
+   ],
+   "keyboard": {
+    "links": 13,
+    "allInSection": true,
+    "allOutlined": true,
+    "allScrolledIntoView": true,
+    "order": [
+     "01AGI EngineEngine 3D",
+     "02Fazendinha Vale VerdeJogo de navegador",
+     "03CernePlataforma de estudo",
+     "04AGI Material StudioFerramenta gráfica",
+     "05VendaGuardDesign system",
+     "Código no GitHubCaayu/agi-engine",
+     "Jogar no navegador",
+     "Código no GitHubCaayu/fazendinha",
+     "Abrir captura do Cerne em tamanho real",
+     "Código no GitHubCaayu/cerne-dev",
+     "Abrir captura do Material Studio em tamanho ",
+     "Código no GitHubCaayu/agi-material-studio",
+     "Código no GitHubCaayu/venda-guard"
+    ]
+   },
+   "touchTargetsUnder44": [],
+   "anchors": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "overflow": false,
+   "canvasVisible": true,
+   "menuOpen": "true",
+   "menuClosed": "false",
+   "copyStatus": "E-mail copiado.",
+   "removed": {
+    "dialog": true,
+    "rail": true,
+    "noscriptList": true
+   },
+   "heroIdenticalToApproved": true,
+   "heroHeight": [
+    920,
+    920
+   ]
+  },
+  {
+   "w": 320,
+   "h": 568,
+   "errors": [],
+   "structure": [
+    {
+     "id": "agi-engine",
+     "h3": "AGI Engine",
+     "kind": "Engine 3D",
+     "lede": true,
+     "tech": 4,
+     "img": {
+      "alt": true,
+      "w": "950",
+      "h": "534",
+      "lazy": "lazy"
+     },
+     "github": "https://github.com/Caayu/agi-engine",
+     "demo": null
+    },
+    {
+     "id": "fazendinha",
+     "h3": "Fazendinha Vale Verde",
+     "kind": "Jogo de navegador",
+     "lede": true,
+     "tech": 2,
+     "img": {
+      "alt": true,
+      "w": "480",
+      "h": "270",
+      "lazy": "lazy"
+     },
+     "github": "https://github.com/Caayu/fazendinha",
+     "demo": "https://caayu.github.io/fazendinha/"
+    },
+    {
+     "id": "cerne",
+     "h3": "Cerne",
+     "kind": "Plataforma de estudo",
+     "lede": true,
+     "tech": 3,
+     "img": {
+      "alt": true,
+      "w": "950",
+      "h": "660",
+      "lazy": "lazy"
+     },
+     "github": "https://github.com/Caayu/cerne-dev",
+     "demo": null
+    },
+    {
+     "id": "material-studio",
+     "h3": "AGI Material Studio",
+     "kind": "Ferramenta gráfica experimental",
+     "lede": true,
+     "tech": 3,
+     "img": {
+      "alt": true,
+      "w": "950",
+      "h": "607",
+      "lazy": "lazy"
+     },
+     "github": "https://github.com/Caayu/agi-material-studio",
+     "demo": null
+    },
+    {
+     "id": "vendaguard",
+     "h3": "VendaGuard",
+     "kind": "Design system",
+     "lede": true,
+     "tech": 3,
+     "img": {
+      "alt": true,
+      "w": "370",
+      "h": "48",
+      "lazy": "lazy"
+     },
+     "github": "https://github.com/Caayu/venda-guard",
+     "demo": null
+    }
+   ],
+   "headings": [
+    "H2:Projetos selecionados.",
+    "H3:AGI Engine",
+    "H3:Fazendinha Vale Verde",
+    "H3:Cerne",
+    "H3:AGI Material Studio",
+    "H3:VendaGuard"
+   ],
+   "keyboard": {
+    "links": 13,
+    "allInSection": true,
+    "allOutlined": true,
+    "allScrolledIntoView": true,
+    "order": [
+     "01AGI EngineEngine 3D",
+     "02Fazendinha Vale VerdeJogo de navegador",
+     "03CernePlataforma de estudo",
+     "04AGI Material StudioFerramenta gráfica",
+     "05VendaGuardDesign system",
+     "Código no GitHubCaayu/agi-engine",
+     "Jogar no navegador",
+     "Código no GitHubCaayu/fazendinha",
+     "Abrir captura do Cerne em tamanho real",
+     "Código no GitHubCaayu/cerne-dev",
+     "Abrir captura do Material Studio em tamanho ",
+     "Código no GitHubCaayu/agi-material-studio",
+     "Código no GitHubCaayu/venda-guard"
+    ]
+   },
+   "touchTargetsUnder44": [],
+   "anchors": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "overflow": false,
+   "canvasVisible": true,
+   "menuOpen": "true",
+   "menuClosed": "false",
+   "copyStatus": "E-mail copiado.",
+   "removed": {
+    "dialog": true,
+    "rail": true,
+    "noscriptList": true
+   },
+   "heroIdenticalToApproved": true,
+   "heroHeight": [
+    908,
+    908
+   ]
+  }
+ ],
+ "reducedMotion": {
+  "errors": [],
+  "scrollBehavior": "auto",
+  "animated": 0,
+  "transitionsInSection": 0
+ },
+ "motionDefault": {
+  "animatedInSection": 0
+ },
+ "noJS": [
+  {
+   "w": 1440,
+   "titles": [
+    "AGI ENGINE",
+    "FAZENDINHA VALE VERDE",
+    "CERNE",
+    "AGI MATERIAL STUDIO",
+    "VENDAGUARD"
+   ],
+   "ledes": 5,
+   "github": 5,
+   "demo": "https://caayu.github.io/fazendinha/",
+   "indexLinks": 5,
+   "words": 431,
+   "imagesLoaded": 5
+  },
+  {
+   "w": 390,
+   "titles": [
+    "AGI\nENGINE",
+    "FAZENDINHA\nVALE VERDE",
+    "CERNE",
+    "AGI MATERIAL STUDIO",
+    "VENDAGUARD"
+   ],
+   "ledes": 5,
+   "github": 5,
+   "demo": "https://caayu.github.io/fazendinha/",
+   "indexLinks": 5,
+   "words": 431,
+   "imagesLoaded": 5
+  }
+ ],
+ "links": [
+  {
+   "url": "https://github.com/Caayu/agi-engine",
+   "status": 200
+  },
+  {
+   "url": "https://github.com/Caayu/fazendinha",
+   "status": 200
+  },
+  {
+   "url": "https://github.com/Caayu/cerne-dev",
+   "status": 200
+  },
+  {
+   "url": "https://github.com/Caayu/agi-material-studio",
+   "status": 200
+  },
+  {
+   "url": "https://github.com/Caayu/venda-guard",
+   "status": 200
+  },
+  {
+   "url": "https://caayu.github.io/fazendinha/",
+   "status": 200
+  },
+  {
+   "url": "http://localhost:5112/assets/cerne.webp",
+   "status": 200
+  },
+  {
+   "url": "http://localhost:5112/assets/material.webp",
+   "status": 200
+  }
+ ]
+}

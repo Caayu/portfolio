@@ -31,6 +31,30 @@ Projetos precisam permitir comparação e distinguir maturidade: engine, jogo ex
 
 Experiência precisa de evidências concretas, sem transformar todo o site numa listagem de tecnologias. Textos longos devem usar Space Grotesk e largura confortável; display e mono mantêm suas funções atuais. Manter alternância preto/papel/lima como orientação entre seções.
 
+## Projetos — caderno de pranchas (Etapa 03)
+
+Três abordagens foram consideradas antes de implementar:
+
+| Abordagem | Ideia | Por que não / por que sim |
+| --- | --- | --- |
+| Série de cartazes | Cinco cartazes de página inteira, cada um com sua cor chapada. | Descartada: cinco blocos de mesmo peso apagam a hierarquia, competem com o hero e viram cards grandes. |
+| Sumário tipográfico | Só um índice de revista, com miniaturas pequenas. | Descartada como estrutura principal: ótima para comparar, fraca para mostrar as capturas reais. Sobrevive como índice no topo da seção. |
+| **Caderno de pranchas** | Catálogo técnico impresso: pranchas numeradas, cada uma com formato decidido pelo conteúdo. | **Escolhida**: dá hierarquia por escala e formato, trata capturas como figuras e deixa a maturidade de cada projeto visível. |
+
+Regras da composição:
+
+- **Ordem e peso seguem a maturidade**: uma matéria principal (AGI Engine), duas matérias (Fazendinha, Cerne) e duas notas lado a lado (Material Studio, VendaGuard). Nunca cinco blocos iguais.
+- **01 AGI Engine**: título de ponta a ponta da prancha, apoiado sobre a captura; ficha técnica em mono na coluna lateral. É a maior tipografia abaixo do hero.
+- **02 Fazendinha**: coluna estreita de legenda e captura em escala inteira (2× a partir de ~1440 px, `image-rendering: pixelated`). “Jogar no navegador” é o único botão preto e lima da seção e vem logo após a primeira frase.
+- **03 Cerne**: página de publicação técnica. Captura inteira, sem recorte nem rotação, em tamanho nativo no desktop, com marcas de corte, legenda na margem e o roteiro do laboratório como nota lateral.
+- **04/05**: protótipo sobre papel e, para o VendaGuard, um bloco de tinta preta com a marca sobre malha de construção e o estado real do projeto declarado no texto.
+- **Marcas de prancha**: número em etiqueta recortada, categoria em mono, fio e marca de registro. Blocos de retícula deslocados (lima na engine, amarelo no jogo) simulam impressão fora de registro; no mobile viram uma tarja sob a imagem que sangra até as bordas.
+- **Títulos em `cqi`**: cada prancha é um contêiner; o título escala com a largura da prancha em vez de quebrar. Sem suporte a container queries, o título cai para 4rem.
+- **Sem**: modais, carrossel, animações de entrada, sombras, cantos arredondados, selos. O hover só inverte tinta e papel.
+- **Links**: o nome do repositório (`Caayu/…`) é o texto visível do link de código, o que o torna único e verificável. Cores de texto sobre papel usam o magenta escuro `#bd1756`.
+
+Ao acrescentar um projeto, decidir primeiro o seu peso (principal, matéria ou nota) e só então o formato; não clonar uma prancha existente.
+
 ## Guardrails para a Etapa 02
 
 Trabalhar apenas hero e posicionamento quando autorizado. Manter nome, as três famílias, paleta e geometria; revisar a relação entre cargo, proposta profissional, resumo e CTA. Testar a hierarquia nos cinco tamanhos antes de expandir conteúdo. A primeira dobra mobile deve ser avaliada pelo acesso à mensagem e à ação, sem impor que toda a página caiba nela.

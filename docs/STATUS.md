@@ -1,5 +1,51 @@
 # Status — Portfolio 2.0
 
+## Etapa 03 — concluída
+
+- Escopo: apresentação dos projetos. Sem merge, publicação ou mudança em hero, toro, experiência, tecnologias, contato ou outros repositórios.
+- Data: 2026-12-07. Base: `0323c85d9b75cd7435b4f88c78a52361cc380277`. Branch: `feat/portfolio-v2` (push apenas dessa referência).
+- Commit da etapa: o commit que contém este estado (`git log -1 --format=%H` na branch).
+- Arquivos do site alterados: `index.html` (seção de projetos, sprites, remoção do `dialog`, cache-bust), `style.css` (seção de projetos; regras de carrossel e modal removidas) e `app.js` (catálogo, carrossel e modal removidos; menu e cópia de e-mail preservados). `malha.js` e assets intactos.
+
+### Conceito
+
+“Caderno de pranchas”: a seção deixa de ser um carrossel com modais e passa a ser um catálogo técnico impresso em papel, com cinco pranchas numeradas em rolagem vertical e um índice no topo. O formato de cada prancha vem do conteúdo e o peso segue a maturidade: AGI Engine como matéria principal (título de ponta a ponta sobre a captura, ficha técnica), Fazendinha e Cerne como matérias, Material Studio e VendaGuard como notas lado a lado. Alternativas consideradas e regras em [DESIGN_DIRECTION](DESIGN_DIRECTION.md#projetos--caderno-de-pranchas-etapa-03).
+
+### Alterações
+
+- Conteúdo estático: título (`h3`), categoria, descrição, imagem real com dimensões reservadas, tecnologias, link do GitHub e, na Fazendinha, “Jogar no navegador”. Nada depende de JavaScript nem de modal.
+- Redação derivada do texto já existente no site; nenhuma funcionalidade, número ou data nova. VendaGuard declara o estado real: base visual pronta, telas de monitoramento ainda não implementadas (coerente com o README do repositório).
+- Datas fixas de “atividade no GitHub” removidas.
+- Auditoria: A02, A04, A05, A07, A08 (headings) e A09 resolvidos; A06 resolvido para os projetos. Detalhes em [AUDIT](AUDIT.md#prioridades).
+- `app.js` caiu de 9,8 KB para 1,7 KB.
+
+### Métricas (local, mesmo método da Etapa 02, mediana de 3)
+
+| Perfil | CLS antes | CLS depois | LCP antes | LCP depois | Performance |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Mobile | 0,018043 | 0,018383 | 973 ms | 965 ms | 100 → 100 |
+| Desktop | 0,024089 | 0,009747 | 423 ms | 413 ms | 100 → 100 |
+
+A11y, Best Practices e SEO 100 nos dois, antes e depois. `label-content-name-mismatch` e `unsized-images` passaram a ser aprovadas. Transferência inicial: 329 KB → 267 KB no mobile (imagens dos projetos em `loading="lazy"`) e 329 KB → 340 KB no desktop. Método e arquivos: [evidence/etapa-03](evidence/etapa-03/README.md).
+
+### Validação
+
+Cinco tamanhos (1920×1080, 1440×900, 768×1024, 390×844, 320×568) capturados e inspecionados, além de 1280, 1100, 1010, 700, 640, 500 e 360 px de largura para os pontos de quebra: sem overflow horizontal, sem cortes, console limpo. Por script (`browser-checks.json`): 13 links da seção alcançáveis por teclado com foco visível, âncoras do índice, alvos de toque ≥ 44 px até 768 px, reduced motion (nenhuma animação ou transição), conteúdo completo sem JS (5 títulos, 5 descrições, 5 imagens, 6 links), links externos respondendo 200, menu móvel e cópia de e-mail funcionando, e topo + hero idênticos pixel a pixel ao commit aprovado nos cinco tamanhos.
+
+### Limites
+
+- Medição de laboratório local, não produção nem campo.
+- Capturas têm 950 px (480 px no jogo); no celular a interface do Cerne e do Material Studio fica pequena. A legenda oferece “Abrir captura em tamanho real”, que abre o arquivo da imagem.
+- VendaGuard usa a marca como imagem real, o único asset do projeto no site. O repositório tem capturas reais da galeria de componentes (`docs/quality/evidence/v0.3.0/`); trazê-las depende de autorização do proprietário.
+- A captura do jogo só fica em escala inteira (2×) a partir de ~1440 px; em outras larguras a ampliação é fracionada.
+- Container queries, subgrid, `:has()` e `text-wrap` exigem navegadores de 2023 em diante; sem eles o conteúdo continua legível, com títulos menores.
+- `assets/vale-verde.webp` (capa do antigo carrossel) ficou sem uso e não foi removido.
+- Sem leitor de tela, Safari/Firefox ou aparelho físico. Menu móvel sem JS (A11) continua pendente.
+
+### Próxima ação permitida
+
+Revisão do proprietário. A Etapa 04 só começa com autorização explícita.
+
 ## Etapa 02 — concluída
 
 - Escopo: hero e posicionamento profissional. Sem merge, publicação, mudança em projetos, experiência, carrossel ou renderizador.
@@ -31,9 +77,9 @@ Cinco tamanhos inspecionados: sem overflow horizontal, sem cortes, ações visí
 
 Medição de laboratório local com latência sintética, não produção nem campo. Fallback ajustado só onde Arial/Courier New existem (Windows/macOS); Android cai em `sans-serif` sem ajuste, mas o `minmax(0, 1fr)` evita o alargamento da coluna. Restam deslocamentos pequenos por reflow do resumo quando a Space Grotesk chega. `label-content-name-mismatch` e `unsized-images` continuam (fora do escopo). Sem leitor de tela, Safari/Firefox ou aparelho físico.
 
-### Próxima ação permitida
+### Encerramento
 
-Revisão do proprietário. A Etapa 03 só começa com autorização explícita.
+Aprovada pelo proprietário em 2026-12-07 no commit `0323c85`; a assinatura “Da interface ao hardware.” também foi aprovada.
 
 ## Etapa 01 — concluída
 
