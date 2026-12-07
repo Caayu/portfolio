@@ -1,0 +1,375 @@
+{
+  "date": "2026-12-07T21:14:33.721Z",
+  "viewports": [
+    {
+      "w": 1920,
+      "h": 1080,
+      "errors": [],
+      "structure": {
+        "articles": 5,
+        "history": 7,
+        "dates": 24,
+        "headings": [
+          "H2: Experiência.",
+          "H3: Cadmus Soluções em TI",
+          "H4: Do payload ao pipeline de dados.",
+          "H3: Fidúcia SCM",
+          "H4: Entre o banco, os serviços e o aplicativo.",
+          "H3: Caixa Vida e Previdência",
+          "H4: Da interface às regras da aplicação.",
+          "H3: RD",
+          "H4: Interfaces conectadas a microsserviços.",
+          "H3: Accenture Brasil",
+          "H4: Outras telas, outras formas de interação.",
+          "H3: Outras experiências",
+          "H4: Nkey",
+          "H4: act digital",
+          "H4: Entelgy",
+          "H4: IOUU",
+          "H4: Cadmus Soluções em TI",
+          "H4: Tegra",
+          "H4: Bonsai UX"
+        ],
+        "scope": "Seleção de experiências · abril de 2019 a novembro de 2026."
+      },
+      "overflow": {
+        "page": false,
+        "section": []
+      },
+      "technologies": "\n        Tecnologias.\n        \n          \n            Interfaces web\n            Componentes, estado e renderização no servidor.\n            \n              TypeScript\n              JavaScript\n              React\n              Next.js\n              Angular\n              CSS\n            \n          \n          \n            Serviços e APIs\n            APIs, contratos e integração entre sistemas.\n            \n              Node.js\n              NestJS\n              .NET\n              GraphQL\n            \n          \n          \n            Eventos e dados\n            Ingestão, processamento e fluxos assíncronos.\n            \n              Java\n              Spring Boot\n              Kafka\n              Arquitetura orientada a eventos\n            \n          \n          \n            Jogos e gráficos\n            Do código nativo à execução no navegador.\n            \n              C++20\n              Rust\n              WebAssembly\n              Direct3D 12\n              Godot\n            \n          \n        \n      ",
+      "records": 12,
+      "cadmusLinks": 2,
+      "preserved": {
+        "topbar": true,
+        "hero": true,
+        "fiveProjectPlates": true
+      },
+      "pixelComparison": {
+        "topbar": {
+          "sameDimensions": true,
+          "changedPixels": 0,
+          "totalPixels": 145920,
+          "maxDelta": 0
+        },
+        "hero": {
+          "sameDimensions": true,
+          "changedPixels": 0,
+          "totalPixels": 1440000,
+          "maxDelta": 0
+        },
+        "fiveProjectPlates": {
+          "sameDimensions": true,
+          "changedPixels": 0,
+          "totalPixels": 8186880,
+          "maxDelta": 0
+        }
+      },
+      "keyboard": {
+        "target": "mailto:henrycay@outlook.com",
+        "inContact": true,
+        "outline": "solid",
+        "outlineWidth": "3px"
+      },
+      "mesh": "true"
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "errors": [],
+      "structure": {
+        "articles": 5,
+        "history": 7,
+        "dates": 24,
+        "headings": [
+          "H2: Experiência.",
+          "H3: Cadmus Soluções em TI",
+          "H4: Do payload ao pipeline de dados.",
+          "H3: Fidúcia SCM",
+          "H4: Entre o banco, os serviços e o aplicativo.",
+          "H3: Caixa Vida e Previdência",
+          "H4: Da interface às regras da aplicação.",
+          "H3: RD",
+          "H4: Interfaces conectadas a microsserviços.",
+          "H3: Accenture Brasil",
+          "H4: Outras telas, outras formas de interação.",
+          "H3: Outras experiências",
+          "H4: Nkey",
+          "H4: act digital",
+          "H4: Entelgy",
+          "H4: IOUU",
+          "H4: Cadmus Soluções em TI",
+          "H4: Tegra",
+          "H4: Bonsai UX"
+        ],
+        "scope": "Seleção de experiências · abril de 2019 a novembro de 2026."
+      },
+      "overflow": {
+        "page": false,
+        "section": []
+      },
+      "technologies": "\n        Tecnologias.\n        \n          \n            Interfaces web\n            Componentes, estado e renderização no servidor.\n            \n              TypeScript\n              JavaScript\n              React\n              Next.js\n              Angular\n              CSS\n            \n          \n          \n            Serviços e APIs\n            APIs, contratos e integração entre sistemas.\n            \n              Node.js\n              NestJS\n              .NET\n              GraphQL\n            \n          \n          \n            Eventos e dados\n            Ingestão, processamento e fluxos assíncronos.\n            \n              Java\n              Spring Boot\n              Kafka\n              Arquitetura orientada a eventos\n            \n          \n          \n            Jogos e gráficos\n            Do código nativo à execução no navegador.\n            \n              C++20\n              Rust\n              WebAssembly\n              Direct3D 12\n              Godot\n            \n          \n        \n      ",
+      "records": 12,
+      "cadmusLinks": 2,
+      "preserved": {
+        "topbar": true,
+        "hero": true,
+        "fiveProjectPlates": true
+      },
+      "pixelComparison": {
+        "topbar": {
+          "sameDimensions": true,
+          "changedPixels": 0,
+          "totalPixels": 109440,
+          "maxDelta": 0
+        },
+        "hero": {
+          "sameDimensions": true,
+          "changedPixels": 0,
+          "totalPixels": 966240,
+          "maxDelta": 0
+        },
+        "fiveProjectPlates": {
+          "sameDimensions": true,
+          "changedPixels": 0,
+          "totalPixels": 5855040,
+          "maxDelta": 0
+        }
+      },
+      "keyboard": {
+        "target": "mailto:henrycay@outlook.com",
+        "inContact": true,
+        "outline": "solid",
+        "outlineWidth": "3px"
+      },
+      "mesh": "true"
+    },
+    {
+      "w": 768,
+      "h": 1024,
+      "errors": [],
+      "structure": {
+        "articles": 5,
+        "history": 7,
+        "dates": 24,
+        "headings": [
+          "H2: Experiência.",
+          "H3: Cadmus Soluções em TI",
+          "H4: Do payload ao pipeline de dados.",
+          "H3: Fidúcia SCM",
+          "H4: Entre o banco, os serviços e o aplicativo.",
+          "H3: Caixa Vida e Previdência",
+          "H4: Da interface às regras da aplicação.",
+          "H3: RD",
+          "H4: Interfaces conectadas a microsserviços.",
+          "H3: Accenture Brasil",
+          "H4: Outras telas, outras formas de interação.",
+          "H3: Outras experiências",
+          "H4: Nkey",
+          "H4: act digital",
+          "H4: Entelgy",
+          "H4: IOUU",
+          "H4: Cadmus Soluções em TI",
+          "H4: Tegra",
+          "H4: Bonsai UX"
+        ],
+        "scope": "Seleção de experiências · abril de 2019 a novembro de 2026."
+      },
+      "overflow": {
+        "page": false,
+        "section": []
+      },
+      "technologies": "\n        Tecnologias.\n        \n          \n            Interfaces web\n            Componentes, estado e renderização no servidor.\n            \n              TypeScript\n              JavaScript\n              React\n              Next.js\n              Angular\n              CSS\n            \n          \n          \n            Serviços e APIs\n            APIs, contratos e integração entre sistemas.\n            \n              Node.js\n              NestJS\n              .NET\n              GraphQL\n            \n          \n          \n            Eventos e dados\n            Ingestão, processamento e fluxos assíncronos.\n            \n              Java\n              Spring Boot\n              Kafka\n              Arquitetura orientada a eventos\n            \n          \n          \n            Jogos e gráficos\n            Do código nativo à execução no navegador.\n            \n              C++20\n              Rust\n              WebAssembly\n              Direct3D 12\n              Godot\n            \n          \n        \n      ",
+      "records": 12,
+      "cadmusLinks": 2,
+      "preserved": {
+        "topbar": true,
+        "hero": true,
+        "fiveProjectPlates": false
+      },
+      "pixelComparison": {
+        "topbar": {
+          "sameDimensions": true,
+          "changedPixels": 0,
+          "totalPixels": 58368,
+          "maxDelta": 0
+        },
+        "hero": {
+          "sameDimensions": true,
+          "changedPixels": 0,
+          "totalPixels": 481536,
+          "maxDelta": 0
+        },
+        "fiveProjectPlates": {
+          "sameDimensions": true,
+          "changedPixels": 89,
+          "totalPixels": 3741696,
+          "maxDelta": 1
+        }
+      },
+      "keyboard": {
+        "target": "mailto:henrycay@outlook.com",
+        "inContact": true,
+        "outline": "solid",
+        "outlineWidth": "3px"
+      },
+      "mesh": "true"
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "errors": [],
+      "structure": {
+        "articles": 5,
+        "history": 7,
+        "dates": 24,
+        "headings": [
+          "H2: Experiência.",
+          "H3: Cadmus Soluções em TI",
+          "H4: Do payload ao pipeline de dados.",
+          "H3: Fidúcia SCM",
+          "H4: Entre o banco, os serviços e o aplicativo.",
+          "H3: Caixa Vida e Previdência",
+          "H4: Da interface às regras da aplicação.",
+          "H3: RD",
+          "H4: Interfaces conectadas a microsserviços.",
+          "H3: Accenture Brasil",
+          "H4: Outras telas, outras formas de interação.",
+          "H3: Outras experiências",
+          "H4: Nkey",
+          "H4: act digital",
+          "H4: Entelgy",
+          "H4: IOUU",
+          "H4: Cadmus Soluções em TI",
+          "H4: Tegra",
+          "H4: Bonsai UX"
+        ],
+        "scope": "Seleção de experiências · abril de 2019 a novembro de 2026."
+      },
+      "overflow": {
+        "page": false,
+        "section": []
+      },
+      "technologies": "\n        Tecnologias.\n        \n          \n            Interfaces web\n            Componentes, estado e renderização no servidor.\n            \n              TypeScript\n              JavaScript\n              React\n              Next.js\n              Angular\n              CSS\n            \n          \n          \n            Serviços e APIs\n            APIs, contratos e integração entre sistemas.\n            \n              Node.js\n              NestJS\n              .NET\n              GraphQL\n            \n          \n          \n            Eventos e dados\n            Ingestão, processamento e fluxos assíncronos.\n            \n              Java\n              Spring Boot\n              Kafka\n              Arquitetura orientada a eventos\n            \n          \n          \n            Jogos e gráficos\n            Do código nativo à execução no navegador.\n            \n              C++20\n              Rust\n              WebAssembly\n              Direct3D 12\n              Godot\n            \n          \n        \n      ",
+      "records": 12,
+      "cadmusLinks": 2,
+      "preserved": {
+        "topbar": true,
+        "hero": true,
+        "fiveProjectPlates": true
+      },
+      "pixelComparison": {
+        "topbar": {
+          "sameDimensions": true,
+          "changedPixels": 0,
+          "totalPixels": 25350,
+          "maxDelta": 0
+        },
+        "hero": {
+          "sameDimensions": true,
+          "changedPixels": 0,
+          "totalPixels": 333840,
+          "maxDelta": 0
+        },
+        "fiveProjectPlates": {
+          "sameDimensions": true,
+          "changedPixels": 0,
+          "totalPixels": 2231580,
+          "maxDelta": 0
+        }
+      },
+      "keyboard": {
+        "target": "mailto:henrycay@outlook.com",
+        "inContact": true,
+        "outline": "solid",
+        "outlineWidth": "3px"
+      },
+      "mesh": "true",
+      "nav": "#experiencia"
+    },
+    {
+      "w": 320,
+      "h": 568,
+      "errors": [],
+      "structure": {
+        "articles": 5,
+        "history": 7,
+        "dates": 24,
+        "headings": [
+          "H2: Experiência.",
+          "H3: Cadmus Soluções em TI",
+          "H4: Do payload ao pipeline de dados.",
+          "H3: Fidúcia SCM",
+          "H4: Entre o banco, os serviços e o aplicativo.",
+          "H3: Caixa Vida e Previdência",
+          "H4: Da interface às regras da aplicação.",
+          "H3: RD",
+          "H4: Interfaces conectadas a microsserviços.",
+          "H3: Accenture Brasil",
+          "H4: Outras telas, outras formas de interação.",
+          "H3: Outras experiências",
+          "H4: Nkey",
+          "H4: act digital",
+          "H4: Entelgy",
+          "H4: IOUU",
+          "H4: Cadmus Soluções em TI",
+          "H4: Tegra",
+          "H4: Bonsai UX"
+        ],
+        "scope": "Seleção de experiências · abril de 2019 a novembro de 2026."
+      },
+      "overflow": {
+        "page": false,
+        "section": []
+      },
+      "technologies": "\n        Tecnologias.\n        \n          \n            Interfaces web\n            Componentes, estado e renderização no servidor.\n            \n              TypeScript\n              JavaScript\n              React\n              Next.js\n              Angular\n              CSS\n            \n          \n          \n            Serviços e APIs\n            APIs, contratos e integração entre sistemas.\n            \n              Node.js\n              NestJS\n              .NET\n              GraphQL\n            \n          \n          \n            Eventos e dados\n            Ingestão, processamento e fluxos assíncronos.\n            \n              Java\n              Spring Boot\n              Kafka\n              Arquitetura orientada a eventos\n            \n          \n          \n            Jogos e gráficos\n            Do código nativo à execução no navegador.\n            \n              C++20\n              Rust\n              WebAssembly\n              Direct3D 12\n              Godot\n            \n          \n        \n      ",
+      "records": 12,
+      "cadmusLinks": 2,
+      "preserved": {
+        "topbar": true,
+        "hero": true,
+        "fiveProjectPlates": true
+      },
+      "pixelComparison": {
+        "topbar": {
+          "sameDimensions": true,
+          "changedPixels": 0,
+          "totalPixels": 20800,
+          "maxDelta": 0
+        },
+        "hero": {
+          "sameDimensions": true,
+          "changedPixels": 0,
+          "totalPixels": 270080,
+          "maxDelta": 0
+        },
+        "fiveProjectPlates": {
+          "sameDimensions": true,
+          "changedPixels": 0,
+          "totalPixels": 1790720,
+          "maxDelta": 0
+        }
+      },
+      "keyboard": {
+        "target": "mailto:henrycay@outlook.com",
+        "inContact": true,
+        "outline": "solid",
+        "outlineWidth": "3px"
+      },
+      "mesh": "true",
+      "nav": "#experiencia"
+    }
+  ],
+  "noJS": [
+    {
+      "w": 1440,
+      "experiences": 12,
+      "words": 605
+    },
+    {
+      "w": 390,
+      "experiences": 12,
+      "words": 605
+    }
+  ],
+  "reducedMotion": true
+}

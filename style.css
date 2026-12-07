@@ -1349,8 +1349,12 @@ h3 {
 }
 .career-pair article { border-top: 1px solid var(--line); padding-top: 1.5rem; }
 .career-pair h4 { margin-top: 1.6rem; }
+.career-pair h4 ~ p { color: var(--sub); max-width: 57ch; }
+.career-pair h4 ~ p + p { margin-top: 1rem; }
 .career-platform { border-top: 1px solid var(--pink); padding: 2rem 0 3.5rem; }
 .career-platform .career-axis { color: var(--pink); }
+.career-data { border-top: 3px solid var(--yellow); padding-bottom: 3rem; }
+.career-data .career-axis { color: var(--yellow); }
 .career-archive-head {
   display: flex; justify-content: space-between; align-items: baseline;
   flex-wrap: wrap; gap: 1rem; padding-bottom: 1.5rem;
@@ -1379,7 +1383,7 @@ h3 {
 }
 .tech-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--gap);
   margin-top: 1.8rem;
 }

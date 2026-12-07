@@ -1,5 +1,16 @@
 # Status — Portfolio 2.0
 
+## Etapa 04.1 — complementação implementada; conteúdo ainda parcial
+
+- Data: 2026-12-07. Base: `72db9e63e28dc32b9f38090012c32f38382d98b1`; branch `feat/portfolio-v2`. Commit: o que contém esta seção (`git log -1 --format=%H`).
+- 12 experiências: Cadmus 2026 como quinto eixo editorial (eventos/dados), Nkey somente com cargo, período e remoto; Cadmus 2019–2020 mantida distinta. Sobreposição preservada sem explicações inferidas. Recorte: abril de 2019 a novembro de 2026, apresentado como seleção.
+- Fidúcia, Caixa e RD com cargos exatos e responsabilidades complementadas; React Hook Form na act digital; Windows nativo, Angular/bancos, Vue/compras e Liferay/portais na Accenture. Sem atividades ou indicadores inventados.
+- Tecnologias em quatro domínios: interfaces, serviços/APIs, eventos/dados e jogos/gráficos. Java, Spring Boot, Kafka, .NET, GraphQL e arquitetura orientada a eventos incorporados. CSS pontual: destaque Cadmus, espaçamento de RD e grade de tecnologias 2×2 (uma coluna no mobile). Hero, visualizador, cinco pranchas, scripts e assets preservados; sem dependências novas.
+- Cinco viewports anteriores capturados e inspecionados: sem overflow ou console com erros/avisos; teclado, contraste, reduced motion e conteúdo sem JS verificados. Topo/hero idênticos nos cinco; pranchas idênticas em quatro, com apenas 89 pixels variando 1/255 em 768 px, sem mudança de geometria.
+- Lighthouse local, método anterior, mediana de 3: mobile LCP 976 → 977 ms, CLS 0,018383 → 0,018383; desktop LCP 415 → 414 ms, CLS 0,009747 → 0,009747. Todas as categorias 100 em todas as execuções; TBT 0. Transferência inicial +~340 bytes. [Evidências](evidence/etapa-04/refino-conteudo/README.md).
+- **Pendências:** responsabilidades/tecnologias da Nkey e confirmação de possíveis experiências anteriores a abril de 2019; revisão editorial do proprietário. Etapa 04 não integralmente validada. Detalhes somente na documentação, sem avisos internos na página.
+- Commit e push restritos a `origin/feat/portfolio-v2`. Sem merge, publicação ou início da Etapa 05. Sem nova auditoria geral, leitor de tela, navegador adicional ou aparelho físico.
+
 ## Etapa 04 — implementada; validação de conteúdo pendente
 
 - Data: 2026-12-07. Branch: `feat/portfolio-v2`. Base aprovada: `65dd3a11881a1b5573d62f3c02c712de40f5cba3`. Commit da entrega: o commit que contém este estado (`git log -1 --format=%H`).

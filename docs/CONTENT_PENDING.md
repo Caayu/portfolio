@@ -5,7 +5,7 @@ Nada nesta lista foi inferido como fato profissional novo. Texto atual é refer�
 | Etapa | Material necessário | Situação e cuidado |
 | --- | --- | --- |
 | 02 | Posicionamento confirmado no briefing da Etapa 02: sênior, 8+ anos web, sistemas financeiros, integrações bancárias/Pix, multi-tenant, APIs, segurança; C++/Rust, gráficos, engines e jogos como trabalho independente. | Redação aplicada no hero. Assinatura “Da interface ao hardware.” aprovada pelo proprietário (2026-12-07). **Ainda pendente:** confirmar se “Disponível para oportunidades” segue atual e que tipo de oportunidade buscar. |
-| 04 | Histórico de 10 experiências fornecido no briefing de 2026-12-07, de Bonsai UX (abr 2019) a Fidúcia SCM (jan 2026). | Aplicado como seleção, com quatro destaques e seis registros compactos. **Pendente:** trabalhos de 2026 ainda não contemplados e possíveis experiências anteriores a abril de 2019. Cargos formais não fornecidos para Fidúcia, Caixa e RD: mantidas apenas as áreas informadas. Não inferir continuidade, liderança, clientes, métricas ou resultados. Etapa ainda não integralmente validada. |
+| 04 / 04.1 | 12 experiências conhecidas, de abril de 2019 a novembro de 2026, incluindo Nkey e dois vínculos distintos com a Cadmus. Cargos de Fidúcia, Caixa e RD confirmados na Etapa 04.1. | Aplicados cinco destaques e sete registros compactos. **Pendente:** responsabilidades e tecnologias da Nkey; confirmar existência e dados de possíveis experiências anteriores a abril de 2019. Não declarar histórico completo nem inferir justificativas para sobreposição de períodos. Validação de conteúdo ainda parcial. |
 | 05 — AGI Engine | Motivação, autoria, arquitetura, renderizador, física, ferramentas, decisões alternativas, capturas e medições reproduzíveis de CPU/GPU/VRAM. | Site menciona C++20/Direct3D 12 e física. Afirmações precisam de evidência para o estudo de caso. |
 | 06 — Vale Verde | Escopo real dos sistemas, arquitetura Rust/WASM, salvamento, compatibilidade, dificuldades, capturas e demo aprovada. | Link de jogo existe; funcionamento completo e sistemas não auditados nesta etapa. |
 | 07 — Cerne | Público, fluxo dos laboratórios, modelo didático versus execução real, serviço local/GDB, requisitos e limitações. | Distinguir ensino/simulação de medição nativa. |
@@ -22,6 +22,10 @@ As datas fixas de atividade foram removidas na Etapa 03; se voltarem, precisam d
 
 Pendências não bloqueiam a conclusão da auditoria. Na Etapa 02, bastará primeiro validar o posicionamento e a atualidade das declarações já presentes; coleta de experiência e estudos completos pertence às etapas correspondentes.
 
-## Etapa 04 — fechamento de conteúdo pendente
+## Etapa 04.1 — pendências após a complementação
 
-Confirmar quais trabalhos de 2026 devem ser incluídos, com empresas, cargos/áreas, períodos e responsabilidades publicáveis; confirmar se existem experiências anteriores a abril de 2019 e fornecer seus dados. Rever a seleção editorial após essa complementação. Os períodos informados foram mantidos, inclusive encontros no mesmo mês; não foram classificados como vínculos simultâneos ou lacunas. Não há resultados quantitativos fornecidos. Nenhum foi criado.
+- Nkey: cargo Desenvolvedor Full-Stack, abril a novembro de 2026, remoto confirmados. Faltam responsabilidades e tecnologias; o site apresenta somente os dados confirmados, sem placeholder.
+- Confirmar se existem experiências anteriores a abril de 2019 e fornecer empresas, cargos, datas e responsabilidades publicáveis. A seleção não é apresentada como histórico completo.
+- Cadmus 2026 (maio–agosto, remoto) e Cadmus 2019–2020 são registros distintos. Sobreposição com Nkey preservada sem explicação inferida.
+- Fidúcia: cargo exato confirmado e conteúdo complementado (multi-subcontas, permissões granulares, Clean Architecture, LGPD, BACEN, jobs e Flutter/REST). Caixa, RD, act digital e Accenture complementadas conforme briefing de 2026-12-07.
+- Não foram fornecidas métricas, resultados quantitativos ou níveis de liderança. Nenhum foi criado. Revisão editorial do proprietário continua pendente; Etapa 04 não integralmente validada.
