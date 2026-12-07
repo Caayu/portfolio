@@ -32,11 +32,19 @@ A11y, Best Practices e SEO 100 nos dois, antes e depois. `label-content-name-mis
 
 Cinco tamanhos (1920×1080, 1440×900, 768×1024, 390×844, 320×568) capturados e inspecionados, além de 1280, 1100, 1010, 700, 640, 500 e 360 px de largura para os pontos de quebra: sem overflow horizontal, sem cortes, console limpo. Por script (`browser-checks.json`): 13 links da seção alcançáveis por teclado com foco visível, âncoras do índice, alvos de toque ≥ 44 px até 768 px, reduced motion (nenhuma animação ou transição), conteúdo completo sem JS (5 títulos, 5 descrições, 5 imagens, 6 links), links externos respondendo 200, menu móvel e cópia de e-mail funcionando, e topo + hero idênticos pixel a pixel ao commit aprovado nos cinco tamanhos.
 
+### Refinamento do VendaGuard (autorizado após a revisão)
+
+- A imagem principal da prancha 05 passou a ser uma captura real da galeria de componentes do repositório `Caayu/venda-guard` (`docs/quality/evidence/v0.3.0/componentes-acoes-1440.jpg`, commit `3e8429d`, 992×364 px). A marca ficou como cabeçalho da folha, acima da captura.
+- `assets/vendaguard-componentes.jpg`: arquivo original, byte a byte (32 KB), aberto pelo link “Abrir captura completa do VendaGuard”. `assets/vendaguard-acoes.webp`: recorte da metade esquerda (variantes e estados dos botões), 496×364 px, WebP q 0,9, 11,7 KB, com `width`/`height`, `loading="lazy"` e texto alternativo.
+- O recorte existe porque a coluna tem ~460 px: a captura inteira ficaria a 46 % e ilegível; o detalhe fica a 93 % no desktop e 79 % em 390 px.
+- A legenda declara que os rótulos dos botões são exemplos do design system, não funções em operação; o texto “Estado atual” foi mantido.
+- Demais pranchas inalteradas (altura da linha 04/05 em 1440 px: 924 px). Métricas após o refinamento, mediana de 3: mobile CLS 0,018383, LCP 977 ms; desktop CLS 0,009747, LCP 426 ms; Performance, A11y, Best Practices e SEO 100. Verificações refeitas nos cinco tamanhos: 14 links por teclado, alvos de toque, sem JS (6 imagens), sem overflow, hero idêntico. Evidências em [evidence/etapa-03/refino-vendaguard](evidence/etapa-03/refino-vendaguard).
+
 ### Limites
 
 - Medição de laboratório local, não produção nem campo.
 - Capturas têm 950 px (480 px no jogo); no celular a interface do Cerne e do Material Studio fica pequena. A legenda oferece “Abrir captura em tamanho real”, que abre o arquivo da imagem.
-- VendaGuard usa a marca como imagem real, o único asset do projeto no site. O repositório tem capturas reais da galeria de componentes (`docs/quality/evidence/v0.3.0/`); trazê-las depende de autorização do proprietário.
+- A captura do VendaGuard tem 992 px de origem e o site mostra um recorte de 496 px; em telas de alta densidade fica levemente suave. É uma cópia estática de 2026-12-02: se a galeria mudar, a imagem precisa ser atualizada à mão.
 - A captura do jogo só fica em escala inteira (2×) a partir de ~1440 px; em outras larguras a ampliação é fracionada.
 - Container queries, subgrid, `:has()` e `text-wrap` exigem navegadores de 2023 em diante; sem eles o conteúdo continua legível, com títulos menores.
 - `assets/vale-verde.webp` (capa do antigo carrossel) ficou sem uso e não foi removido.

@@ -47,7 +47,7 @@ Regras da composição:
 - **01 AGI Engine**: título de ponta a ponta da prancha, apoiado sobre a captura; ficha técnica em mono na coluna lateral. É a maior tipografia abaixo do hero.
 - **02 Fazendinha**: coluna estreita de legenda e captura em escala inteira (2× a partir de ~1440 px, `image-rendering: pixelated`). “Jogar no navegador” é o único botão preto e lima da seção e vem logo após a primeira frase.
 - **03 Cerne**: página de publicação técnica. Captura inteira, sem recorte nem rotação, em tamanho nativo no desktop, com marcas de corte, legenda na margem e o roteiro do laboratório como nota lateral.
-- **04/05**: protótipo sobre papel e, para o VendaGuard, um bloco de tinta preta com a marca sobre malha de construção e o estado real do projeto declarado no texto.
+- **04/05**: protótipo sobre papel e, para o VendaGuard, um bloco de tinta preta. A imagem principal é um detalhe real da galeria de componentes (botões em variantes e estados), em escala legível; a marca vira o cabeçalho da folha, sobre malha de construção. Legenda e texto dizem que é um design system, sem telas de monitoramento.
 - **Marcas de prancha**: número em etiqueta recortada, categoria em mono, fio e marca de registro. Blocos de retícula deslocados (lima na engine, amarelo no jogo) simulam impressão fora de registro; no mobile viram uma tarja sob a imagem que sangra até as bordas.
 - **Títulos em `cqi`**: cada prancha é um contêiner; o título escala com a largura da prancha em vez de quebrar. Sem suporte a container queries, o título cai para 4rem.
 - **Sem**: modais, carrossel, animações de entrada, sombras, cantos arredondados, selos. O hover só inverte tinta e papel.

@@ -1,5 +1,5 @@
 {
- "date": "2026-12-07T16:38:55.449Z",
+ "date": "2026-12-07T17:24:40.694Z",
  "screens": [
   {
    "w": 1920,
@@ -91,7 +91,7 @@
     "H3:VendaGuard"
    ],
    "keyboard": {
-    "links": 13,
+    "links": 14,
     "allInSection": true,
     "allOutlined": true,
     "allScrolledIntoView": true,
@@ -108,6 +108,7 @@
      "Código no GitHubCaayu/cerne-dev",
      "Abrir captura do Material Studio em tamanho ",
      "Código no GitHubCaayu/agi-material-studio",
+     "Abrir captura completa do VendaGuard",
      "Código no GitHubCaayu/venda-guard"
     ]
    },
@@ -223,7 +224,7 @@
     "H3:VendaGuard"
    ],
    "keyboard": {
-    "links": 13,
+    "links": 14,
     "allInSection": true,
     "allOutlined": true,
     "allScrolledIntoView": true,
@@ -240,6 +241,7 @@
      "Código no GitHubCaayu/cerne-dev",
      "Abrir captura do Material Studio em tamanho ",
      "Código no GitHubCaayu/agi-material-studio",
+     "Abrir captura completa do VendaGuard",
      "Código no GitHubCaayu/venda-guard"
     ]
    },
@@ -355,7 +357,7 @@
     "H3:VendaGuard"
    ],
    "keyboard": {
-    "links": 13,
+    "links": 14,
     "allInSection": true,
     "allOutlined": true,
     "allScrolledIntoView": true,
@@ -372,6 +374,7 @@
      "Código no GitHubCaayu/cerne-dev",
      "Abrir captura do Material Studio em tamanho ",
      "Código no GitHubCaayu/agi-material-studio",
+     "Abrir captura completa do VendaGuard",
      "Código no GitHubCaayu/venda-guard"
     ]
    },
@@ -487,7 +490,7 @@
     "H3:VendaGuard"
    ],
    "keyboard": {
-    "links": 13,
+    "links": 14,
     "allInSection": true,
     "allOutlined": true,
     "allScrolledIntoView": true,
@@ -504,6 +507,7 @@
      "Código no GitHubCaayu/cerne-dev",
      "Abrir captura do Material Studio em tamanho ",
      "Código no GitHubCaayu/agi-material-studio",
+     "Abrir captura completa do VendaGuard",
      "Código no GitHubCaayu/venda-guard"
     ]
    },
@@ -621,7 +625,7 @@
     "H3:VendaGuard"
    ],
    "keyboard": {
-    "links": 13,
+    "links": 14,
     "allInSection": true,
     "allOutlined": true,
     "allScrolledIntoView": true,
@@ -638,6 +642,7 @@
      "Código no GitHubCaayu/cerne-dev",
      "Abrir captura do Material Studio em tamanho ",
      "Código no GitHubCaayu/agi-material-studio",
+     "Abrir captura completa do VendaGuard",
      "Código no GitHubCaayu/venda-guard"
     ]
    },
@@ -689,8 +694,8 @@
    "github": 5,
    "demo": "https://caayu.github.io/fazendinha/",
    "indexLinks": 5,
-   "words": 431,
-   "imagesLoaded": 5
+   "words": 457,
+   "imagesLoaded": 6
   },
   {
    "w": 390,
@@ -705,8 +710,8 @@
    "github": 5,
    "demo": "https://caayu.github.io/fazendinha/",
    "indexLinks": 5,
-   "words": 431,
-   "imagesLoaded": 5
+   "words": 457,
+   "imagesLoaded": 6
   }
  ],
  "links": [

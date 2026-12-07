@@ -10,7 +10,7 @@ Nada nesta lista foi inferido como fato profissional novo. Texto atual é refer�
 | 06 — Vale Verde | Escopo real dos sistemas, arquitetura Rust/WASM, salvamento, compatibilidade, dificuldades, capturas e demo aprovada. | Link de jogo existe; funcionamento completo e sistemas não auditados nesta etapa. |
 | 07 — Cerne | Público, fluxo dos laboratórios, modelo didático versus execução real, serviço local/GDB, requisitos e limitações. | Distinguir ensino/simulação de medição nativa. |
 | 08 — Material Studio | Estado do protótipo, arquitetura Rust/Tauri/React/Three.js, geração/exportação real, formatos e evidências. | Não apresentar protótipo como produto final. |
-| 08 — VendaGuard | Limite do trabalho atual, papel autoral, componentes existentes, telas, objetivos e maturidade. | Texto atual descreve identidade e design system; não alegar monitoramento implementado ou uso em produção. |
+| 08 — VendaGuard | Limite do trabalho atual, papel autoral, componentes existentes, telas, objetivos e maturidade. | Texto atual descreve identidade e design system; não alegar monitoramento implementado ou uso em produção. A landing usa uma captura real da galeria de componentes (v0.3.0). |
 | 09 | Explicação autoral do toro, intenção estética e limites conhecidos. | Implementação Canvas 2D está disponível para futura documentação; não é WebGL. |
 | 10 | Traduções aprovadas, nomenclatura profissional PT/EN e preferência de idioma. | Site atual somente PT-BR. |
 | 11 | Currículos PT/EN aprovados, links profissionais desejados e confirmação de e-mail. | Não há currículo/LinkedIn no site; e-mail existente não foi testado com envio. |

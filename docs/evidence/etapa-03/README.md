@@ -11,7 +11,8 @@ O "antes" visual da página inteira é a pasta [`../etapa-02/screens`](../etapa-
 | `lighthouse-compare.json` | Antes/depois, 3 execuções por perfil, medianas e deslocamentos por nó. |
 | `lighthouse-depois-{mobile,desktop}.json` | Relatório completo da execução mediana. |
 | `browser-checks.json` | Estrutura, teclado, âncoras, alvos de toque, reduced motion, sem JS, links, funções preservadas e comparação de pixels do hero. |
-| `tools/` | Scripts usados. |
+| `refino-vendaguard/` | Refinamento pós-revisão: prancha 05 antes (marca) e depois (captura real da galeria) e Lighthouse de 3 execuções do estado final. As capturas `screens/*`, `browser-checks.json` e `lighthouse-depois-*.json` já refletem o estado final. |
+| `tools/` | Scripts usados. `mkimg.mjs` gerou o recorte WebP; `shot-el.mjs` captura um elemento. |
 
 ## Método
 

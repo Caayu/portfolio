@@ -1029,28 +1029,41 @@ h3 {
   gap: 1.6rem;
   margin-top: 1.5rem;
 }
-.shot-brand {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-}
-.shot-brand .frame {
-  flex: 1;
-  min-height: 11rem;
-  display: grid;
-  place-items: center;
+.shot-ds .frame {
   border: 1px solid var(--line);
-  /* Malha de construção, como em uma folha de marca. */
+}
+.shot-ds .frame > img {
+  border: 0;
+  background: #f5f5f0;
+}
+/* Marca como cabeçalho da folha, sobre malha de construção. */
+.brand-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.8rem 0.9rem;
+  font: 500 0.68rem/1.3 var(--mono);
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--sub);
   background:
     linear-gradient(#ffffff0d 1px, transparent 1px) 50% 50% / 1.5rem 1.5rem,
     linear-gradient(90deg, #ffffff0d 1px, transparent 1px) 50% 50% / 1.5rem
       1.5rem,
     #171719;
 }
-.shot-brand img {
-  width: 64%;
+.brand-strip span {
+  text-align: right;
+}
+.brand-strip img {
+  width: min(9.5rem, 46%);
   border: 0;
   background: none;
+}
+.plate-ink .zoom {
+  color: var(--white);
+  text-decoration-color: var(--pink);
 }
 .plate-ink figcaption,
 .plate-ink .plate-copy,
@@ -1145,7 +1158,7 @@ h3 {
   }
   .ink-body {
     display: grid;
-    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    grid-template-columns: minmax(0, 6fr) minmax(15rem, 5fr);
     gap: var(--plate-gap);
     align-items: start;
   }
@@ -1245,6 +1258,10 @@ h3 {
   .plate-ink {
     margin-inline: -5.556%;
     padding: 1.6rem 5.556% 1.9rem;
+  }
+  .shot-ds .frame {
+    margin-inline: -5.556%;
+    border-inline: 0;
   }
   .plate .ink-title {
     font-size: 21cqi;
