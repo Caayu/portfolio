@@ -1,0 +1,51 @@
+== 1920x1080
+  #projetos: fb 780,849,1920 web 780,720,1920
+  #titulo-projetos: fb 890,168,1193 web 890,84,861
+== 1440x900
+  #projetos: fb 722,756,1440 web 722,653,1440
+  #titulo-projetos: fb 818,135,1093 web 818,68,692
+== 1350x940
+  #projetos: fb 685,721,1350 web 685,624,1350
+  #titulo-projetos: fb 777,127,1014 web 777,63,648
+== 768x1024
+  .availability: fb 134,19,328 web 122,19,328
+  .hero h1: fb 169,128,330 web 156,128,330
+  .role: fb 316,23,328 web 303,23,328
+  .summary: fb 349,74,328 web 336,99,328
+  .actions: fb 449,48,328 web 461,48,328
+  .intro: fb 134,362,328 web 122,387,328
+  #projetos: fb 560,611,768 web 560,541,768
+  #titulo-projetos: fb 638,85,533 web 638,42,434
+== 412x823
+  .availability: fb 97,19,482 web 97,19,371
+  .hero h1: fb 130,124,482 web 130,124,371
+  .role: fb 270,26,482 web 270,26,371
+  .summary: fb 304,74,464 web 304,74,371
+  .actions: fb 397,48,482 web 397,48,371
+  .intro: fb 97,348,482 web 97,348,371
+  .mesh-study: fb 463,308,416 web 463,279,371
+  .hero: fb 65,736,412 web 65,707,412
+  #projetos: fb 801,588,412 web 772,584,412
+  #titulo-projetos: fb 873,85,208 web 845,85,208
+== 390x844
+  .availability: fb 97,19,482 web 97,19,351
+  .hero h1: fb 130,124,482 web 130,124,351
+  .role: fb 270,26,482 web 270,26,351
+  .summary: fb 304,74,464 web 304,74,351
+  .actions: fb 397,48,482 web 397,48,351
+  .intro: fb 97,348,482 web 97,348,351
+  .mesh-study: fb 463,308,416 web 463,267,351
+  .hero: fb 65,736,390 web 65,695,390
+  #projetos: fb 801,578,390 web 760,574,390
+  #titulo-projetos: fb 873,85,208 web 832,85,208
+== 320x568
+  .availability: fb 97,19,482 web 97,19,288
+  .hero h1: fb 130,124,482 web 130,124,288
+  .role: fb 270,26,482 web 270,26,288
+  .summary: fb 304,74,464 web 304,99,288
+  .actions: fb 397,48,482 web 422,48,288
+  .intro: fb 97,348,482 web 97,373,288
+  .mesh-study: fb 463,308,416 web 488,260,288
+  .hero: fb 65,736,320 web 65,712,320
+  #projetos: fb 801,574,320 web 777,598,320
+  #titulo-projetos: fb 873,85,208 web 850,85,208

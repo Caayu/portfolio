@@ -1,0 +1,150 @@
+{
+ "screens": [
+  {
+   "w": 1920,
+   "h": 1080,
+   "errors": [
+    "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+   ],
+   "focusOrder": [
+    "Pular para o conteúdo",
+    "Caayu",
+    "Projetos",
+    "Experiência",
+    "Tecnologias",
+    "Contato",
+    "Ver projetos",
+    "GitHub",
+    "Contato"
+   ],
+   "canvasVisible": true,
+   "stillHidden": true,
+   "wirePressed": "true",
+   "printPressed": "true",
+   "canvasChangedOnMode": true,
+   "canvasChangedOnArrow": true,
+   "contactLinkHash": "#contato",
+   "projectsReached": "#projetos",
+   "overflow": false
+  },
+  {
+   "w": 1440,
+   "h": 900,
+   "errors": [
+    "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+   ],
+   "focusOrder": [
+    "Pular para o conteúdo",
+    "Caayu",
+    "Projetos",
+    "Experiência",
+    "Tecnologias",
+    "Contato",
+    "Ver projetos",
+    "GitHub",
+    "Contato"
+   ],
+   "canvasVisible": true,
+   "stillHidden": true,
+   "wirePressed": "true",
+   "printPressed": "true",
+   "canvasChangedOnMode": true,
+   "canvasChangedOnArrow": true,
+   "contactLinkHash": "#contato",
+   "projectsReached": "#projetos",
+   "overflow": false
+  },
+  {
+   "w": 768,
+   "h": 1024,
+   "errors": [
+    "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+   ],
+   "focusOrder": [
+    "Pular para o conteúdo",
+    "Caayu",
+    "Projetos",
+    "Experiência",
+    "Tecnologias",
+    "Contato",
+    "Ver projetos",
+    "GitHub",
+    "Nó toroidal em 3D"
+   ],
+   "canvasVisible": true,
+   "stillHidden": true,
+   "wirePressed": "true",
+   "printPressed": "true",
+   "canvasChangedOnMode": true,
+   "canvasChangedOnArrow": true,
+   "projectsReached": "#projetos",
+   "overflow": false
+  },
+  {
+   "w": 390,
+   "h": 844,
+   "errors": [
+    "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+   ],
+   "focusOrder": [
+    "Pular para o conteúdo",
+    "Caayu",
+    "Contato",
+    "",
+    "Ver projetos",
+    "GitHub",
+    "Nó toroidal em 3D",
+    "Retícula",
+    "Malha"
+   ],
+   "canvasVisible": true,
+   "stillHidden": true,
+   "wirePressed": "true",
+   "printPressed": "true",
+   "canvasChangedOnMode": true,
+   "canvasChangedOnArrow": true,
+   "projectsReached": "#projetos",
+   "overflow": false
+  },
+  {
+   "w": 320,
+   "h": 568,
+   "errors": [
+    "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+   ],
+   "focusOrder": [
+    "Pular para o conteúdo",
+    "Caayu",
+    "Contato",
+    "",
+    "Ver projetos",
+    "GitHub",
+    "Nó toroidal em 3D",
+    "Retícula",
+    "Malha"
+   ],
+   "canvasVisible": true,
+   "stillHidden": true,
+   "wirePressed": "true",
+   "printPressed": "true",
+   "canvasChangedOnMode": true,
+   "canvasChangedOnArrow": true,
+   "projectsReached": "#projetos",
+   "overflow": false
+  }
+ ],
+ "reducedMotion": {
+  "errors": [],
+  "canvasVisible": true,
+  "scrollBehavior": "auto",
+  "animatedElements": 0
+ },
+ "noJS": {
+  "fallbackVisible": true,
+  "canvasHidden": true,
+  "modesHidden": true,
+  "heroText": "DISPONÍVEL PARA OPORTUNIDADES CAIO HENRIQUE. Engenheiro de software sênior DA INTERFACE AO HARDWARE. Há mais de oito anos desenvolvo aplicações web e sistemas financeiros, do frontend ao backend: arquitetura, APIs, integrações bancárias, Pix, sistemas multi-tenant e segurança. Em projetos independentes, trabalho mais perto da máquina: computação gráfica, engines, jogos e código de alto desempenho em C++ e Rust. Ver projetos GitHub",
+  "projectLinks": 5,
+  "overflow": false
+ }
+}

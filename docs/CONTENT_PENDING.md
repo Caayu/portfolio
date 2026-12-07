@@ -4,7 +4,7 @@ Nada nesta lista foi inferido como fato profissional novo. Texto atual é refer�
 
 | Etapa | Material necessário | Situação e cuidado |
 | --- | --- | --- |
-| 02 | Posicionamento desejado, tipo de oportunidade, ênfase web versus gráficos/jogos, disponibilidade e formulação de senioridade. | Site diz “sênior”, “mais de oito anos” e “disponível”; confirmar atualidade antes da nova redação. |
+| 02 | Posicionamento confirmado no briefing da Etapa 02: sênior, 8+ anos web, sistemas financeiros, integrações bancárias/Pix, multi-tenant, APIs, segurança; C++/Rust, gráficos, engines e jogos como trabalho independente. | Redação aplicada no hero. **Ainda pendente:** confirmar se “Disponível para oportunidades” segue atual e que tipo de oportunidade buscar; aprovar a assinatura “Da interface ao hardware”. |
 | 04 | Empresas/clientes publicáveis, cargos, datas, contexto de equipe, responsabilidades, decisões, resultados e limites de confidencialidade. | Ausentes no site. Não preencher cronologia, números ou nomes por suposição. |
 | 05 — AGI Engine | Motivação, autoria, arquitetura, renderizador, física, ferramentas, decisões alternativas, capturas e medições reproduzíveis de CPU/GPU/VRAM. | Site menciona C++20/Direct3D 12 e física. Afirmações precisam de evidência para o estudo de caso. |
 | 06 — Vale Verde | Escopo real dos sistemas, arquitetura Rust/WASM, salvamento, compatibilidade, dificuldades, capturas e demo aprovada. | Link de jogo existe; funcionamento completo e sistemas não auditados nesta etapa. |

@@ -19,6 +19,7 @@ Neo-brutalismo editorial com estética retrofuturista: tipografia condensada, co
 - Barlow Condensed, itálico 900: títulos, nome e marca; manter impacto com textos curtos.
 - Space Grotesk: leitura, explicações, navegação e ações.
 - IBM Plex Mono: metadados, tecnologias e controles técnicos.
+- Fallbacks métricos (`Caayu * Fallback`, Arial/Courier New com `size-adjust`) só existem durante o carregamento para manter as quebras de linha; não fazem parte da identidade e não devem ser usados como fonte de design.
 - Visualizador toroidal procedural 2:3: peça autoral interativa, com modos Retícula/Malha, teclado, toque e imagem fallback.
 - Impressão: desalinhamento intencional, retícula, barras de sinal, hachuras, marcas de registro e cores chapadas. Ornamentos não devem disputar a leitura de evidências técnicas.
 

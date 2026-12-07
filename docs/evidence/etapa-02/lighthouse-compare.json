@@ -1,0 +1,995 @@
+{
+ "date": "2026-12-07T15:51:47.183Z",
+ "os": "Windows_NT 10.0.26300 x64",
+ "node": "v24.12.0",
+ "lighthouse": "13.7.0",
+ "chrome": "headless, --disable-gpu",
+ "method": "Servidor estático local (gzip, latência uniforme de 100 ms por resposta, sem regra específica por tipo). Antes = árvore do commit e58bb74 (git archive); depois = árvore de trabalho da Etapa 02. Configuração Lighthouse idêntica à baseline (mobile padrão simulate; desktop-config). 3 execuções por perfil, Chrome novo por execução, mediana.",
+ "primary": {
+  "before": [
+   {
+    "label": "before",
+    "mode": "mobile",
+    "median": {
+     "cls": 0.14862582293278132,
+     "lcp": 973.0443,
+     "fcp": 973.0443,
+     "tbt": 8,
+     "performance": 94,
+     "bytes": 328420
+    },
+    "runs": [
+     {
+      "fetchTime": "2026-12-07T15:47:53.883Z",
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "scores": {
+       "performance": 94,
+       "accessibility": 100,
+       "best-practices": 100,
+       "seo": 100
+      },
+      "cls": 0.14862582293278132,
+      "lcp": 973.0443,
+      "fcp": 973.0443,
+      "tbt": 9,
+      "bytes": 328420,
+      "shifts": [
+       {
+        "score": 0.147205,
+        "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+       },
+       {
+        "score": 0.001281,
+        "node": "body > main#conteudo > section#projetos"
+       },
+       {
+        "score": 0.00014,
+        "node": "div.wrap > figure.mesh-study > figcaption > div.mesh-modes"
+       }
+      ],
+      "warnings": []
+     },
+     {
+      "fetchTime": "2026-12-07T15:48:01.514Z",
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "scores": {
+       "performance": 94,
+       "accessibility": 100,
+       "best-practices": 100,
+       "seo": 100
+      },
+      "cls": 0.14862582293278132,
+      "lcp": 965.7264,
+      "fcp": 965.7264,
+      "tbt": 7,
+      "bytes": 328420,
+      "shifts": [
+       {
+        "score": 0.147205,
+        "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+       },
+       {
+        "score": 0.001281,
+        "node": "body > main#conteudo > section#projetos"
+       },
+       {
+        "score": 0.00014,
+        "node": "div.wrap > figure.mesh-study > figcaption > div.mesh-modes"
+       }
+      ],
+      "warnings": []
+     },
+     {
+      "fetchTime": "2026-12-07T15:48:08.949Z",
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "scores": {
+       "performance": 94,
+       "accessibility": 100,
+       "best-practices": 100,
+       "seo": 100
+      },
+      "cls": 0.14862582293278132,
+      "lcp": 978.1952999999999,
+      "fcp": 978.1952999999999,
+      "tbt": 8,
+      "bytes": 328420,
+      "shifts": [
+       {
+        "score": 0.147205,
+        "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+       },
+       {
+        "score": 0.001281,
+        "node": "body > main#conteudo > section#projetos"
+       },
+       {
+        "score": 0.00014,
+        "node": "div.wrap > figure.mesh-study > figcaption > div.mesh-modes"
+       }
+      ],
+      "warnings": []
+     }
+    ]
+   },
+   {
+    "label": "before",
+    "mode": "desktop",
+    "median": {
+     "cls": 0.10631524175692136,
+     "lcp": 410.4171,
+     "fcp": 410.4171,
+     "tbt": 0,
+     "performance": 97,
+     "bytes": 328420
+    },
+    "runs": [
+     {
+      "fetchTime": "2026-12-07T15:48:16.388Z",
+      "formFactor": "desktop",
+      "throttlingMethod": "simulate",
+      "scores": {
+       "performance": 97,
+       "accessibility": 100,
+       "best-practices": 100,
+       "seo": 100
+      },
+      "cls": 0.10631524175692136,
+      "lcp": 405.90010000000007,
+      "fcp": 405.90010000000007,
+      "tbt": 0,
+      "bytes": 328420,
+      "shifts": [
+       {
+        "score": 0.079754,
+        "node": "section.hero > div.wrap > div.intro > h1#nome"
+       },
+       {
+        "score": 0.025351,
+        "node": "body > main#conteudo > section#projetos"
+       },
+       {
+        "score": 0.001155,
+        "node": "article.project-card > button.project-open > span.project-cover > img"
+       },
+       {
+        "score": 0.000056,
+        "node": "section#projetos > div.wrap > div.section-row > div.slider-nav"
+       }
+      ],
+      "warnings": []
+     },
+     {
+      "fetchTime": "2026-12-07T15:48:24.196Z",
+      "formFactor": "desktop",
+      "throttlingMethod": "simulate",
+      "scores": {
+       "performance": 97,
+       "accessibility": 100,
+       "best-practices": 100,
+       "seo": 100
+      },
+      "cls": 0.106997546531877,
+      "lcp": 426.85310000000004,
+      "fcp": 426.85310000000004,
+      "tbt": 0,
+      "bytes": 328420,
+      "shifts": [
+       {
+        "score": 0.079754,
+        "node": "section.hero > div.wrap > div.intro > h1#nome"
+       },
+       {
+        "score": 0.025351,
+        "node": "body > main#conteudo > section#projetos"
+       },
+       {
+        "score": 0.001893,
+        "node": "article.project-card > button.project-open > span.project-cover > img"
+       }
+      ],
+      "warnings": []
+     },
+     {
+      "fetchTime": "2026-12-07T15:48:31.546Z",
+      "formFactor": "desktop",
+      "throttlingMethod": "simulate",
+      "scores": {
+       "performance": 97,
+       "accessibility": 100,
+       "best-practices": 100,
+       "seo": 100
+      },
+      "cls": 0.10631524175692136,
+      "lcp": 410.4171,
+      "fcp": 410.4171,
+      "tbt": 0,
+      "bytes": 328420,
+      "shifts": [
+       {
+        "score": 0.079754,
+        "node": "section.hero > div.wrap > div.intro > h1#nome"
+       },
+       {
+        "score": 0.025351,
+        "node": "body > main#conteudo > section#projetos"
+       },
+       {
+        "score": 0.001155,
+        "node": "article.project-card > button.project-open > span.project-cover > img"
+       },
+       {
+        "score": 0.000056,
+        "node": "section#projetos > div.wrap > div.section-row > div.slider-nav"
+       }
+      ],
+      "warnings": []
+     }
+    ]
+   }
+  ],
+  "after": [
+   {
+    "label": "after",
+    "mode": "mobile",
+    "median": {
+     "cls": 0.018043267686364915,
+     "lcp": 974.0125,
+     "fcp": 974.0125,
+     "tbt": 7,
+     "performance": 100,
+     "bytes": 328903
+    },
+    "runs": [
+     {
+      "fetchTime": "2026-12-07T15:51:49.324Z",
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "scores": {
+       "performance": 100,
+       "accessibility": 100,
+       "best-practices": 100,
+       "seo": 100
+      },
+      "cls": 0.018043267686364915,
+      "lcp": 974.0125,
+      "fcp": 974.0125,
+      "tbt": 6.5,
+      "bytes": 328903,
+      "shifts": [
+       {
+        "score": 0.012294,
+        "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+       },
+       {
+        "score": 0.00575,
+        "node": "section.hero > div.wrap > div.intro > h1#nome"
+       }
+      ],
+      "warnings": []
+     },
+     {
+      "fetchTime": "2026-12-07T15:51:56.966Z",
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "scores": {
+       "performance": 100,
+       "accessibility": 100,
+       "best-practices": 100,
+       "seo": 100
+      },
+      "cls": 0.018043267686364915,
+      "lcp": 975.6395,
+      "fcp": 975.6395,
+      "tbt": 7,
+      "bytes": 328903,
+      "shifts": [
+       {
+        "score": 0.012294,
+        "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+       },
+       {
+        "score": 0.00575,
+        "node": "section.hero > div.wrap > div.intro > h1#nome"
+       }
+      ],
+      "warnings": []
+     },
+     {
+      "fetchTime": "2026-12-07T15:52:04.355Z",
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "scores": {
+       "performance": 100,
+       "accessibility": 100,
+       "best-practices": 100,
+       "seo": 100
+      },
+      "cls": 0.018043267686364915,
+      "lcp": 964.24,
+      "fcp": 964.24,
+      "tbt": 8.5,
+      "bytes": 328903,
+      "shifts": [
+       {
+        "score": 0.012294,
+        "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+       },
+       {
+        "score": 0.00575,
+        "node": "section.hero > div.wrap > div.intro > h1#nome"
+       }
+      ],
+      "warnings": []
+     }
+    ]
+   },
+   {
+    "label": "after",
+    "mode": "desktop",
+    "median": {
+     "cls": 0.02364619335696579,
+     "lcp": 418.65049999999997,
+     "fcp": 418.65049999999997,
+     "tbt": 0,
+     "performance": 100,
+     "bytes": 328903
+    },
+    "runs": [
+     {
+      "fetchTime": "2026-12-07T15:52:11.766Z",
+      "formFactor": "desktop",
+      "throttlingMethod": "simulate",
+      "scores": {
+       "performance": 100,
+       "accessibility": 100,
+       "best-practices": 100,
+       "seo": 100
+      },
+      "cls": 0.02364619335696579,
+      "lcp": 412.67600000000004,
+      "fcp": 412.67600000000004,
+      "tbt": 0,
+      "bytes": 328903,
+      "shifts": [
+       {
+        "score": 0.014812,
+        "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+       },
+       {
+        "score": 0.008518,
+        "node": "section.hero > div.wrap > div.intro > h1#nome"
+       },
+       {
+        "score": 0.000299,
+        "node": "article.project-card > button.project-open > span.project-cover > img"
+       },
+       {
+        "score": 0.000017,
+        "node": "body > header#inicio > div.wrap > nav#site-nav"
+       }
+      ],
+      "warnings": []
+     },
+     {
+      "fetchTime": "2026-12-07T15:52:19.298Z",
+      "formFactor": "desktop",
+      "throttlingMethod": "simulate",
+      "scores": {
+       "performance": 100,
+       "accessibility": 100,
+       "best-practices": 100,
+       "seo": 100
+      },
+      "cls": 0.024088792287696652,
+      "lcp": 418.65049999999997,
+      "fcp": 418.65049999999997,
+      "tbt": 0,
+      "bytes": 328903,
+      "shifts": [
+       {
+        "score": 0.014812,
+        "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+       },
+       {
+        "score": 0.008518,
+        "node": "section.hero > div.wrap > div.intro > h1#nome"
+       },
+       {
+        "score": 0.000759,
+        "node": "body > header#inicio > div.wrap > nav#site-nav"
+       }
+      ],
+      "warnings": []
+     },
+     {
+      "fetchTime": "2026-12-07T15:52:26.921Z",
+      "formFactor": "desktop",
+      "throttlingMethod": "simulate",
+      "scores": {
+       "performance": 100,
+       "accessibility": 100,
+       "best-practices": 100,
+       "seo": 100
+      },
+      "cls": 0.02364619335696579,
+      "lcp": 419.0974,
+      "fcp": 419.0974,
+      "tbt": 0,
+      "bytes": 328903,
+      "shifts": [
+       {
+        "score": 0.014812,
+        "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+       },
+       {
+        "score": 0.008518,
+        "node": "section.hero > div.wrap > div.intro > h1#nome"
+       },
+       {
+        "score": 0.000299,
+        "node": "article.project-card > button.project-open > span.project-cover > img"
+       },
+       {
+        "score": 0.000017,
+        "node": "body > header#inicio > div.wrap > nav#site-nav"
+       }
+      ],
+      "warnings": []
+     }
+    ]
+   }
+  ]
+ },
+ "rejectedVariant": {
+  "note": "Mesma alteração + preload de poster.ttf. Descartada: CLS ~0,006-0,009 menor, LCP mobile simulado +255 ms.",
+  "runs": [
+   {
+    "label": "after",
+    "mode": "mobile",
+    "median": {
+     "cls": 0.01229362231855976,
+     "lcp": 1230.927,
+     "fcp": 1230.927,
+     "tbt": 0,
+     "performance": 100,
+     "bytes": 328961
+    },
+    "runs": [
+     {
+      "fetchTime": "2026-12-07T15:48:39.112Z",
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "scores": {
+       "performance": 100,
+       "accessibility": 100,
+       "best-practices": 100,
+       "seo": 100
+      },
+      "cls": 0.01229362231855976,
+      "lcp": 970.7757999999999,
+      "fcp": 970.7757999999999,
+      "tbt": 6,
+      "bytes": 328961,
+      "shifts": [
+       {
+        "score": 0.012294,
+        "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+       }
+      ],
+      "warnings": []
+     },
+     {
+      "fetchTime": "2026-12-07T15:48:46.508Z",
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "scores": {
+       "performance": 100,
+       "accessibility": 100,
+       "best-practices": 100,
+       "seo": 100
+      },
+      "cls": 0.01229362231855976,
+      "lcp": 1234.7889,
+      "fcp": 1234.7889,
+      "tbt": 0,
+      "bytes": 328961,
+      "shifts": [
+       {
+        "score": 0.012294,
+        "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+       }
+      ],
+      "warnings": []
+     },
+     {
+      "fetchTime": "2026-12-07T15:48:53.913Z",
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "scores": {
+       "performance": 100,
+       "accessibility": 100,
+       "best-practices": 100,
+       "seo": 100
+      },
+      "cls": 0.01229362231855976,
+      "lcp": 1230.927,
+      "fcp": 1230.927,
+      "tbt": 0,
+      "bytes": 328961,
+      "shifts": [
+       {
+        "score": 0.012294,
+        "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+       }
+      ],
+      "warnings": []
+     }
+    ]
+   },
+   {
+    "label": "after",
+    "mode": "desktop",
+    "median": {
+     "cls": 0.015128364780565805,
+     "lcp": 428.16059999999993,
+     "fcp": 428.16059999999993,
+     "tbt": 0,
+     "performance": 100,
+     "bytes": 328961
+    },
+    "runs": [
+     {
+      "fetchTime": "2026-12-07T15:49:01.376Z",
+      "formFactor": "desktop",
+      "throttlingMethod": "simulate",
+      "scores": {
+       "performance": 100,
+       "accessibility": 100,
+       "best-practices": 100,
+       "seo": 100
+      },
+      "cls": 0.00031608129139391563,
+      "lcp": 483.1267,
+      "fcp": 483.1267,
+      "tbt": 0,
+      "bytes": 328961,
+      "shifts": [
+       {
+        "score": 0.000299,
+        "node": "article.project-card > button.project-open > span.project-cover > img"
+       },
+       {
+        "score": 0.000017,
+        "node": "body > header#inicio > div.wrap > nav#site-nav"
+       }
+      ],
+      "warnings": []
+     },
+     {
+      "fetchTime": "2026-12-07T15:49:08.988Z",
+      "formFactor": "desktop",
+      "throttlingMethod": "simulate",
+      "scores": {
+       "performance": 100,
+       "accessibility": 100,
+       "best-practices": 100,
+       "seo": 100
+      },
+      "cls": 0.015128364780565805,
+      "lcp": 428.16059999999993,
+      "fcp": 428.16059999999993,
+      "tbt": 0,
+      "bytes": 328961,
+      "shifts": [
+       {
+        "score": 0.014812,
+        "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+       },
+       {
+        "score": 0.000299,
+        "node": "article.project-card > button.project-open > span.project-cover > img"
+       },
+       {
+        "score": 0.000017,
+        "node": "body > header#inicio > div.wrap > nav#site-nav"
+       }
+      ],
+      "warnings": []
+     },
+     {
+      "fetchTime": "2026-12-07T15:49:16.582Z",
+      "formFactor": "desktop",
+      "throttlingMethod": "simulate",
+      "scores": {
+       "performance": 100,
+       "accessibility": 100,
+       "best-practices": 100,
+       "seo": 100
+      },
+      "cls": 0.015128364780565805,
+      "lcp": 413.644,
+      "fcp": 413.644,
+      "tbt": 0,
+      "bytes": 328961,
+      "shifts": [
+       {
+        "score": 0.014812,
+        "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+       },
+       {
+        "score": 0.000299,
+        "node": "article.project-card > button.project-open > span.project-cover > img"
+       },
+       {
+        "score": 0.000017,
+        "node": "body > header#inicio > div.wrap > nav#site-nav"
+       }
+      ],
+      "warnings": []
+     }
+    ]
+   }
+  ]
+ },
+ "secondaryDevtools": {
+  "note": "Throttling devtools aplicado de fato (mobile RTT 562,5 ms/1474,56 Kbps/CPU x4; desktop 150 ms/9216 Kbps), servidor sem gzip e sem latência. Antes mobile não reproduz o CLS de produção; mantido como sensibilidade. Depois medido com preload (variante descartada).",
+  "runs": [
+   {
+    "label": "before",
+    "mode": "mobile",
+    "median": {
+     "cls": 0,
+     "lcp": 1794.856,
+     "fcp": 1794.856,
+     "tbt": 68.5790000000004,
+     "performance": 98,
+     "bytes": 581675
+    },
+    "runs": [
+     {
+      "fetchTime": "2026-12-07T15:43:11.621Z",
+      "formFactor": "mobile",
+      "throttlingMethod": "devtools",
+      "scores": {
+       "performance": 98,
+       "accessibility": 100,
+       "best-practices": 100,
+       "seo": 100
+      },
+      "cls": 0,
+      "lcp": 1794.856,
+      "fcp": 1794.856,
+      "tbt": 68.5790000000004,
+      "bytes": 581675,
+      "shifts": [],
+      "warnings": []
+     },
+     {
+      "fetchTime": "2026-12-07T15:43:33.960Z",
+      "formFactor": "mobile",
+      "throttlingMethod": "devtools",
+      "scores": {
+       "performance": 98,
+       "accessibility": 100,
+       "best-practices": 100,
+       "seo": 100
+      },
+      "cls": 0,
+      "lcp": 1837.557,
+      "fcp": 1837.557,
+      "tbt": 73.25699999999983,
+      "bytes": 581675,
+      "shifts": [],
+      "warnings": []
+     },
+     {
+      "fetchTime": "2026-12-07T15:43:56.912Z",
+      "formFactor": "mobile",
+      "throttlingMethod": "devtools",
+      "scores": {
+       "performance": 99,
+       "accessibility": 100,
+       "best-practices": 100,
+       "seo": 100
+      },
+      "cls": 0,
+      "lcp": 1790.789,
+      "fcp": 1790.789,
+      "tbt": 63.24599999999941,
+      "bytes": 581675,
+      "shifts": [],
+      "warnings": []
+     }
+    ]
+   },
+   {
+    "label": "before",
+    "mode": "desktop",
+    "median": {
+     "cls": 0.10516065184588771,
+     "lcp": 479.913,
+     "fcp": 479.913,
+     "tbt": 0,
+     "performance": 97,
+     "bytes": 581675
+    },
+    "runs": [
+     {
+      "fetchTime": "2026-12-07T15:44:19.425Z",
+      "formFactor": "desktop",
+      "throttlingMethod": "devtools",
+      "scores": {
+       "performance": 97,
+       "accessibility": 100,
+       "best-practices": 100,
+       "seo": 100
+      },
+      "cls": 0.10516065184588771,
+      "lcp": 479.913,
+      "fcp": 479.913,
+      "tbt": 0,
+      "bytes": 581675,
+      "shifts": [
+       {
+        "score": 0.079754,
+        "node": "section.hero > div.wrap > div.intro > h1#nome"
+       },
+       {
+        "score": 0.025351,
+        "node": "body > main#conteudo > section#projetos"
+       },
+       {
+        "score": 0.000056,
+        "node": "section#projetos > div.wrap > div.section-row > div.slider-nav"
+       }
+      ],
+      "warnings": []
+     },
+     {
+      "fetchTime": "2026-12-07T15:44:36.378Z",
+      "formFactor": "desktop",
+      "throttlingMethod": "devtools",
+      "scores": {
+       "performance": 97,
+       "accessibility": 100,
+       "best-practices": 100,
+       "seo": 100
+      },
+      "cls": 0.10516065184588771,
+      "lcp": 457.506,
+      "fcp": 457.506,
+      "tbt": 0,
+      "bytes": 581675,
+      "shifts": [
+       {
+        "score": 0.079754,
+        "node": "section.hero > div.wrap > div.intro > h1#nome"
+       },
+       {
+        "score": 0.025351,
+        "node": "body > main#conteudo > section#projetos"
+       },
+       {
+        "score": 0.000056,
+        "node": "section#projetos > div.wrap > div.section-row > div.slider-nav"
+       }
+      ],
+      "warnings": []
+     },
+     {
+      "fetchTime": "2026-12-07T15:44:53.203Z",
+      "formFactor": "desktop",
+      "throttlingMethod": "devtools",
+      "scores": {
+       "performance": 97,
+       "accessibility": 100,
+       "best-practices": 100,
+       "seo": 100
+      },
+      "cls": 0.10516065184588771,
+      "lcp": 530.37,
+      "fcp": 530.37,
+      "tbt": 0,
+      "bytes": 581675,
+      "shifts": [
+       {
+        "score": 0.079754,
+        "node": "section.hero > div.wrap > div.intro > h1#nome"
+       },
+       {
+        "score": 0.025351,
+        "node": "body > main#conteudo > section#projetos"
+       },
+       {
+        "score": 0.000056,
+        "node": "section#projetos > div.wrap > div.section-row > div.slider-nav"
+       }
+      ],
+      "warnings": []
+     }
+    ]
+   },
+   {
+    "label": "after",
+    "mode": "mobile",
+    "median": {
+     "cls": 0.01229362231855976,
+     "lcp": 1947.108,
+     "fcp": 1947.108,
+     "tbt": 71.41199999999958,
+     "performance": 98,
+     "bytes": 582414
+    },
+    "runs": [
+     {
+      "fetchTime": "2026-12-07T15:45:10.082Z",
+      "formFactor": "mobile",
+      "throttlingMethod": "devtools",
+      "scores": {
+       "performance": 98,
+       "accessibility": 100,
+       "best-practices": 100,
+       "seo": 100
+      },
+      "cls": 0.01229362231855976,
+      "lcp": 1927.827,
+      "fcp": 1927.827,
+      "tbt": 62.31899999618486,
+      "bytes": 582414,
+      "shifts": [
+       {
+        "score": 0.012294,
+        "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+       }
+      ],
+      "warnings": []
+     },
+     {
+      "fetchTime": "2026-12-07T15:45:31.715Z",
+      "formFactor": "mobile",
+      "throttlingMethod": "devtools",
+      "scores": {
+       "performance": 98,
+       "accessibility": 100,
+       "best-practices": 100,
+       "seo": 100
+      },
+      "cls": 0.01229362231855976,
+      "lcp": 1947.108,
+      "fcp": 1947.108,
+      "tbt": 80.23799999999915,
+      "bytes": 582414,
+      "shifts": [
+       {
+        "score": 0.012294,
+        "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+       }
+      ],
+      "warnings": []
+     },
+     {
+      "fetchTime": "2026-12-07T15:45:52.997Z",
+      "formFactor": "mobile",
+      "throttlingMethod": "devtools",
+      "scores": {
+       "performance": 97,
+       "accessibility": 100,
+       "best-practices": 100,
+       "seo": 100
+      },
+      "cls": 0.01229362231855976,
+      "lcp": 1959.87,
+      "fcp": 1959.87,
+      "tbt": 71.41199999999958,
+      "bytes": 582414,
+      "shifts": [
+       {
+        "score": 0.012294,
+        "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+       }
+      ],
+      "warnings": []
+     }
+    ]
+   },
+   {
+    "label": "after",
+    "mode": "desktop",
+    "median": {
+     "cls": 0.00031608129139391563,
+     "lcp": 557.62,
+     "fcp": 557.62,
+     "tbt": 0,
+     "performance": 100,
+     "bytes": 582414
+    },
+    "runs": [
+     {
+      "fetchTime": "2026-12-07T15:46:14.833Z",
+      "formFactor": "desktop",
+      "throttlingMethod": "devtools",
+      "scores": {
+       "performance": 100,
+       "accessibility": 100,
+       "best-practices": 100,
+       "seo": 100
+      },
+      "cls": 0.00031608129139391563,
+      "lcp": 608.319,
+      "fcp": 608.319,
+      "tbt": 0,
+      "bytes": 582414,
+      "shifts": [
+       {
+        "score": 0.000299,
+        "node": "article.project-card > button.project-open > span.project-cover > img"
+       },
+       {
+        "score": 0.000017,
+        "node": "body > header#inicio > div.wrap > nav#site-nav"
+       }
+      ],
+      "warnings": []
+     },
+     {
+      "fetchTime": "2026-12-07T15:46:31.442Z",
+      "formFactor": "desktop",
+      "throttlingMethod": "devtools",
+      "scores": {
+       "performance": 100,
+       "accessibility": 100,
+       "best-practices": 100,
+       "seo": 100
+      },
+      "cls": 0.00031608129139391563,
+      "lcp": 527.694,
+      "fcp": 527.694,
+      "tbt": 0,
+      "bytes": 582414,
+      "shifts": [
+       {
+        "score": 0.000299,
+        "node": "article.project-card > button.project-open > span.project-cover > img"
+       },
+       {
+        "score": 0.000017,
+        "node": "body > header#inicio > div.wrap > nav#site-nav"
+       }
+      ],
+      "warnings": []
+     },
+     {
+      "fetchTime": "2026-12-07T15:46:48.031Z",
+      "formFactor": "desktop",
+      "throttlingMethod": "devtools",
+      "scores": {
+       "performance": 100,
+       "accessibility": 100,
+       "best-practices": 100,
+       "seo": 100
+      },
+      "cls": 0.00031608129139391563,
+      "lcp": 557.62,
+      "fcp": 557.62,
+      "tbt": 0,
+      "bytes": 582414,
+      "shifts": [
+       {
+        "score": 0.000299,
+        "node": "article.project-card > button.project-open > span.project-cover > img"
+       },
+       {
+        "score": 0.000017,
+        "node": "body > header#inicio > div.wrap > nav#site-nav"
+       }
+      ],
+      "warnings": []
+     }
+    ]
+   }
+  ]
+ }
+}

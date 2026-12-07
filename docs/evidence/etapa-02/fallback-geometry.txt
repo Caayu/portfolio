@@ -1,0 +1,29 @@
+== 1920x1080
+  .text-link: fb 707,48,98 web 707,48,100
+  #titulo-projetos: fb 934,84,772 web 934,84,861
+== 1440x900
+  .text-link: fb 644,48,98 web 644,48,100
+  #titulo-projetos: fb 842,68,621 web 842,68,692
+== 1350x940
+  .text-link: fb 624,48,98 web 624,48,100
+  #titulo-projetos: fb 815,63,582 web 815,63,648
+== 768x1024
+  #titulo-projetos: fb 779,42,389 web 779,42,434
+== 412x823
+  .summary: fb 332,190,371 web 332,167,371
+  .actions: fb 541,48,371 web 519,48,371
+  .intro: fb 91,499,371 web 91,476,371
+  .mesh-study: fb 608,279,371 web 585,279,371
+  .hero: fb 65,852,412 web 65,829,412
+  #projetos: fb 917,584,412 web 894,584,412
+  #titulo-projetos: fb 989,85,208 web 967,85,208
+== 390x844
+  
+== 320x568
+  .summary: fb 304,206,288 web 304,228,288
+  .actions: fb 530,48,288 web 552,48,288
+  .intro: fb 91,488,288 web 91,510,288
+  .mesh-study: fb 597,260,288 web 619,260,288
+  .hero: fb 65,821,320 web 65,843,320
+  #projetos: fb 886,574,320 web 908,598,320
+  #titulo-projetos: fb 958,85,208 web 980,85,208
