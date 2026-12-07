@@ -1,5 +1,15 @@
 # Status — Portfolio 2.0
 
+## Etapa 06 — concluída na branch; não publicada
+
+- Data: 2026-12-07. Branch feat/portfolio-v2, base aprovada f0cbf88fbaf14efa93aa1cc3c089213f6d22808b. Commit de entrega: o que contém esta seção.
+- projects/vale-verde/index.html: nove capítulos sobre gameplay, Rust/WASM, arte e persistência; arquitetura pública, fluxo sistêmico da omelete e ciclo real de save; quatro imagens reais e comparação histórica HD-2D. case-study.css reutilizado sem alteração; CSS específico local. Home recebe somente CTA destacado, preservando Jogar e GitHub direto.
+- Fazendinha inspecionada apenas em leitura: main 1e7dbc9c4a246de2383ad3fdaab367177b27e4b0; feat/cozy-hd2d-full-world 84a439e7ace1eab7c3368efdc29f5708ad5070f2; experimento 619b008c6fbbcc0c77e2c0e51561d6e083a2ce38. WASM público 434.738 B idêntico ao da main. 2D publicado separado do Bevy/nativo/WebGPU e das melhorias de persistência da branch. Decisões fundamentadas nas ADRs: simulação única, FAZ1, arte/áudio procedurais. [Fontes](evidence/etapa-06/VALE_VERDE_SOURCES.md).
+- Home, Vale Verde e AGI nos cinco viewports: sem overflow/erros/avisos, teclado e conteúdo sem JS aprovados. Reduced motion, imagens, links/âncoras e /portfolio/ verificados. 38 URLs externas 200. Hero/topbar iguais em pixels nos cinco; 237 arquivos existentes preservados, incluindo estudo AGI, CSS compartilhado e scripts. [Evidências e screenshots](evidence/etapa-06/README.md).
+- Lighthouse local: **100 nas quatro categorias nas 12 execuções**, mediana de três por página/perfil, mesmo método da Etapa 05. Home mobile/desktop: CLS 0,018383/0,009747, LCP 973/423 ms. Vale Verde: CLS 0,006559/0,009280, LCP 1.419/538 ms. TBT 0. Metas cumpridas em laboratório; não são métricas do jogo.
+- Smoke público: criar fazenda, andar, entrar na casa e retomar após recarga, em perfil isolado. Suítes do jogo não executadas; histórico local HD 57/51 testes Rust + sete suítes JS é atribuído aos documentos. CI atual HD falhou em Clippy e pulou unidade; limitações e planos preservados. Licença geral não confirmada; Fira Sans OFL creditada. Autoria independente assistida por IA explicitada.
+- Etapa 05 aprovada tecnicamente. Pendências editoriais da 04.1 preservadas. Entrega por commit e push restritos a origin/feat/portfolio-v2. Sem alteração/publicação da Fazendinha, merge na main ou publicação do portfólio. Etapa 07 não iniciada.
+
 ## Etapa 05 — concluída na branch; não publicada
 
 - Data: 2026-12-07. Branch `feat/portfolio-v2`, base aprovada `409ac2c6ebdfc664cfaf2675e3d24a1d3197479e`. Commit de entrega: o commit que contém esta seção.
@@ -8,7 +18,7 @@
 - Home e estudo nos cinco viewports: sem overflow/erros/avisos; teclado, links, imagens, diagramas, reduced motion e conteúdo sem JS aprovados. Hero/topo idênticos em pixels nos cinco; HTML/geometria das demais seções preservados. Uma tabela em 320 px e a quebra de título durante troca de fonte foram corrigidas antes da entrega.
 - Lighthouse local, mediana de três por perfil: **100 nas quatro categorias em todas as 12 execuções finais**. Home mobile/desktop: CLS 0,018383/0,009747, LCP 968/423 ms. Estudo mobile/desktop: CLS 0,006566/0,012291, LCP 1.430/532 ms. TBT 0. Método, relatórios e [screenshots](evidence/etapa-05/README.md) arquivados. Metas cumpridas em laboratório, sem alegação de resultado de campo.
 - Limites: nenhum teste nativo/benchmark/playtest da engine executado nesta sessão; D aguarda validação manual, gravidade lateral reprovada/congelada, brutos locais do PERF-01 não auditados. Desenvolvimento independente assistido por IA e créditos de assets explicitados. Sem leitor de tela, navegador adicional ou aparelho físico.
-- **Etapa 04.1 aprovada tecnicamente; suas pendências editoriais abaixo foram preservadas.** Etapa 06 não iniciada. Entrega por commit e push somente para `origin/feat/portfolio-v2`, sem merge ou publicação. A URL canônica do estudo permanece futura.
+- **Etapa 04.1 aprovada tecnicamente; suas pendências editoriais abaixo foram preservadas.** Etapa 06 documentada acima. Entrega por commit e push somente para `origin/feat/portfolio-v2`, sem merge ou publicação. A URL canônica do estudo permanece futura.
 
 ## Etapa 04.1 — complementação implementada; conteúdo ainda parcial
 

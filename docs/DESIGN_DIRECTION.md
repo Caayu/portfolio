@@ -79,3 +79,14 @@ AGI Engine inaugura uma linguagem reutilizável em `case-study.css`; não foram 
 - **Alternativas:** descartada uma cópia visual do README (não sustenta a hierarquia editorial nem resolve a divergência de versões); descartado um conjunto de cards uniformes (perde relações entre pipeline, decisão e evidência). A publicação adota figura → explicação → fonte como ritmo de leitura.
 
 Paleta e fontes originais, HTML/CSS nativos, conteúdo completo sem JavaScript e nenhuma dependência nova de runtime. A identidade do hero e as demais pranchas continuam preservadas.
+
+## Vale Verde — caderno de criação (Etapa 06)
+
+- Reutiliza case-study.css sem alterá-lo. As extensões locais em projects/vale-verde/vale-verde.css atendem a necessidades do conteúdo: escala inteira do framebuffer, comparação entre renderizadores, fluxo de gameplay e demonstração.
+- Mantém preto/papel, Barlow, Space Grotesk e metadados mono. Amarelo da prancha passa ao título e à régua da capa; verde escuro marca o corpo, o fluxo de receita usa papel verde e a matéria de arte usa papel quente. Isso distingue criação de jogos da publicação de engenharia da AGI.
+- Abertura com captura real 480×270, até 2× em telas largas, sem cortes; 1× quando cabe no intervalo intermediário. Em telas estreitas a redução fracionada é inevitável: image-rendering pixelated preserva bordas. O original continua acessível.
+- Ritmo: gameplay amplo → estado do projeto → arquitetura → receita sistêmica → comparação 2D/HD-2D → inverno → save → decisões → custo/compatibilidade → interior jogável → limites/autoria.
+- Diagrama de arquitetura descreve a main real: exports C, Game e rasterizador, depois Canvas/HUD/Web Audio. O HD-2D aparece como evolução separada. Fluxo da omelete liga animais, NPC, ingredientes, XP, energia e ferramenta. Persistência distingue serialização Rust, índice JS, armazenamento e retomada.
+- Capturas HD-2D são históricas e rotuladas, sem alegar que mostram todo upgrade atual. Nenhuma imagem gerada. O jogo e vídeos não são carregados automaticamente.
+- A home recebe somente um CTA na prancha Fazendinha; Jogar, GitHub, imagem e identidade preservados. Hero, histórico profissional e estudo da AGI não são redesenhados.
+- Texto completo e índice em HTML, sem JavaScript. As mesmas regras de foco e tabela responsiva da Etapa 05 são reaproveitadas. Métricas da publicação são separadas dos registros históricos de desempenho do jogo.

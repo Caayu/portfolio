@@ -1,0 +1,37 @@
+/* Extensões locais: escala inteira do framebuffer, comparação e caderno de criação. */
+.vale-verde { --case-accent: #425b23; }
+.vale-verde .case-hero h1 { color: var(--yellow); font-size: clamp(5.4rem, 13vw, 12rem); }
+.vale-verde .case-cover { border-color: var(--yellow); }
+.vale-verde .case-cover img { max-width: 960px; display: block; margin-inline: auto; }
+.vv-cover-field { background: #283b25; padding-block: 1.5rem; }
+.vv-pixels { image-rendering: pixelated; }
+.vv-hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 2rem; margin-top: 1.6rem; }
+.vale-verde .play-link { width: fit-content; }
+.vale-verde .case-hero .play-link { background: var(--yellow); color: var(--black); }
+.vv-hero-actions > a:last-child { text-decoration: underline; text-underline-offset: .25em; padding-block: .65rem; }
+.vv-gap { margin-top: 2rem; }
+.vv-gameplay { background: #dbe0c6; }
+.vv-art-paper { background: #e4e0c9; }
+.vv-comparison { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 2rem; margin-top: 2rem; }
+.vv-comparison figure { min-width: 0; }
+.vv-comparison img { width: 100%; height: auto; aspect-ratio: 16 / 9; display: block; }
+.vv-metrics div { grid-template-columns: 10rem minmax(0,1fr); border-color: #676b5c; }
+.vv-metrics dt { color: var(--yellow); }
+.vv-metrics dd { font-size: 1rem; }
+.vv-demo { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.4fr); gap: 3rem; align-items: center; }
+.vv-demo h3 { font: 900 italic clamp(2.5rem,4vw,4rem)/1 var(--display); }
+.vv-demo .play-link { margin-block: 1.5rem; }
+.vv-demo figure { min-width: 0; }
+.vv-demo img { width: 100%; height: auto; display: block; }
+@media (min-width: 1450px) { .vv-comparison .vv-pixels { width: 480px; margin-inline: auto; } }
+@media (max-width: 1100px) and (min-width: 560px) { .vale-verde .case-cover img { width: 480px; } }
+@media (max-width: 800px) {
+ .vv-comparison, .vv-demo { grid-template-columns: minmax(0,1fr); gap: 2rem; }
+ .vv-comparison .vv-pixels { max-width: 480px; margin-inline: auto; }
+ .vv-demo img { max-width: 480px; margin-inline: auto; }
+}
+@media (max-width: 480px) {
+ .vale-verde .case-hero h1 { font-size: clamp(5rem,24vw,7rem); }
+ .vv-cover-field { padding-block: 0; }
+ .vv-metrics div { grid-template-columns: minmax(0,1fr); gap: .4rem; }
+}

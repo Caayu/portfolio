@@ -1,0 +1,154 @@
+[
+  {
+    "url": "https://caayu.github.io/fazendinha/",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/blob/84a439e7ace1eab7c3368efdc29f5708ad5070f2/docs/adr/0002-ecs-hibrido-simulacao-em-resource.md",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/blob/84a439e7ace1eab7c3368efdc29f5708ad5070f2/docs/adr/0006-formato-de-save-faz1.md",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/blob/84a439e7ace1eab7c3368efdc29f5708ad5070f2/docs/adr/0001-simulacao-unica-compartilhada.md",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/blob/84a439e7ace1eab7c3368efdc29f5708ad5070f2/docs/adr/0008-arte-e-audio-gerados-por-codigo.md",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/blob/1e7dbc9c4a246de2383ad3fdaab367177b27e4b0/Cargo.toml",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/blob/1e7dbc9c4a246de2383ad3fdaab367177b27e4b0/.github/workflows/pages.yml",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/blob/84a439e7ace1eab7c3368efdc29f5708ad5070f2/docs/hd2d-full-world/NEXT_TASKS.md",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/blob/84a439e7ace1eab7c3368efdc29f5708ad5070f2/docs/hd2d-full-world/STATUS.md",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/actions/runs/47344915498",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/tree/619b008c6fbbcc0c77e2c0e51561d6e083a2ce38",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/blob/84a439e7ace1eab7c3368efdc29f5708ad5070f2/crates/cozy_hd2d/Cargo.toml",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/blob/1e7dbc9c4a246de2383ad3fdaab367177b27e4b0/src/lib.rs",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/blob/1e7dbc9c4a246de2383ad3fdaab367177b27e4b0/web/app.js",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/blob/1e7dbc9c4a246de2383ad3fdaab367177b27e4b0/src/world.rs",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/blob/84a439e7ace1eab7c3368efdc29f5708ad5070f2/docs/hd2d-full-world/ARCHITECTURE.md",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/blob/1e7dbc9c4a246de2383ad3fdaab367177b27e4b0/src/cooking.rs",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/blob/1e7dbc9c4a246de2383ad3fdaab367177b27e4b0/src/progression.rs",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/blob/84a439e7ace1eab7c3368efdc29f5708ad5070f2/crates/cozy_hd2d/src/main.rs",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/blob/1e7dbc9c4a246de2383ad3fdaab367177b27e4b0/src/npcs.rs",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/blob/1e7dbc9c4a246de2383ad3fdaab367177b27e4b0/src/mine.rs",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/blob/84a439e7ace1eab7c3368efdc29f5708ad5070f2/crates/cozy_hd2d/src/pixelart/mod.rs",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/blob/1e7dbc9c4a246de2383ad3fdaab367177b27e4b0/src/render.rs",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/blob/84a439e7ace1eab7c3368efdc29f5708ad5070f2/docs/hd2d-full-world/ART_DIRECTION.md",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/blob/84a439e7ace1eab7c3368efdc29f5708ad5070f2/docs/hd2d-full-world/evidence/desktop/02_farm_morning_hud.jpg",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/blob/84a439e7ace1eab7c3368efdc29f5708ad5070f2/docs/hd2d-full-world/evidence/desktop/10_farm_winter.jpg",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/blob/84a439e7ace1eab7c3368efdc29f5708ad5070f2/crates/cozy_hd2d/src/animator.rs",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/blob/1e7dbc9c4a246de2383ad3fdaab367177b27e4b0/web/save-store.js",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/blob/84a439e7ace1eab7c3368efdc29f5708ad5070f2/crates/cozy_hd2d/assets/fonts/FiraSans-License.txt",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/blob/84a439e7ace1eab7c3368efdc29f5708ad5070f2/crates/cozy_hd2d/src/persistence.rs",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/blob/84a439e7ace1eab7c3368efdc29f5708ad5070f2/src/save.rs",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/blob/84a439e7ace1eab7c3368efdc29f5708ad5070f2/docs/hd2d-full-world/evidence/web/web_bench_warmup_ab_chrome.json",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/blob/1e7dbc9c4a246de2383ad3fdaab367177b27e4b0/package.json",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/blob/84a439e7ace1eab7c3368efdc29f5708ad5070f2/docs/hd2d-full-world/PERFORMANCE.md",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/blob/84a439e7ace1eab7c3368efdc29f5708ad5070f2/docs/hd2d-full-world/TEST_REPORT.md",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/actions/runs/47659213337",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/fazendinha/blob/84a439e7ace1eab7c3368efdc29f5708ad5070f2/docs/hd2d-full-world/BUG_REGISTRY.md",
+    "status": 200
+  }
+]

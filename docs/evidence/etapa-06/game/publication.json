@@ -1,0 +1,43 @@
+{
+  "url": "https://caayu.github.io/fazendinha/",
+  "date": "2026-12-07T22:57:54.728Z",
+  "wasmBytes": 434738,
+  "wasmSha256": "d9beb3fe168ee56b18cae4bcbca9c482f8b23e7eda27ffc0b12366b4986942ed",
+  "wasmGitBlob": "0c8c6f6e69550afa17a976c96c297013b0087bd2",
+  "farmHud": "🏡\nCaderno Vale Verde\n📍 Fazenda Vale Verde\n🌱 Cultivo 1 · 🎣 Pesca 1 · 🍳 Culinária 1 · ⛏️ Mineração 1 · ✨ 0 pontos\n🎒 Mochila I\n✨ Habilidades H\n🎨 Decorar B\n🍳 Cozinha C\n❤️ Romances R\n🗺️ Mapa M\n⛏️ Mina G\n🎵 Som: ON\n💾 Salvar\n☰ Menu Esc\n👤 Caderno Vale Verde\n🌸\nDia 1 • Primavera (Ano 1)\n☀️ Ensolarado\n06:00\n🪙\n650g\nBem-vindo à Fazenda Vale Verde! Use WASD para andar e 1-9/Clique para ferramentas!\n⚡ 150\n💧 40\n1\n2\n3\n4\n5\n6\n7\n8\n9\n8\n0\n4\nEnxada — Ara a terra da fazenda para plantar sementes.",
+  "houseHud": "🏡\nCaderno Vale Verde\n📍 Casa da Fazenda\n🌱 Cultivo 1 · 🎣 Pesca 1 · 🍳 Culinária 1 · ⛏️ Mineração 1 · ✨ 0 pontos\n🎒 Mochila I\n✨ Habilidades H\n🎨 Decorar B\n🍳 Cozinha C\n❤️ Romances R\n🗺️ Mapa M\n⛏️ Mina G\n🎵 Som: ON\n💾 Salvar\n☰ Menu Esc\n👤 Caderno Vale Verde\n🌸\nDia 1 • Primavera (Ano 1)\n☀️ Ensolarado\n06:10\n🪙\n650g\nBem-vindo à Fazenda Vale Verde! Use WASD para andar e 1-9/Clique para ferramentas!\n⚡ 150\n💧 40\n1\n2\n3\n4\n5\n6\n7\n8\n9\n8\n0\n4\nEnxada — Ara a terra da fazenda para plantar sementes.",
+  "savesBeforeReload": [
+    "fazendinha_profiles_v2",
+    "fazendinha_profile_save_v2_mxdvffui_94oy5bos"
+  ],
+  "continueAfterReload": "🏡\nCaderno Vale Verde\n📍 Casa da Fazenda\n🌱 Cultivo 1 · 🎣 Pesca 1 · 🍳 Culinária 1 · ⛏️ Mineração 1 · ✨ 0 pontos\n🎒 Mochila I\n✨ Habilidades H\n🎨 Decorar B\n🍳 Cozinha C\n❤️ Romances R\n🗺️ Mapa M\n⛏️ Mina G\n🎵 Som: ON\n💾 Salvar\n☰ Menu Esc\n👤 Caderno Vale Verde\n🌸\nDia 1 • Primavera (Ano 1)\n☀️ Ensolarado\n06:10\n🪙\n650g\nProgresso carregado com sucesso! 💾\n⚡ 150\n💧 40\n1\n2\n3\n4\n5\n6\n7\n8\n9\n8\n0\n4\nEnxada — Ara a terra da fazenda para plantar sementes.",
+  "images": [
+    {
+      "name": "hd2d-morning",
+      "url": "https://raw.githubusercontent.com/Caayu/fazendinha/84a439e7ace1eab7c3368efdc29f5708ad5070f2/docs/hd2d-full-world/evidence/desktop/02_farm_morning_hud.jpg",
+      "sourceBytes": 278673,
+      "sourceSha256": "5b10c317e7a6b816e3f1b9bd302d90757d94bd8e381ece477614b87dd1d56714",
+      "original": [
+        1600,
+        900
+      ],
+      "width": 1280,
+      "height": 720,
+      "bytes": 101572
+    },
+    {
+      "name": "hd2d-winter",
+      "url": "https://raw.githubusercontent.com/Caayu/fazendinha/84a439e7ace1eab7c3368efdc29f5708ad5070f2/docs/hd2d-full-world/evidence/desktop/10_farm_winter.jpg",
+      "sourceBytes": 165622,
+      "sourceSha256": "5dacf5b49a0a52c9a6146f1e977fc49c1438f723a5f935ffd38f7085bfbbca26",
+      "original": [
+        1600,
+        900
+      ],
+      "width": 1280,
+      "height": 720,
+      "bytes": 55754
+    }
+  ],
+  "errors": []
+}

@@ -9,7 +9,7 @@ Cada etapa será executada separadamente, mediante autorização explícita do p
 | 03 | Nova exposição dos projetos, sem carrossel obrigatório | Cinco projetos descobertos e comparáveis; links claros e acesso por teclado; layout definido a partir do conteúdo. | Concluída (ver STATUS) |
 | 04 | Experiência profissional | Cargos, períodos, responsabilidades e impactos fornecidos/confirmados; distinção entre trabalho profissional e independente. | Implementada e complementada na 04.1; 12 experiências, verificação técnica concluída, conteúdo ainda pendente (ver STATUS) |
 | 05 | Estudo de caso da AGI Engine | Problema, arquitetura, decisões, limites e evidências técnicas verificáveis; URL compartilhável. | Concluída na branch, sem publicação; fontes e validação em evidence/etapa-05 |
-| 06 | Estudo de caso do Vale Verde | Sistemas de jogo, Rust/WASM, persistência e demonstração documentados a partir de evidência autorizada. | Aguardando autorização |
+| 06 | Estudo de caso do Vale Verde | Sistemas de jogo, Rust/WASM, persistência e demonstração documentados a partir de evidência autorizada. | Concluída na branch, sem publicação; fontes e validação em evidence/etapa-06 |
 | 07 | Estudo de caso do Cerne | Fluxo de estudo, arquitetura local, integração C++/GDB e limites reais explicados. | Aguardando autorização |
 | 08 | Estudos de caso do Material Studio e VendaGuard | Dois relatos com maturidade real, decisões e capturas legíveis; separar protótipo, identidade e produto implementado. | Aguardando autorização |
 | 09 | Refinamento e documentação do visualizador 3D | Matemática, pipeline Canvas 2D, interação e fallback documentados; nitidez e custo medidos antes de ajustes. | Aguardando autorização |

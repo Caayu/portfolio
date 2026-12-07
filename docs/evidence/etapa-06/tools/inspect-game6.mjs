@@ -1,0 +1,33 @@
+import { chromium } from 'playwright';
+import fs from 'node:fs/promises';
+import crypto from 'node:crypto';
+const root=new URL('../github-pages/docs/evidence/etapa-06/',import.meta.url);
+await fs.mkdir(new URL('game/',root),{recursive:true});
+const wasm=Buffer.from(await (await fetch('https://caayu.github.io/fazendinha/fazendinha.wasm')).arrayBuffer());
+const metadata={url:'https://caayu.github.io/fazendinha/',date:new Date().toISOString(),wasmBytes:wasm.length,wasmSha256:crypto.createHash('sha256').update(wasm).digest('hex'),wasmGitBlob:crypto.createHash('sha1').update(Buffer.concat([Buffer.from(`blob ${wasm.length}\0`),wasm])).digest('hex')};
+const browser=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});
+const page=await browser.newPage({viewport:{width:1440,height:1000}});const errors=[];page.on('pageerror',e=>errors.push(e.message));
+await page.goto(metadata.url,{waitUntil:'networkidle'});await page.getByRole('button',{name:/Iniciar jogo/}).waitFor();
+await page.getByRole('button',{name:/Iniciar jogo/}).click();
+await page.getByRole('button',{name:'Criar',exact:true}).first().click();
+await page.getByRole('textbox',{name:'Nome da fazenda'}).fill('Caderno Vale Verde');
+await page.locator('#menu-create-form').getByRole('button',{name:'Criar',exact:true}).click();
+await page.waitForTimeout(500);
+const assets=new URL('../github-pages/assets/vale-verde/',import.meta.url);await fs.mkdir(assets,{recursive:true});
+const capture=async name=>{const data=await page.locator('canvas').first().evaluate(c=>c.toDataURL('image/png').split(',')[1]);await fs.writeFile(new URL(name+'.png',assets),Buffer.from(data,'base64'));};
+await capture('farm');metadata.farmHud=await page.locator('body').innerText();
+await page.keyboard.down('ArrowLeft');await page.waitForTimeout(500);await page.keyboard.up('ArrowLeft');
+await page.keyboard.down('ArrowUp');await page.waitForTimeout(500);await page.keyboard.up('ArrowUp');
+await page.waitForTimeout(200);await capture('house');metadata.houseHud=await page.locator('body').innerText();
+metadata.savesBeforeReload=await page.evaluate(()=>Object.keys(localStorage));
+await page.reload({waitUntil:'networkidle'});await page.getByRole('button',{name:/Continuar/}).click();await page.waitForTimeout(200);metadata.continueAfterReload=await page.locator('body').innerText();
+const manifest=[];
+for(const [name,path] of [['hd2d-morning','docs/hd2d-full-world/evidence/desktop/02_farm_morning_hud.jpg'],['hd2d-winter','docs/hd2d-full-world/evidence/desktop/10_farm_winter.jpg']]){
+ const url='https://raw.githubusercontent.com/Caayu/fazendinha/84a439e7ace1eab7c3368efdc29f5708ad5070f2/'+path;const r=await fetch(url);if(!r.ok)throw Error(r.status+' '+url);const src=Buffer.from(await r.arrayBuffer());
+ const resized=await page.evaluate(async data=>{const i=new Image();i.src='data:image/jpeg;base64,'+data;await i.decode();const c=document.createElement('canvas');c.width=1280;c.height=Math.round(i.height*c.width/i.width);c.getContext('2d').drawImage(i,0,0,c.width,c.height);return {original:[i.width,i.height],width:c.width,height:c.height,b64:c.toDataURL('image/webp',.86).split(',')[1]};},src.toString('base64'));
+ const out=Buffer.from(resized.b64,'base64');await fs.writeFile(new URL(name+'.webp',assets),out);manifest.push({name,url,sourceBytes:src.length,sourceSha256:crypto.createHash('sha256').update(src).digest('hex'),original:resized.original,width:resized.width,height:resized.height,bytes:out.length});
+}
+metadata.images=manifest;
+metadata.errors=errors;
+await fs.writeFile(new URL('game/publication.json',root),JSON.stringify(metadata,null,2));
+await browser.close();
