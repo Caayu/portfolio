@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#070b13" />
+    <meta
+      name="description"
+      content="Portfólio de Caio Henrique, engenheiro de software sênior. Conheça sua experiência em aplicações web, sistemas financeiros, jogos em Rust e computação gráfica em C++."
+    />
+    <meta
+      property="og:title"
+      content="Caio Henrique — Engenharia de software"
+    />
+    <meta
+      property="og:description"
+      content="Mais de oito anos na web, um jogo para explorar no navegador e uma engine 3D em C++. Conheça meu trabalho."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:url" content="https://caayu.github.io/portfolio/" />
+    <meta
+      property="og:image"
+      content="https://caayu.github.io/portfolio/assets/orbita-social.jpg"
+    />
+    <meta
+      property="og:image:alt"
+      content="Caio Henrique, engenharia de software. Um astronauta em órbita sob luzes ciano e violeta."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://caayu.github.io/portfolio/" />
+    <title>Caio Henrique — Engenharia de software</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="brand-mark" viewBox="0 0 40 32">
+        <path
+          fill="currentColor"
+          d="M17 3h8l9 24h-7l-1.7-5h-8.8l4.1-5.4h3L21 9.8 8.4 27H.7z"
+        />
+        <path fill="#c79aff" d="m29 3 9 0-5.8 6.8z" />
+      </symbol>
+      <symbol id="mail" viewBox="0 0 24 24">
+        <rect x="3" y="5" width="18" height="14" rx="2" />
+        <path d="m4 7 8 6 8-6" />
+      </symbol>
+      <symbol id="grid" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="7" height="7" rx="1" />
+        <rect x="14" y="3" width="7" height="7" rx="1" />
+        <rect x="3" y="14" width="7" height="7" rx="1" />
+        <rect x="14" y="14" width="7" height="7" rx="1" />
+      </symbol>
+      <symbol id="git" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          stroke="none"
+          d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.53v-2.07c-3.09.67-3.74-1.31-3.74-1.31-.5-1.29-1.23-1.63-1.23-1.63-1.01-.69.08-.68.08-.68 1.12.08 1.7 1.14 1.7 1.14 1 1.7 2.61 1.21 3.24.93.1-.72.39-1.21.71-1.49-2.47-.28-5.07-1.23-5.07-5.49 0-1.21.43-2.2 1.15-2.98-.12-.28-.5-1.41.11-2.93 0 0 .94-.3 3.06 1.14a10.62 10.62 0 0 1 5.57 0c2.12-1.44 3.05-1.14 3.05-1.14.61 1.52.23 2.65.12 2.93.71.78 1.14 1.77 1.14 2.98 0 4.27-2.6 5.2-5.08 5.48.4.35.75 1.02.75 2.06V22c0 .29.2.64.77.53A11.1 11.1 0 0 0 12 .9Z"
+        />
+      </symbol>
+      <symbol id="prev" viewBox="0 0 24 24">
+        <path d="m14.5 5-7 7 7 7" />
+      </symbol>
+      <symbol id="next" viewBox="0 0 24 24"><path d="m9.5 5 7 7-7 7" /></symbol>
+      <symbol id="close" viewBox="0 0 24 24">
+        <path d="m6 6 12 12M18 6 6 18" />
+      </symbol>
+      <symbol id="menu" viewBox="0 0 24 24">
+        <path d="M2 6h20M2 12h20M2 18h20" />
+      </symbol>
+      <symbol id="play" viewBox="0 0 24 24">
+        <path d="m7 4 13 8-13 8Z" />
+      </symbol>
+      <symbol id="code" viewBox="0 0 24 24">
+        <path d="m7 7-5 5 5 5m10-10 5 5-5 5m-4-14-4 18" />
+      </symbol>
+      <symbol id="cube" viewBox="0 0 24 24">
+        <path d="m12 2 9 5v10l-9 5-9-5V7Zm0 10 9-5m-9 5L3 7m9 5v10" />
+      </symbol>
+      <symbol id="terminal" viewBox="0 0 24 24">
+        <rect x="2" y="4" width="20" height="16" rx="2" />
+        <path d="m6 9 3 3-3 3m6 0h5" />
+      </symbol>
+      <symbol id="copy" viewBox="0 0 24 24">
+        <rect x="8" y="8" width="13" height="13" rx="2" />
+        <path d="M16 8V3H3v13h5" />
+      </symbol>
+      <symbol id="plus" viewBox="0 0 24 24">
+        <path d="M12 4v16M4 12h16" />
+      </symbol>
+    </svg>
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <header class="topbar" id="inicio">
+      <div class="wrap nav-layout">
+        <a class="brand" href="#inicio" aria-label="Caayu, início"
+          ><svg aria-hidden="true"><use href="#brand-mark" /></svg>Caayu</a
+        >
+        <nav id="site-nav" aria-label="Principal">
+          <a href="#projetos">Projetos</a><a href="#experiencia">Experiência</a
+          ><a href="#tecnologias">Tecnologias</a>
+        </nav>
+        <a class="btn dark nav-contact" href="#contato"
+          ><svg class="icon"><use href="#mail" /></svg>Contato</a
+        >
+        <button
+          type="button"
+          class="nav-toggle icon-btn"
+          aria-label="Abrir navegação"
+          aria-controls="site-nav"
+          aria-expanded="false"
+        >
+          <svg class="icon"><use href="#menu" /></svg>
+        </button>
+      </div>
+    </header>
+    <main id="conteudo">
+      <section class="hero" aria-labelledby="nome">
+        <picture class="hero-art" aria-hidden="true">
+          <source
+            media="(max-width: 650px)"
+            srcset="assets/orbita-mobile.webp"
+          />
+          <img src="assets/orbita.webp" alt="" fetchpriority="high" />
+        </picture>
+        <div class="hero-grain" aria-hidden="true"></div>
+        <div class="wrap hero-inner">
+          <div class="intro">
+            <p class="eyebrow role">Engenheiro de software sênior</p>
+            <h1 id="nome" aria-label="Caio Henrique">Caio<br /><span>Henrique</span></h1>
+            <p class="summary">
+              Há mais de oito anos construo aplicações web. Nos jogos, exploro o
+              que acontece entre uma linha de C++ e um pixel na tela.
+            </p>
+            <div class="actions">
+              <a class="btn primary" href="#projetos"
+                ><svg class="icon"><use href="#grid" /></svg>Explorar
+                projetos</a
+              ><a class="btn secondary" href="https://github.com/Caayu"
+                ><svg class="icon"><use href="#git" /></svg>GitHub</a
+              >
+            </div>
+            <p class="availability">
+              <i aria-hidden="true"></i>Disponível para oportunidades
+            </p>
+          </div>
+          <div class="reticle" aria-hidden="true">
+            <i></i><i></i><i></i><i></i>
+          </div>
+        </div>
+      </section>
+      <div class="discipline-strip">
+        <div class="wrap disciplines">
+          <span
+            ><svg class="icon"><use href="#code" /></svg>Desenvolvimento
+            web</span
+          ><i></i
+          ><span
+            ><svg class="icon"><use href="#terminal" /></svg>Engenharia de
+            software</span
+          ><i></i
+          ><span
+            ><svg class="icon"><use href="#cube" /></svg>Game dev &amp;
+            gráficos</span
+          >
+        </div>
+      </div>
+      <section
+        class="wrap work section-space"
+        id="projetos"
+        aria-labelledby="titulo-projetos"
+      >
+        <div class="section-row">
+          <div>
+            <p class="eyebrow">Seleção do GitHub</p>
+            <h2 id="titulo-projetos">Projetos selecionados<span>.</span></h2>
+          </div>
+          <div class="slider-nav" aria-label="Controles do carrossel">
+            <output id="slider-count" aria-hidden="true"></output
+            ><button
+              class="icon-btn"
+              id="previous"
+              type="button"
+              aria-label="Projetos anteriores"
+            >
+              <svg class="icon"><use href="#prev" /></svg></button
+            ><button
+              class="icon-btn"
+              id="next-project"
+              type="button"
+              aria-label="Próximos projetos"
+            >
+              <svg class="icon"><use href="#next" /></svg>
+            </button>
+          </div>
+        </div>
+        <div
+          class="rail"
+          id="project-rail"
+          tabindex="0"
+          role="region"
+          aria-label="Projetos selecionados"
+          aria-roledescription="carrossel"
+        ></div>
+        <p class="sr-only" id="slider-status" role="status"></p>
+        <noscript
+          ><ul>
+            <li>
+              <a href="https://github.com/Caayu/agi-engine">AGI Engine</a>
+            </li>
+            <li>
+              <a href="https://caayu.github.io/fazendinha/"
+                >Jogar Fazendinha Vale Verde</a
+              >
+            </li>
+            <li><a href="https://github.com/Caayu/cerne-dev">Cerne</a></li>
+            <li>
+              <a href="https://github.com/Caayu/venda-guard">VendaGuard</a>
+            </li>
+            <li>
+              <a href="https://github.com/Caayu/agi-material-studio"
+                >AGI Material Studio</a
+              >
+            </li>
+          </ul></noscript
+        >
+      </section>
+      <section
+        class="experience section-space"
+        id="experiencia"
+        aria-labelledby="titulo-experiencia"
+      >
+        <div class="wrap split-section">
+          <div class="section-intro">
+            <p class="eyebrow">Experiência</p>
+            <h2 id="titulo-experiencia">Do produto <br />ao <em>pixel.</em></h2>
+            <p>
+              Minha base é a engenharia web. Levo a mesma curiosidade sobre
+              desempenho para a programação de jogos e gráficos em tempo real.
+            </p>
+          </div>
+          <div class="experience-rows">
+            <article>
+              <svg class="icon"><use href="#code" /></svg>
+              <div>
+                <h3>Engenharia web</h3>
+                <p>
+                  Construo interfaces responsivas e aplicações com renderização
+                  no servidor. No backend, desenho APIs REST, modelos de dados e
+                  controles de acesso para sistemas que atendem múltiplos
+                  clientes.
+                </p>
+              </div>
+            </article>
+            <article>
+              <svg class="icon"><use href="#terminal" /></svg>
+              <div>
+                <h3>Sistemas financeiros</h3>
+                <p>
+                  Trabalho com integração de pagamentos, Pix e conciliação
+                  bancária. Organizo as regras de negócio em módulos para que os
+                  fluxos financeiros possam evoluir com segurança.
+                </p>
+              </div>
+            </article>
+            <article>
+              <svg class="icon"><use href="#cube" /></svg>
+              <div>
+                <h3>Desenvolvimento de jogos</h3>
+                <p>
+                  Em projetos próprios, implemento mecânicas de jogo e investigo
+                  física, colisões e renderização. Na AGI Engine, acompanho o
+                  tempo que a CPU e a GPU gastam em cada quadro.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section
+        class="wrap section-space tech"
+        id="tecnologias"
+        aria-labelledby="titulo-tech"
+      >
+        <p class="eyebrow">Tecnologias</p>
+        <h2 id="titulo-tech">Minha caixa de ferramentas<span>.</span></h2>
+        <div class="tech-grid">
+          <article>
+            <h3>Interfaces web</h3>
+            <p>Componentes, estado e renderização no servidor.</p>
+            <ul>
+              <li>TypeScript</li>
+              <li>JavaScript</li>
+              <li>React</li>
+              <li>Next.js</li>
+              <li>Angular</li>
+              <li>CSS</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Backend e dados</h3>
+            <p>APIs, persistência e infraestrutura de aplicações.</p>
+            <ul>
+              <li>Node.js</li>
+              <li>NestJS</li>
+              <li>Prisma</li>
+              <li>PostgreSQL</li>
+              <li>Docker</li>
+              <li>AWS</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Jogos e gráficos</h3>
+            <p>Do código nativo à execução no navegador.</p>
+            <ul>
+              <li>C++20</li>
+              <li>Rust</li>
+              <li>WebAssembly</li>
+              <li>Direct3D 12</li>
+              <li>Godot</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+      <section id="contato" class="contact section-space">
+        <div class="wrap contact-layout">
+          <div>
+            <p class="eyebrow">Contato</p>
+            <h2>Vamos trabalhar<br />juntos<span>?</span></h2>
+          </div>
+          <div class="contact-info">
+            <p>
+              Estou aberto a oportunidades em engenharia de software. Se meu
+              trabalho combina com sua equipe, me escreva.
+            </p>
+            <div class="email-line">
+              <a href="mailto:henrycay@outlook.com">henrycay@outlook.com</a
+              ><button
+                type="button"
+                id="copy-email"
+                class="icon-btn"
+                aria-label="Copiar endereço de e-mail"
+              >
+                <svg class="icon"><use href="#copy" /></svg>
+              </button>
+            </div>
+            <small role="status" id="copy-status"></small>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap footer-inner">
+        <a href="#inicio" class="brand" aria-label="Caayu, voltar ao início"
+          ><svg aria-hidden="true"><use href="#brand-mark" /></svg>Caayu</a
+        ><span>Caio Henrique · Brasil</span
+        ><a href="https://github.com/Caayu" class="footer-git"
+          ><svg class="icon"><use href="#git" /></svg>GitHub</a
+        >
+      </div>
+    </footer>
+    <dialog id="project-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-upper">
+        <span class="eyebrow">Projeto selecionado</span
+        ><button
+          type="button"
+          class="icon-btn"
+          id="close-project"
+          aria-label="Fechar projeto"
+          autofocus
+        >
+          <svg class="icon"><use href="#close" /></svg>
+        </button>
+      </div>
+      <div id="dialog-body"></div>
+    </dialog>
+  </body>
+</html>
