@@ -1,0 +1,451 @@
+{
+  "date": "2026-12-07T22:20:43.472Z",
+  "os": "Windows_NT 10.0.26300 x64",
+  "node": "v24.12.0",
+  "runsPerProfile": 3,
+  "results": [
+    {
+      "label": "home",
+      "url": "http://localhost:5132/portfolio/",
+      "mode": "mobile",
+      "median": {
+        "cls": 0.01838312850435062,
+        "lcp": 967.9256,
+        "fcp": 967.9256,
+        "tbt": 0,
+        "performance": 100,
+        "bytes": 269537
+      },
+      "runs": [
+        {
+          "i": 0,
+          "fetchTime": "2026-12-07T22:13:39.346Z",
+          "formFactor": "mobile",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.01838312850435062,
+          "lcp": 965.1817000000001,
+          "fcp": 965.1817000000001,
+          "tbt": 0,
+          "bytes": 269537,
+          "shifts": [
+            {
+              "score": 0.018383,
+              "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+            }
+          ],
+          "warnings": []
+        },
+        {
+          "i": 1,
+          "fetchTime": "2026-12-07T22:13:47.224Z",
+          "formFactor": "mobile",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.01838312850435062,
+          "lcp": 967.9256,
+          "fcp": 967.9256,
+          "tbt": 0,
+          "bytes": 269537,
+          "shifts": [
+            {
+              "score": 0.018383,
+              "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+            }
+          ],
+          "warnings": []
+        },
+        {
+          "i": 2,
+          "fetchTime": "2026-12-07T22:13:54.899Z",
+          "formFactor": "mobile",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.01838312850435062,
+          "lcp": 972.5498,
+          "fcp": 972.5498,
+          "tbt": 0,
+          "bytes": 269537,
+          "shifts": [
+            {
+              "score": 0.018383,
+              "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+            }
+          ],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "label": "home",
+      "url": "http://localhost:5132/portfolio/",
+      "mode": "desktop",
+      "median": {
+        "cls": 0.009747187299195395,
+        "lcp": 423.1681,
+        "fcp": 423.1681,
+        "tbt": 0,
+        "performance": 100,
+        "bytes": 354910
+      },
+      "runs": [
+        {
+          "i": 0,
+          "fetchTime": "2026-12-07T22:14:02.567Z",
+          "formFactor": "desktop",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.00948059861895676,
+          "lcp": 409.19810000000007,
+          "fcp": 409.19810000000007,
+          "tbt": 0,
+          "bytes": 354910,
+          "shifts": [
+            {
+              "score": 0.007741,
+              "node": "section.hero > div.wrap > div.intro > h1#nome"
+            },
+            {
+              "score": 0.001715,
+              "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+            },
+            {
+              "score": 0.000025,
+              "node": "body > header#inicio > div.wrap > nav#site-nav"
+            }
+          ],
+          "warnings": []
+        },
+        {
+          "i": 1,
+          "fetchTime": "2026-12-07T22:14:10.616Z",
+          "formFactor": "desktop",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.009747187299195395,
+          "lcp": 423.1681,
+          "fcp": 423.1681,
+          "tbt": 0,
+          "bytes": 354910,
+          "shifts": [
+            {
+              "score": 0.008032,
+              "node": "section.hero > div.wrap > div.intro > h1#nome"
+            },
+            {
+              "score": 0.001715,
+              "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+            }
+          ],
+          "warnings": []
+        },
+        {
+          "i": 2,
+          "fetchTime": "2026-12-07T22:14:18.770Z",
+          "formFactor": "desktop",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.009747187299195395,
+          "lcp": 424.8665,
+          "fcp": 424.8665,
+          "tbt": 0,
+          "bytes": 354910,
+          "shifts": [
+            {
+              "score": 0.008032,
+              "node": "section.hero > div.wrap > div.intro > h1#nome"
+            },
+            {
+              "score": 0.001715,
+              "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+            }
+          ],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "label": "case",
+      "url": "http://localhost:5132/portfolio/projects/agi-engine/",
+      "mode": "mobile",
+      "median": {
+        "cls": 0.00656562376428704,
+        "lcp": 1429.9246,
+        "fcp": 1129.9246,
+        "tbt": 0,
+        "performance": 100,
+        "bytes": 231346
+      },
+      "runs": [
+        {
+          "i": 0,
+          "fetchTime": "2026-12-07T22:20:45.595Z",
+          "formFactor": "mobile",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.00656562376428704,
+          "lcp": 1429.9246,
+          "fcp": 1129.9246,
+          "tbt": 0,
+          "bytes": 231346,
+          "shifts": [
+            {
+              "score": 0.006566,
+              "node": "article > header.case-hero > h1 > span"
+            }
+          ],
+          "warnings": []
+        },
+        {
+          "i": 1,
+          "fetchTime": "2026-12-07T22:20:53.562Z",
+          "formFactor": "mobile",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.00656562376428704,
+          "lcp": 1432.0421999999999,
+          "fcp": 1132.0421999999999,
+          "tbt": 0,
+          "bytes": 231346,
+          "shifts": [
+            {
+              "score": 0.006566,
+              "node": "article > header.case-hero > h1 > span"
+            }
+          ],
+          "warnings": []
+        },
+        {
+          "i": 2,
+          "fetchTime": "2026-12-07T22:21:01.207Z",
+          "formFactor": "mobile",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0,
+          "lcp": 1425.5964,
+          "fcp": 1125.5964,
+          "tbt": 0,
+          "bytes": 231346,
+          "shifts": [],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "label": "case",
+      "url": "http://localhost:5132/portfolio/projects/agi-engine/",
+      "mode": "desktop",
+      "median": {
+        "cls": 0.01229079178160935,
+        "lcp": 532.486,
+        "fcp": 452.486,
+        "tbt": 0,
+        "performance": 100,
+        "bytes": 277686
+      },
+      "runs": [
+        {
+          "i": 0,
+          "fetchTime": "2026-12-07T22:21:09.160Z",
+          "formFactor": "desktop",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.01229079178160935,
+          "lcp": 530.2329,
+          "fcp": 450.2329,
+          "tbt": 0,
+          "bytes": 277686,
+          "shifts": [
+            {
+              "score": 0.012291,
+              "node": "article > header.case-hero > h1 > span"
+            }
+          ],
+          "warnings": []
+        },
+        {
+          "i": 1,
+          "fetchTime": "2026-12-07T22:21:17.502Z",
+          "formFactor": "desktop",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.01229079178160935,
+          "lcp": 540.886,
+          "fcp": 460.88599999999997,
+          "tbt": 0,
+          "bytes": 277686,
+          "shifts": [
+            {
+              "score": 0.012291,
+              "node": "article > header.case-hero > h1 > span"
+            }
+          ],
+          "warnings": []
+        },
+        {
+          "i": 2,
+          "fetchTime": "2026-12-07T22:21:25.896Z",
+          "formFactor": "desktop",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.01229079178160935,
+          "lcp": 532.486,
+          "fcp": 452.486,
+          "tbt": 0,
+          "bytes": 277686,
+          "shifts": [
+            {
+              "score": 0.012291,
+              "node": "article > header.case-hero > h1 > span"
+            }
+          ],
+          "warnings": []
+        }
+      ]
+    }
+  ]
+}

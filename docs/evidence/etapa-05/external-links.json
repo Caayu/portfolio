@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-07T22:10:21.076Z",
+  "method": "HEAD with redirect following",
+  "results": [
+    {
+      "url": "https://caayu.github.io/portfolio/",
+      "status": 200,
+      "finalUrl": "https://caayu.github.io/portfolio/"
+    },
+    {
+      "url": "https://caayu.github.io/fazendinha/",
+      "status": 200,
+      "finalUrl": "https://caayu.github.io/fazendinha/"
+    },
+    {
+      "url": "https://github.com/Caayu",
+      "status": 200,
+      "finalUrl": "https://github.com/Caayu"
+    },
+    {
+      "url": "https://github.com/Caayu/agi-engine",
+      "status": 200,
+      "finalUrl": "https://github.com/Caayu/agi-engine"
+    },
+    {
+      "url": "https://github.com/Caayu/fazendinha",
+      "status": 200,
+      "finalUrl": "https://github.com/Caayu/fazendinha"
+    },
+    {
+      "url": "https://github.com/Caayu/cerne-dev",
+      "status": 200,
+      "finalUrl": "https://github.com/Caayu/cerne-dev"
+    },
+    {
+      "url": "https://github.com/Caayu/agi-material-studio",
+      "status": 200,
+      "finalUrl": "https://github.com/Caayu/agi-material-studio"
+    },
+    {
+      "url": "https://caayu.github.io/portfolio/projects/agi-engine/",
+      "status": 404,
+      "finalUrl": "https://caayu.github.io/portfolio/projects/agi-engine/"
+    },
+    {
+      "url": "https://github.com/Caayu/venda-guard",
+      "status": 200,
+      "finalUrl": "https://github.com/Caayu/venda-guard"
+    },
+    {
+      "url": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.5.3/02_collision_debug_view_square.png",
+      "status": 200,
+      "finalUrl": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.5.3/02_collision_debug_view_square.png"
+    },
+    {
+      "url": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/benchmarks/baselines/v0.4.0/ryzen5800x-rx7700xt/reference.csv",
+      "status": 200,
+      "finalUrl": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/benchmarks/baselines/v0.4.0/ryzen5800x-rx7700xt/reference.csv"
+    },
+    {
+      "url": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253",
+      "status": 200,
+      "finalUrl": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253"
+    },
+    {
+      "url": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.6.6/lab-connected-debug.png",
+      "status": 200,
+      "finalUrl": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.6.6/lab-connected-debug.png"
+    },
+    {
+      "url": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/V0_5_CHARACTER_AND_PLAYGROUND.md",
+      "status": 200,
+      "finalUrl": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/V0_5_CHARACTER_AND_PLAYGROUND.md"
+    },
+    {
+      "url": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/assets/LICENSES.md",
+      "status": 200,
+      "finalUrl": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/assets/LICENSES.md"
+    },
+    {
+      "url": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.6.6/README.md",
+      "status": 200,
+      "finalUrl": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.6.6/README.md"
+    },
+    {
+      "url": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/CMakeLists.txt",
+      "status": 200,
+      "finalUrl": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/CMakeLists.txt"
+    },
+    {
+      "url": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/engine/CMakeLists.txt",
+      "status": 200,
+      "finalUrl": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/engine/CMakeLists.txt"
+    },
+    {
+      "url": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/adr/0003-generational-slot-storage.md",
+      "status": 200,
+      "finalUrl": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/adr/0003-generational-slot-storage.md"
+    },
+    {
+      "url": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/engine/src/renderer",
+      "status": 200,
+      "finalUrl": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/engine/src/renderer"
+    },
+    {
+      "url": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/GPU_LIFETIME.md",
+      "status": 200,
+      "finalUrl": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/GPU_LIFETIME.md"
+    },
+    {
+      "url": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/engine/src/physics",
+      "status": 200,
+      "finalUrl": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/engine/src/physics"
+    },
+    {
+      "url": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/adr/0007-dynamic-aabb-tree-broadphase.md",
+      "status": 200,
+      "finalUrl": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/adr/0007-dynamic-aabb-tree-broadphase.md"
+    },
+    {
+      "url": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/engine/src/motion/CharacterController.cpp",
+      "status": 200,
+      "finalUrl": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/engine/src/motion/CharacterController.cpp"
+    },
+    {
+      "url": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/adr/0005-direct-trs-and-per-frame-object-constants.md",
+      "status": 200,
+      "finalUrl": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/adr/0005-direct-trs-and-per-frame-object-constants.md"
+    },
+    {
+      "url": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/GRAVITY_LATERAL_STATUS.md",
+      "status": 200,
+      "finalUrl": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/GRAVITY_LATERAL_STATUS.md"
+    },
+    {
+      "url": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.5.3",
+      "status": 200,
+      "finalUrl": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.5.3"
+    },
+    {
+      "url": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/V0_6_7D_DODGE_AND_CAMERA.md",
+      "status": 200,
+      "finalUrl": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/V0_6_7D_DODGE_AND_CAMERA.md"
+    },
+    {
+      "url": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.6.6",
+      "status": 200,
+      "finalUrl": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.6.6"
+    },
+    {
+      "url": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/benchmarks/baselines/v0.4.0/ryzen5800x-rx7700xt",
+      "status": 200,
+      "finalUrl": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/benchmarks/baselines/v0.4.0/ryzen5800x-rx7700xt"
+    },
+    {
+      "url": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/adr/0002-profiler-publication.md",
+      "status": 200,
+      "finalUrl": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/adr/0002-profiler-publication.md"
+    },
+    {
+      "url": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/tests",
+      "status": 200,
+      "finalUrl": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/tests"
+    },
+    {
+      "url": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/audits/2026-11-29-perf01-baseline.md",
+      "status": 200,
+      "finalUrl": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/audits/2026-11-29-perf01-baseline.md"
+    },
+    {
+      "url": "https://github.com/Caayu/agi-engine/blob/d61094cc8ee153d1c8a655074de21f26323659f3/benchmarks/src/main.cpp",
+      "status": 200,
+      "finalUrl": "https://github.com/Caayu/agi-engine/blob/d61094cc8ee153d1c8a655074de21f26323659f3/benchmarks/src/main.cpp"
+    }
+  ]
+}

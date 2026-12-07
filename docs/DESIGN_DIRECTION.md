@@ -64,3 +64,18 @@ Não adotar template SaaS genérico, gradientes decorativos, cartões arredondad
 ## Qualidade a verificar em cada mudança
 
 Hierarquia de headings, foco, nomes acessíveis, contraste por estado, toque e reduced motion; ausência de overflow em 320 px; estabilidade durante carregamento das fontes; projetos e contato alcançáveis por teclado. Capturas após fontes carregarem ajudam a revisar composição, mas não revelam o CLS de carregamento — repetir medição quando a mudança afetar geometria/fontes.
+
+## Estudos de caso — publicação de engenharia (Etapa 05)
+
+AGI Engine inaugura uma linguagem reutilizável em `case-study.css`; não foram implementados os demais estudos. A home ganha somente um link lima destacado na prancha existente, preservando o GitHub direto.
+
+- **Conceito:** “Anatomia de um quadro”. Abertura em preto/lima, fotografia técnica real de capa, índice de nove capítulos e corpo em papel; a seção de performance volta ao preto para separar custo medido de explicação de implementação.
+- **Composição:** texto de leitura em Space Grotesk, títulos condensados em Barlow e metadados mono. Alternância de colunas desiguais, diagrama de responsabilidades, sequência de gravação/submissão, captura de colisores, gráfico de benchmarks e laboratório de juntas. Três decisões numeradas substituem uma coleção de cards idênticos.
+- **Diagramas:** HTML/CSS estáticos e responsivos, sem biblioteca ou JS; ordem visual acompanha a ordem de leitura. Arquitetura deixa explícito que os módulos são responsabilidades de uma biblioteca estática. Pipeline distingue gravação CPU, estado dos recursos e submissão/fence. Nomes correspondem ao código fixado.
+- **Dados:** barras lineares com origem zero e escala própria por par, legenda textual, valores absolutos e aviso de que os comprimentos entre linhas não comparam tempos absolutos. Fonte é `reference.csv` da v0.4, com protocolo adjacente. Destaques PERF-01 conservam versão e escopo da rota curta.
+- **Imagens:** originais reais 1600×900 e 960×540, reencodados em WebP q0,86, sem recortes; versões 800/1600 para as maiores, `srcset/sizes`, dimensões e lazy fora da capa. Legendas dizem versão e situação; original acessível por link. Não gerar uma imagem fictícia de engine.
+- **Leitura móvel:** sem índice dependente de menu/JS; diagramas passam de 3 para 2 e 1 coluna. A tabela de validação vira registros rotulados até 480 px, preservando o conteúdo e evitando scroll lateral em 320 px.
+- **Estabilidade:** “AGI / ENGINE” tem quebra explícita até 480 px, para que a fonte fallback e Barlow reservem duas linhas; capa com proporção 16:9. O CLS mobile caiu de 0,075953 para 0,006566 na mediana, sem preload ou JavaScript.
+- **Alternativas:** descartada uma cópia visual do README (não sustenta a hierarquia editorial nem resolve a divergência de versões); descartado um conjunto de cards uniformes (perde relações entre pipeline, decisão e evidência). A publicação adota figura → explicação → fonte como ritmo de leitura.
+
+Paleta e fontes originais, HTML/CSS nativos, conteúdo completo sem JavaScript e nenhuma dependência nova de runtime. A identidade do hero e as demais pranchas continuam preservadas.

@@ -1,0 +1,121 @@
+{
+  "base": "409ac2c6ebdfc664cfaf2675e3d24a1d3197479e",
+  "homeOnlyAddsCTAAndCacheKey": true,
+  "sharedCSSOnlyAddsScopedCTA": true,
+  "existingAssetsAndScriptsUnchanged": [
+    {
+      "path": "app.js",
+      "normalizeLF": true,
+      "before": "cff69bb0e5dbe50d2d3ada860c1570b129ae5b7d318b0258f891b80ec1316b37",
+      "after": "cff69bb0e5dbe50d2d3ada860c1570b129ae5b7d318b0258f891b80ec1316b37"
+    },
+    {
+      "path": "assets/BarlowCondensed-OFL.txt",
+      "normalizeLF": true,
+      "before": "10b0e6bb43166a50fbe7cde2895bd7f703738a5da843acb5c97c95dc9ea26817",
+      "after": "10b0e6bb43166a50fbe7cde2895bd7f703738a5da843acb5c97c95dc9ea26817"
+    },
+    {
+      "path": "assets/IBMPlexMono-OFL.txt",
+      "normalizeLF": true,
+      "before": "d741e57d5f865e294df801f96b7b5161a88b211df65887e4358d271c9fc5fb4f",
+      "after": "d741e57d5f865e294df801f96b7b5161a88b211df65887e4358d271c9fc5fb4f"
+    },
+    {
+      "path": "assets/SpaceGrotesk-OFL.txt",
+      "normalizeLF": true,
+      "before": "18a4de52385f6b988782639d5d0cc1326e5a8c2de9a7f01d7b20d9aedcc60943",
+      "after": "18a4de52385f6b988782639d5d0cc1326e5a8c2de9a7f01d7b20d9aedcc60943"
+    },
+    {
+      "path": "assets/caayu-cartaz.jpg",
+      "normalizeLF": false,
+      "before": "3cb44481545605997d45b02be2d7573f2b85c0f290cf872590cfab593cf2cc53",
+      "after": "3cb44481545605997d45b02be2d7573f2b85c0f290cf872590cfab593cf2cc53"
+    },
+    {
+      "path": "assets/cerne.webp",
+      "normalizeLF": false,
+      "before": "0d61a43a4327c85656bb538dcf4df02f76b1fb1c5c829706bd1a68fb31cee321",
+      "after": "0d61a43a4327c85656bb538dcf4df02f76b1fb1c5c829706bd1a68fb31cee321"
+    },
+    {
+      "path": "assets/engine.webp",
+      "normalizeLF": false,
+      "before": "2e9815e0547ce7519a243c90df0e4338dac391e574ad7bca6af610a233fc7f2a",
+      "after": "2e9815e0547ce7519a243c90df0e4338dac391e574ad7bca6af610a233fc7f2a"
+    },
+    {
+      "path": "assets/fazendinha.png",
+      "normalizeLF": false,
+      "before": "aea5fffd3775b220c6c0b4e3c69a2de959be87e20fb4d5e558448458e25cd025",
+      "after": "aea5fffd3775b220c6c0b4e3c69a2de959be87e20fb4d5e558448458e25cd025"
+    },
+    {
+      "path": "assets/material.webp",
+      "normalizeLF": false,
+      "before": "a54777c0e59218c0b83a1ed143e2e7998216c4bb2ab0717e9563543c61f7200f",
+      "after": "a54777c0e59218c0b83a1ed143e2e7998216c4bb2ab0717e9563543c61f7200f"
+    },
+    {
+      "path": "assets/mono.ttf",
+      "normalizeLF": false,
+      "before": "a9b4c49bb299e05b5f6c481e7fb5e78943d2793249a0c8874ab574a2d1ea6755",
+      "after": "a9b4c49bb299e05b5f6c481e7fb5e78943d2793249a0c8874ab574a2d1ea6755"
+    },
+    {
+      "path": "assets/no-toroidal.png",
+      "normalizeLF": false,
+      "before": "a4475024ad687d9d89cbe407f10674e700f0ef8a4a697348aa837684c5d4cf40",
+      "after": "a4475024ad687d9d89cbe407f10674e700f0ef8a4a697348aa837684c5d4cf40"
+    },
+    {
+      "path": "assets/poster.ttf",
+      "normalizeLF": false,
+      "before": "e1ed5d7e50c6a4498454d40509ce2362384a2c7870df3418fdbd010f81dffad3",
+      "after": "e1ed5d7e50c6a4498454d40509ce2362384a2c7870df3418fdbd010f81dffad3"
+    },
+    {
+      "path": "assets/space.ttf",
+      "normalizeLF": false,
+      "before": "acad6de1fc93436f5c0f1f4137751ef04f1aea3063e7036535970ffcfbd79f72",
+      "after": "acad6de1fc93436f5c0f1f4137751ef04f1aea3063e7036535970ffcfbd79f72"
+    },
+    {
+      "path": "assets/vale-verde.webp",
+      "normalizeLF": false,
+      "before": "2f849483af07923aaa5f9e930d01f740e2c3a9f231749b288d245c0798576fcc",
+      "after": "2f849483af07923aaa5f9e930d01f740e2c3a9f231749b288d245c0798576fcc"
+    },
+    {
+      "path": "assets/vendaguard-acoes.webp",
+      "normalizeLF": false,
+      "before": "4970741bac1142f930299f63a1df71e58dcab1cb82db6ed1a3d53c12e2f0dbf1",
+      "after": "4970741bac1142f930299f63a1df71e58dcab1cb82db6ed1a3d53c12e2f0dbf1"
+    },
+    {
+      "path": "assets/vendaguard-componentes.jpg",
+      "normalizeLF": false,
+      "before": "de2298a3b8f65fea8bfc55e11d6bd01e8673cb3e59a9e3a5a25c7171764fbee0",
+      "after": "de2298a3b8f65fea8bfc55e11d6bd01e8673cb3e59a9e3a5a25c7171764fbee0"
+    },
+    {
+      "path": "assets/vendaguard.svg",
+      "normalizeLF": true,
+      "before": "bc865a4f6c1e74a672b2ea7f6fdf72276bcea283337d4d3f8d54d41d5d24c6b0",
+      "after": "bc865a4f6c1e74a672b2ea7f6fdf72276bcea283337d4d3f8d54d41d5d24c6b0"
+    },
+    {
+      "path": "favicon.svg",
+      "normalizeLF": true,
+      "before": "edf703312f7bd4c5527e8e9fd32eae5f2389cf53019af8e8d6cb64f4a2a6109e",
+      "after": "edf703312f7bd4c5527e8e9fd32eae5f2389cf53019af8e8d6cb64f4a2a6109e"
+    },
+    {
+      "path": "malha.js",
+      "normalizeLF": true,
+      "before": "bbd2d632588219d9ebedb878c8a3ce514cc0d9f54163c5870a676d1b18ac5bdb",
+      "after": "bbd2d632588219d9ebedb878c8a3ce514cc0d9f54163c5870a676d1b18ac5bdb"
+    }
+  ]
+}

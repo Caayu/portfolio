@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10110f">
+  <title>AGI Engine — Anatomia de um quadro · Caayu</title>
+  <meta name="description" content="Estudo técnico da AGI Engine: C++20, Direct3D 12, árvores AABB, física e observabilidade. Arquitetura, decisões e benchmarks históricos com fontes verificáveis.">
+  <meta property="og:title" content="AGI Engine — Anatomia de um quadro">
+  <meta property="og:description" content="Do comando ao pixel: arquitetura, física e performance de uma engine independente em C++20 e Direct3D 12.">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://caayu.github.io/portfolio/projects/agi-engine/">
+  <meta property="og:image" content="https://caayu.github.io/portfolio/assets/agi-engine/village-1600.webp">
+  <meta property="og:image:alt" content="Moinho e paisagem renderizados na AGI Engine, captura histórica v0.5.3.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="author" content="Caio Henrique — Caayu">
+  <link rel="canonical" href="https://caayu.github.io/portfolio/projects/agi-engine/">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../style.css?v=estudo-05">
+  <link rel="stylesheet" href="../../case-study.css?v=estudo-05">
+</head>
+<body class="case-study">
+  <a class="skip" href="#conteudo">Pular para o estudo</a>
+  <header class="case-top case-wrap">
+    <a class="case-brand" href="../../" aria-label="Caayu — início">CAAYU<span aria-hidden="true">.</span></a>
+    <a href="../../#agi-engine">← Voltar aos projetos</a>
+  </header>
+  <main id="conteudo">
+    <article>
+      <header class="case-hero case-wrap">
+        <p class="case-label">Caderno de engenharia / 01 / estudo de caso</p>
+        <h1>AGI <span>ENGINE</span></h1>
+        <div class="case-deck">
+          <h2>Anatomia de um quadro.</h2>
+          <p>Entre um comando e um pixel há geometria, memória e sincronização. Uma investigação independente sobre como construir — e medir — essa cadeia em C++20 e Direct3D 12.</p>
+        </div>
+        <figure class="case-cover">
+          <img src="../../assets/agi-engine/village-1600.webp" srcset="../../assets/agi-engine/village-800.webp 800w, ../../assets/agi-engine/village-1600.webp 1600w" sizes="(min-width: 1440px) 1280px, 89vw" width="1600" height="900" fetchpriority="high" alt="Moinho com pás, árvores e montanhas, com sombras projetadas sobre o terreno.">
+          <figcaption>Fig. 01 — Cena da engine, captura histórica v0.5.3. Modelos e texturas de terceiros têm créditos próprios; a imagem documenta o renderizador. <a href="#fonte-imagens">Origem das capturas</a>.</figcaption>
+        </figure>
+      </header>
+      <nav class="case-index case-wrap" aria-label="Capítulos do estudo">
+        <p class="case-label">Percurso de leitura</p>
+        <ol>
+          <li><a href="#visao"><span>01</span> Visão geral</a></li>
+          <li><a href="#arquitetura"><span>02</span> Arquitetura</a></li>
+          <li><a href="#rendering"><span>03</span> Rendering</a></li>
+          <li><a href="#fisica"><span>04</span> Física</a></li>
+          <li><a href="#performance"><span>05</span> Performance e observabilidade</a></li>
+          <li><a href="#decisoes"><span>06</span> Decisões de engenharia</a></li>
+          <li><a href="#demonstracao"><span>07</span> Demonstração</a></li>
+          <li><a href="#validacao"><span>08</span> Validação e limitações</a></li>
+          <li><a href="#autoria"><span>09</span> Autoria</a></li>
+        </ol>
+      </nav>
+      <div class="case-paper">
+        <section class="case-chapter case-wrap" id="visao" aria-labelledby="titulo-visao">
+          <div class="case-heading"><span>01</span><h2 id="titulo-visao">Construir para compreender.</h2></div>
+          <div class="case-split">
+            <div class="case-copy">
+              <p>A AGI — <span lang="en">Advanced Graphics &amp; Interaction</span> — investiga uma fundação própria para um RPG sistêmico offline. O interesse técnico está no caminho completo: representar uma cena, resolver o contato entre corpos e manter os recursos vivos até a GPU terminar de usá-los.</p>
+              <p>O recorte aqui é a fundação implementada e sua demonstração jogável: sandbox, Playground, laboratório de física e vilarejo. A ambição de mundo aberto orienta os experimentos; o repositório ainda é uma engine em evolução, com validações de gameplay pendentes.</p>
+              <p>O código usa C++20, wrappers com RAII, handles geracionais e armazenamento denso. A plataforma é Windows nativo, com Win32, XInput e backend Direct3D 12. A importação de assets inclui <code>cgltf</code> e <code>stb_image</code>; não se trata de uma base sem código de terceiros.</p>
+              <span class="case-ref"><a href="#fonte-base">[1] CMake e plataforma</a> · <a href="#fonte-arquitetura">[2] Código e módulos</a> · <a href="#fonte-imagens">[8] Assets</a></span>
+            </div>
+            <div>
+              <dl class="case-facts">
+                <div><dt>Recorte</dt><dd><code>main @ 76d22e1</code></dd></div>
+                <div><dt>Integração</dt><dd>v0.6.7D, com R1 e R2</dd></div>
+                <div><dt>Versão CMake</dt><dd>0.6.6</dd></div>
+                <div><dt>README</dt><dd>Ainda declara v0.2.1 e Playground v0.5</dd></div>
+                <div><dt>Consulta</dt><dd><time datetime="2026-12-07">07 dez. 2026</time></dd></div>
+              </dl>
+              <aside class="case-note"><p><strong>Uma versão, fontes com história.</strong> O estado apresentado é fixado por commit. Números e capturas anteriores conservam seus rótulos. Branches de AGI Motion e performance não são usadas como catálogo de funcionalidades da <code>main</code>.</p><p>A integração da v0.6.7D não equivale a aprovação do movimento e da câmera. A gravidade lateral está reprovada e congelada. <a href="#fonte-estado">Ver registros de estado [7]</a>.</p></aside>
+            </div>
+          </div>
+        </section>
+        <section class="case-chapter case-wrap" id="arquitetura" aria-labelledby="titulo-arquitetura">
+          <div class="case-heading"><span>02</span><h2 id="titulo-arquitetura">Módulos, contratos e fronteiras.</h2></div>
+          <div class="case-copy"><p>O build reúne os módulos em uma biblioteca estática, <code>agi_engine</code>. A separação é por responsabilidade no código. As aplicações do sandbox coordenam a cena, a simulação e o desenho; <code>Application::run</code> envolve atualização e renderização com input, relógio e instrumentação.</p></div>
+          <figure class="case-diagram case-architecture">
+            <span class="case-label">Diagrama 01 / responsabilidades implementadas</span>
+            <div class="diagram-driver"><strong>Aplicações do sandbox</strong><br><small>Playground · Physics Demo · Village / regras e orquestração</small></div>
+            <div class="diagram-arrow">↓ chamadas de atualização e renderização</div>
+            <div class="diagram-modules">
+              <div><strong>Input + Motion</strong><small>Ações, cápsula do personagem, câmera em 1ª/3ª pessoa.</small></div>
+              <div><strong>Physics</strong><small>Corpos, broadphase, contatos, solver, juntas e consultas.</small></div>
+              <div><strong>Scene + Assets</strong><small>Entidades, transformações, câmera, glTF e manifestos.</small></div>
+              <div><strong>Renderer</strong><small>Preparação, shadow map, forward e recursos D3D12.</small></div>
+              <div><strong>UI</strong><small>Construção da interface e gravação de geometria 2D.</small></div>
+              <div><strong>Sistemas de jogo</strong><small>Arcana, combate, elementos, RPG, progressão, inventário, identidade e social.</small></div>
+            </div>
+            <div class="diagram-foundation"><strong>Fundação compartilhada:</strong> Core (Application, tempo, profiler, memória), matemática e plataforma (janela Win32, input e XInput). <strong>Build:</strong> uma biblioteca estática; os blocos não representam processos ou plugins.</div>
+            <figcaption>Mapa de responsabilidades a partir de <code>engine/CMakeLists.txt</code>, <code>Application.cpp</code> e implementações citadas. O controlador consulta <code>PhysicsWorld</code>; o renderer lê <code>Scene</code> e grava pelo <code>GraphicsDevice</code>. <a href="#fonte-arquitetura">Fontes [2]</a>.</figcaption>
+          </figure>
+          <div class="case-split" style="margin-top:2rem">
+            <div class="case-copy"><h3>Identidade estável, dados compactos</h3><p>Entidades e corpos usam slots com geração para detectar handles obsoletos. Os dados ativos ficam densos; a remoção por <code>swap-and-pop</code> exige atualizar o mapa de slots. O custo dessa indireção é aceito para que um handle antigo não passe a identificar um novo objeto.</p></div>
+            <div class="case-copy"><h3>O desenho acompanha a simulação</h3><p>O controlador cinemático reaproveita as consultas espaciais da física. No renderer, limites de objetos alimentam o culling de câmera e de luz; as constantes dos objetos visíveis são preparadas antes dos dois passes.</p></div>
+          </div>
+          <span class="case-ref"><a href="#fonte-arquitetura">[2] Storage e Scene</a> · <a href="#fonte-render">[3] Renderer</a> · <a href="#fonte-fisica">[4] Controller e PhysicsWorld</a></span>
+        </section>
+        <section class="case-chapter case-wrap" id="rendering" aria-labelledby="titulo-rendering">
+          <div class="case-heading"><span>03</span><h2 id="titulo-rendering">O quadro tem um dono.</h2></div>
+          <div class="case-split">
+            <div class="case-copy"><p>O backend grava o quadro em uma command list gráfica, submetida a uma fila <code>DIRECT</code>. Dois slots mantêm allocators, upload arenas e valores de fence próprios. Antes de reciclar um slot, <code>beginFrame</code> confirma sua fence: a segurança de memória é parte do pipeline.</p><p>Os heaps RTV e DSV descrevem alvos e profundidade. O heap CBV/SRV/UAV visível ao shader fornece as tabelas de texturas e sombras; os constant buffers por objeto são ligados por endereços GPU em root CBVs.</p></div>
+            <aside class="case-note"><p><strong>RAII não encerra o trabalho da GPU.</strong> A destruição do wrapper agenda o recurso e seus descriptors para descarte após a fence correspondente. Em falha, o backend interrompe a operação normal; não reaproveita uma arena como se a submissão tivesse terminado.</p><p>Uploads de inicialização têm uma command list síncrona separada. Essa existência não demonstra execução assíncrona em uma fila de cópia dedicada.</p></aside>
+          </div>
+          <figure class="case-diagram case-pipeline">
+            <span class="case-label">Diagrama 02 / ordem de gravação e submissão</span>
+            <ol>
+              <li><b>Reutilizar o slot</b>Confirmar fence, recolher recursos e timestamps, zerar arena, resetar allocator/lista. Backbuffer: <code>PRESENT → RENDER_TARGET</code>; limpar cor e depth.</li>
+              <li><b>Preparar a cena</b>Frusta da câmera/luz, máscaras de visibilidade, constantes de frame e um upload por objeto elegível.</li>
+              <li><b>Gravar sombra</b>Depth-only, se habilitada. Mapa: <code>SHADER_RESOURCE → DEPTH_WRITE → SHADER_RESOURCE</code>.</li>
+              <li><b>Gravar forward</b>Albedo, luz direcional/pontual, sombra PCF, ambiente, neblina e tone mapping. Reutilizar as constantes de objeto.</li>
+              <li><b>Compor a UI</b>O caminho do vilarejo grava a interface depois da cena. O renderer 3D permanece separado da UI.</li>
+              <li><b>Submeter e sinalizar</b>Backbuffer para <code>PRESENT</code>, resolver queries, fechar lista, <code>ExecuteCommandLists</code>, Present e Signal. Fence identifica a submissão.</li>
+            </ol>
+            <figcaption>Fluxo normal da janela; o modo offscreen não chama Present. As barriers da shadow map pertencem a <code>ShadowMap</code>; as do backbuffer, a <code>GraphicsDevice</code>. <a href="#fonte-render">Código [3]</a>.</figcaption>
+          </figure>
+          <div class="case-split" style="margin-top:2rem">
+            <div class="case-copy"><h3>Uma arena por frame em voo</h3><p><code>FrameUploadArena</code> distribui constantes em páginas com alinhamento de 256 bytes. Quando cresce, preserva as páginas já referenciadas pela lista aberta. O reset só acontece depois da fence do slot. Isso evita invalidar endereços GPU ainda em uso.</p><h3>Uma construção, dois passes</h3><p>World, normal e material cabem no mesmo bloco por objeto. O renderer guarda o endereço no scratch do quadro; sombra e forward ligam esse mesmo endereço. A preparação sai dos passes e passa a ter um custo observável próprio.</p></div>
+            <div class="case-copy"><h3>Luz sem prometer um renderer futuro</h3><p>O caminho atual é forward rasterizado: shadow map direcional de 2048², profundidade D32, comparação PCF 3×3, iluminação em espaço linear, neblina e curva ACES. O shader usa aproximação gamma 2,2 para conversão de cor.</p><p>A captura demonstra esse caminho. Ray tracing, sombras em cascata e renderização de um mundo aberto completo não são resultados deste estudo.</p><span class="case-ref"><a href="#fonte-render">[3] Shaders, arena, heaps e lifetime</a> · <a href="#fonte-trs">[6] ADR 0005</a></span></div>
+          </div>
+        </section>
+        <section class="case-chapter case-wrap" id="fisica" aria-labelledby="titulo-fisica">
+          <div class="case-heading"><span>04</span><h2 id="titulo-fisica">Encontrar antes de resolver.</h2></div>
+          <div class="case-copy"><p>Testar todos os corpos contra todos os outros é simples e útil como referência. Em um cenário amplo, a primeira decisão é excluir pares que não podem se tocar. A broadphase produz candidatos; a narrowphase decide o contato; o solver muda as velocidades e corrige a penetração.</p></div>
+          <div class="case-flow" aria-label="Etapas da simulação física">
+            <div><b>01 → Broadphase</b><small>Duas árvores AABB: móveis × móveis e móveis × estáticos. Auto usa força bruta abaixo de 256 corpos.</small></div>
+            <div><b>02 → Narrowphase</b><small>OBB × OBB: SAT de 15 eixos, face clipping e contato entre arestas. Esferas têm caminhos analíticos.</small></div>
+            <div><b>03 → Impulsos</b><small>Sequential Impulse, inércia angular, warm start e atrito de Coulomb no plano tangente.</small></div>
+            <div><b>04 → Posição</b><small>Correção NGS separada, atualização espacial e estado de sono. Passo fixo padrão: 1/120 s.</small></div>
+          </div>
+          <figure class="case-image">
+            <img src="../../assets/agi-engine/collision-1600.webp" srcset="../../assets/agi-engine/collision-800.webp 800w, ../../assets/agi-engine/collision-1600.webp 1600w" sizes="(min-width: 1440px) 1280px, 89vw" width="1600" height="900" loading="lazy" decoding="async" alt="Praça do vilarejo com contornos verdes e laranja dos colisores sobre casas, bancos, caixas e poço.">
+            <figcaption>Fig. 02 — O debug expõe a geometria usada na colisão. Captura histórica v0.5.3; a malha visual e o colisor têm responsabilidades distintas. <a href="https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.5.3/02_collision_debug_view_square.png">Abrir original 1600×900</a>.</figcaption>
+          </figure>
+          <div class="case-split" style="margin-top:2rem">
+            <div class="case-copy"><h3>Por que duas árvores?</h3><p>Terreno e casas pouco se movem; corpos dinâmicos exigem atualizações. Separar estáticos de móveis evita pares estático × estático e deixa a árvore estática estável. Caixas expandidas reduzem reinserções; a escolha por área (SAH) e reconstruções por limiar preservam a qualidade espacial.</p><p><strong>Alternativas:</strong> uma grade é atraente para objetos de tamanho semelhante, mas lajes e pedras exigem múltiplas células ou hierarquia. Sweep-and-prune explora coerência temporal, porém aglomerações num eixo degradam o corte e ainda seria necessária uma estrutura para consultas.</p><p><strong>O preço:</strong> mais memória por proxy, manutenção de filas e picos de reconstrução. Em aglomeração total, o número de pares cresce quadraticamente. A árvore não elimina esse limite.</p></div>
+            <div class="case-copy"><h3>Contato que continua no quadro seguinte</h3><p>O warm start reaproveita impulsos do contato anterior. O solver acumula o impulso normal e limita o tangencial pelo atrito estático/dinâmico, incluindo a contribuição dos tensores de inércia. O clipping de caixas usa scratch de capacidade limitada em vez de vetores temporários por plano.</p><h3>Personagem como consulta espacial</h3><p>O controlador é cinemático, com cápsula varrida. Sua rotina <code>sweep</code> busca candidatos por <code>overlapAabb</code> e usa o predicado exato de cast da cápsula, tratando superfícies já tocadas conforme a direção do movimento. Não é apenas uma chamada genérica a <code>PhysicsWorld::capsuleCast</code>: isso permite andar junto de uma parede sem ignorar o bloqueio ao entrar nela.</p></div>
+          </div>
+          <span class="case-ref"><a href="#fonte-fisica">[4] PhysicsWorld, narrowphase e controlador</a> · <a href="#fonte-broadphase">[5] ADR 0007 e alternativas</a></span>
+        </section>
+      </div>
+      <div class="case-dark">
+        <section class="case-chapter case-wrap" id="performance" aria-labelledby="titulo-performance">
+          <div class="case-heading"><span>05</span><h2 id="titulo-performance">Medir é definir o que conta.</h2></div>
+          <div class="case-split">
+            <div class="case-copy"><h3>CPU: trabalho, hierarquia e publicação</h3><p>Escopos RAII medem tempo inclusivo e exclusivo. A versão atual publica bancos por epoch, preservando contagem, total e extremos do mesmo conjunto de amostras. O caminho normal do scope usa dados privados; registro e coleta usam mutex. Não é uma promessa de API inteiramente wait-free.</p><h3>GPU: timestamps não são FPS</h3><p>Queries <code>TIMESTAMP</code> delimitam passes na command list. Os valores são resolvidos para um buffer READBACK e convertidos pela frequência da fila. A coleta só lê slots concluídos pela fence, sem uma espera global adicional para o profiler. O loop ainda pode esperar para reutilizar o slot do frame.</p></div>
+            <div class="case-copy"><h3>Memória: camadas diferentes</h3><p>Hooks de <code>new/delete</code> acompanham alocações instrumentadas de CPU. O backend separa bytes lógicos dos recursos, bytes físicos alinhados, ocupação das arenas e descriptors. DXGI informa consumo e orçamento de memória local: VRAM não é sinônimo da soma dos buffers.</p><p>Perdas, perfis incompletos e atraso de leitura fazem parte do diagnóstico. Somar tempos inclusivos, ou tratar snapshots cumulativos como deltas, produziria uma conclusão errada.</p><span class="case-ref"><a href="#fonte-profiler">[9] Publicação e memória</a> · <a href="#fonte-render">[3] Queries e readback</a></span></div>
+          </div>
+          <figure class="case-chart">
+            <p class="case-label">Ensaio A / broadphase isolada / v0.4.0 histórica</p>
+            <div class="chart-legend"><span class="chart-key">Referência quadrática</span><span class="chart-key tree">Árvore AABB</span></div>
+            <div class="chart-row"><h3>2.048 corpos</h3><div class="chart-line"><div class="chart-track"><span class="chart-bar" style="--bar:100%"></span></div><span class="chart-value">1.493,350 µs</span></div><div class="chart-line"><div class="chart-track"><span class="chart-bar tree" style="--bar:4.7477%"></span></div><span class="chart-value">70,900 µs</span></div></div>
+            <div class="chart-row"><h3>8.192 corpos</h3><div class="chart-line"><div class="chart-track"><span class="chart-bar" style="--bar:100%"></span></div><span class="chart-value">23.349,800 µs</span></div><div class="chart-line"><div class="chart-track"><span class="chart-bar tree" style="--bar:1.5364%"></span></div><span class="chart-value">358,750 µs</span></div></div>
+            <div class="chart-row"><h3>32.768 corpos</h3><div class="chart-line"><div class="chart-track"><span class="chart-bar" style="--bar:100%"></span></div><span class="chart-value">370.252,050 µs</span></div><div class="chart-line"><div class="chart-track"><span class="chart-bar tree" style="--bar:.4338%"></span></div><span class="chart-value">1.606,250 µs</span></div></div>
+            <figcaption>Cada par tem escala linear própria: a barra magenta representa 100% da referência daquele workload, com origem zero. Comprimentos entre linhas não comparam tempos absolutos. Valores: mediana das medianas de cinco processos, extraídos de <a href="https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/benchmarks/baselines/v0.4.0/ryzen5800x-rx7700xt/reference.csv">reference.csv</a>. É custo de broadphase, não tempo de um jogo.</figcaption>
+          </figure>
+          <div class="case-split">
+            <div class="case-copy"><h3>Ficha do ensaio A</h3><p><strong>Hardware:</strong> Ryzen 7 5800X, Radeon RX 7700 XT, Windows 11. MSVC Release <code>/O2</code>, sem LTO/PGO, prioridade High, afinidade <code>0xFF00</code>. Código medido: <code>d61094c</code>; referência no mesmo binário, com controle A/A em processos separados.</p><p><strong>Carga:</strong> mundo sintético irregular, aproximadamente 10% de corpos dinâmicos. O preparo move esses corpos fora do intervalo medido; a chamada cronometrada atualiza proxies e gera os pares. Não há renderização, portanto resolução não se aplica.</p></div>
+            <div class="case-copy"><h3>Método e limite</h3><p>Cinco processos por variante. Árvore: warmup/amostras de 20/200, 20/200 e 10/100; referência: 5/40, 2/12 e 1/4, respectivamente. As quantidades distintas limitam a interpretação das caudas. As barras mostram apenas medianas históricas.</p><p>Sem contadores de hardware, clocks ou temperaturas. O benchmark não demonstra ganhos de FPS, nem certifica a <code>main</code> atual. No aglomerado de 4.096 corpos em sobreposição, a mesma campanha registra 2.944,450 µs contra 5.991,150 µs: a vantagem depende da distribuição.</p><span class="case-ref"><a href="#fonte-benchmark">[10] Dados, protocolo e código medido</a></span></div>
+          </div>
+          <div class="case-brief">
+            <div><strong>0,388 ms</strong><span>P50 do loop / exploração 1440p</span></div>
+            <div><strong>0,507 ms</strong><span>P99 / mesma janela histórica</span></div>
+            <div><strong>131,4 MiB</strong><span>VRAM local reportada / 1440p</span></div>
+          </div>
+          <div class="case-split" style="margin-top:2rem">
+            <div class="case-copy"><h3>Ensaio B: uma cena raster simples</h3><p>O observatório PERF-01 mede o loop do vilarejo, incluindo Present, fences e eventos. Base <code>c10e28b</code> (v0.6.4), coletor <code>ec00ed9</code>. Em exploração 2560×1440: processos de 8 s, descartando 2 s de warmup; cinco A e cinco A/A. P50/P99 são medianas das estatísticas dos processos A. VRAM é o consumo local estável reportado, sem atribuição exclusiva a um subsistema.</p><p>Ryzen 7 5800X, RX 7700 XT 12 GB, 32 GB RAM, Windows 11 Pro 26300, driver 32.0.32029.2010, MSVC 19.44.35228, SDK 10.0.26100.0. Build Profiling otimizado, LTO/PGO e validação GPU desligados, VSync off, FPS livre, culling ligado, sombra 2048² e PCF 3×3, raster nativo; prioridade High, afinidade <code>0xFFFF</code>.</p></div>
+            <aside class="case-note"><p><strong>O que estes números sustentam:</strong> o custo dessa rota curta, nessa versão e nessa máquina. Não há hardware RT, reconstrução temporal ou geração de quadros; não existe preset Ultra nessa fundação.</p><p>As sessões não mediram clocks, temperatura ou preempções. A campanha registra instabilidade de cauda em outro cenário e mantém P95/P99 como gate aberto. Os brutos do PERF-01 são referenciados em diretórios locais pelo relatório; não foram reproduzidos nesta sessão. <a href="#fonte-perf01">Relatório histórico [11]</a>.</p></aside>
+          </div>
+          <div class="case-note" style="margin-top:2rem"><p><strong>Orçamento não é resultado.</strong> 120 FPS exigem, por aritmética, cerca de 8,33 ms por quadro. Os documentos atuais trazem metas futuras de diferentes modos; esta investigação não confirmou uma meta única e vigente de 120 FPS fixos em 1440p. Nem o ensaio de broadphase nem a rota curta certificam um RPG completo nesse orçamento.</p></div>
+        </section>
+      </div>
+      <div class="case-paper">
+        <section class="case-chapter case-wrap" id="decisoes" aria-labelledby="titulo-decisoes">
+          <div class="case-heading"><span>06</span><h2 id="titulo-decisoes">Escolhas que deixam rastros.</h2></div>
+          <div class="case-decisions">
+            <div class="case-decision"><h3>Duas árvores, um oráculo.</h3><div><p><strong>Problema:</strong> pares quadráticos crescem depressa em mundos esparsos. <strong>Escolha:</strong> separar estáticos e móveis em árvores AABB, conservando o laço quadrático para validação e para menos de 256 corpos.</p><p><strong>Alternativas:</strong> grade uniforme, sweep-and-prune e uma árvore única. <strong>Trade-off:</strong> memória e manutenção de proxies em troca de poda espacial e consultas reutilizáveis. A ordenação final conserva o contrato determinístico de pares; reconstruções ainda podem criar picos. <a href="#fonte-broadphase">ADR 0007 [5]</a>.</p></div></div>
+            <div class="case-decision"><h3>Calcular uma vez, consumir duas.</h3><div><p><strong>Problema:</strong> sombra e forward refaziam matrizes e uploads do mesmo objeto. <strong>Escolha:</strong> construir TRS/normal diretamente e compartilhar o endereço do constant buffer do frame entre os passes.</p><p><strong>Alternativas:</strong> manter produtos/inversa genéricos, duplicar uploads ou adotar um cache persistente entre frames. O scratch por frame evita a invalidação de um cache duradouro, mas ainda exige percorrer a cena a cada quadro. A fórmula de normal tem contrato explícito para escala singular; uma variante inline foi medida mais lenta e descartada. <a href="#fonte-trs">ADR 0005 [6]</a>.</p></div></div>
+            <div class="case-decision"><h3>Publicar uma amostra coerente.</h3><div><p><strong>Problema:</strong> atômicos independentes podiam expor contagem e extremos de conjuntos diferentes. <strong>Escolha:</strong> três bancos por produtor, com estados <code>Free → Writing → Published → Free</code> e publicação release/acquire por epoch.</p><p><strong>Alternativas:</strong> manter coleta campo a campo, serializar cada scope por mutex ou exigir quiescência externa para toda leitura. Os bancos fixos reduzem contenção no caminho normal e tornam perdas explícitas; têm limites de capacidade e exigem participação correta do chamador. Registro e coleta continuam serializados. <a href="#fonte-profiler">ADR 0002 [9]</a>.</p></div></div>
+          </div>
+        </section>
+        <section class="case-chapter case-wrap" id="demonstracao" aria-labelledby="titulo-demo">
+          <div class="case-heading"><span>07</span><h2 id="titulo-demo">Tornar o sistema visível.</h2></div>
+          <div class="case-copy"><p>Playground, Physics Demo e vilarejo são aplicações nativas para investigar movimento, consultas, contatos e renderização. As imagens desta publicação são capturas reais arquivadas no repositório, identificadas pela entrega de origem. Nenhuma foi gerada para representar uma funcionalidade.</p></div>
+          <div class="case-gallery">
+            <figure><img src="../../assets/agi-engine/lab-960.webp" width="960" height="540" loading="lazy" decoding="async" alt="Laboratório com corrente, amarra esférica e martelo, com contornos dos corpos e juntas amarelas."><figcaption>Fig. 03 — Bancada de corpos conectados, v0.6.6. Debug de colisão expõe elos, âncoras e eixos. O comando <code>--pose</code> inicia pausado: a captura mostra a montagem, não comprova seu comportamento dinâmico. <a href="https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.6.6/lab-connected-debug.png">Abrir original 960×540</a>.</figcaption></figure>
+            <div class="case-copy"><h3>Do desenho ao instrumento</h3><p>Contornos de colisão permitem comparar volume físico e malha. Âncoras de juntas expõem o que um solver tenta manter. O relatório da bancada registra testes de portas, corrente, mecanismo, sensores e projéteis; são evidências históricas, não uma execução desta publicação.</p><aside class="case-note"><p><strong>Explorar o projeto</strong></p><p><a href="https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253">Código no commit analisado</a><br><a href="https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/V0_5_CHARACTER_AND_PLAYGROUND.md">Playground: controles e documentação</a><br><a href="https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.6.6/README.md">Bancada: comandos e evidências</a></p></aside></div>
+          </div>
+        </section>
+        <section class="case-chapter case-wrap" id="validacao" aria-labelledby="titulo-validacao">
+          <div class="case-heading"><span>08</span><h2 id="titulo-validacao">Passar no teste não encerra a questão.</h2></div>
+          <div class="case-table-wrap"><table>
+            <caption>Validação documentada no projeto — histórica, não reexecutada aqui</caption>
+            <thead><tr><th scope="col">Fronteira</th><th scope="col">Evidência</th><th scope="col">Limite</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Física espacial</th><td data-label="Evidência">Árvore e consultas contra força bruta; pares e trajetórias determinísticos; hashes golden. Relato v0.4: CTest 11/11 nos quatro perfis.</td><td data-label="Limite">Matriz histórica da v0.4; não é certificação da main atual.</td></tr>
+              <tr><th scope="row">Profiler</th><td data-label="Evidência">Ticks sintéticos, recursão, coleta concorrente, atraso, capacidade e conservação de amostras.</td><td data-label="Limite">Stress não enumera todos os interleavings; ASan não detecta races.</td></tr>
+              <tr><th scope="row">D3D12</th><td data-label="Evidência">Injeção de falhas em reset, close, signal, wait, Present e remoção do device.</td><td data-label="Limite">Validação GPU depende da infraestrutura; retorno 77 mantém o gate aberto.</td></tr>
+              <tr><th scope="row">Esquiva e câmera</th><td data-label="Evidência">Testes de controlador, integração no vilarejo e conforto do boom documentados na v0.6.7D.</td><td data-label="Limite">Playtest manual pendente. Gravidade lateral reprovada e congelada.</td></tr>
+            </tbody>
+          </table></div>
+          <div class="case-split" style="margin-top:2rem">
+            <div class="case-copy"><h3>Gargalos e limites conhecidos</h3><p>O PERF-01 prioriza investigar as esperas de fence/Present nos piores frames, trabalho repetido do mundo pausado, preparação por entidade e a alocação recorrente ao drenar perfis GPU. São candidatos a investigação, não ganhos recuperados.</p><p>A física continua coordenada em uma thread. A geração de muitos pares sobrepostos continua cara. A vida dos recursos depende de fences válidas, e o backend não oferece recuperação automática de device loss. Uma janela curta de laboratório não comprova estabilidade longa ou compatibilidade ampla.</p></div>
+            <div class="case-copy"><h3>O que foi feito nesta publicação</h3><p>Inspeção somente leitura de branches, commits, ADRs, código, testes e evidências. A engine não foi modificada, compilada ou executada nesta sessão. Os testes desta entrega avaliam o portfólio, seus links, leitura estática e comportamento responsivo.</p><p><strong>Próximos passos documentados:</strong> playtest de movimento/câmera pelo responsável; repetir a baseline no commit então atual antes de otimizar; capturar timeline CPU/GPU/Present e comparar uma alteração por vez, com controle A/A e equivalência visual.</p><span class="case-ref"><a href="#fonte-testes">[12] Testes e limites</a> · <a href="#fonte-perf01">[11] Investigação de performance</a> · <a href="#fonte-estado">[7] Validação humana</a></span></div>
+          </div>
+        </section>
+        <section class="case-chapter case-wrap" id="autoria" aria-labelledby="titulo-autoria">
+          <div class="case-heading"><span>09</span><h2 id="titulo-autoria">Desenvolvimento independente, assistido por IA.</h2></div>
+          <div class="case-copy"><p>AGI Engine é um projeto independente de Caio Henrique (Caayu), desenvolvido com assistência de ferramentas de IA. O histórico registra essa colaboração. Este estudo descreve decisões e implementações do projeto sem atribuí-las a execução manual ou autoria exclusivamente humana.</p><p>Modelos e texturas usados nas cenas têm autoria própria, registrada em <a href="https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/assets/LICENSES.md">assets/LICENSES.md</a>, incluindo Kenney e Poly Haven. Engenharia da engine, imagens de demonstração e produção dos assets são créditos distintos.</p></div>
+        </section>
+        <section class="case-sources case-wrap" id="fontes" aria-labelledby="titulo-fontes">
+          <h2 id="titulo-fontes">Fontes para continuar a leitura.</h2>
+          <p>Links fixados no commit analisado, salvo o código histórico explicitamente indicado. <a href="../../docs/evidence/etapa-05/AGI_ENGINE_SOURCES.md">Inventário completo, commits e rastreabilidade</a>.</p>
+          <ol>
+            <li id="fonte-base"><a href="https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/CMakeLists.txt">CMakeLists: versão 0.6.6 e C++20</a>; README e histórico da main.</li>
+            <li id="fonte-arquitetura"><a href="https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/engine/CMakeLists.txt">Build e módulos</a>; Application, Scene e <a href="https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/adr/0003-generational-slot-storage.md">ADR 0003: slots geracionais</a>.</li>
+            <li id="fonte-render"><a href="https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/engine/src/renderer">GraphicsDevice, D3D12Internal, Renderer, ShadowMap e BuiltinShaders</a>; <a href="https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/GPU_LIFETIME.md">GPU lifetime</a>.</li>
+            <li id="fonte-fisica"><a href="https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/engine/src/physics">PhysicsWorld e Narrowphase</a>; <a href="https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/engine/src/motion/CharacterController.cpp">CharacterController</a>.</li>
+            <li id="fonte-broadphase"><a href="https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/adr/0007-dynamic-aabb-tree-broadphase.md">ADR 0007: duas árvores AABB</a>; Scalable Physics v0.4.</li>
+            <li id="fonte-trs"><a href="https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/adr/0005-direct-trs-and-per-frame-object-constants.md">ADR 0005: TRS e constantes por frame</a>.</li>
+            <li id="fonte-estado"><a href="https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/V0_6_7D_DODGE_AND_CAMERA.md">v0.6.7D: estado, testes e playtest</a>; <a href="https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/GRAVITY_LATERAL_STATUS.md">gravidade lateral</a>.</li>
+            <li id="fonte-imagens"><a href="https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.5.3">Capturas v0.5.3</a>; <a href="https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.6.6">bancada v0.6.6</a>; assets/LICENSES.</li>
+            <li id="fonte-profiler"><a href="https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/adr/0002-profiler-publication.md">ADR 0002: epochs</a>; core/Profiler e MemoryStats.</li>
+            <li id="fonte-benchmark"><a href="https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/benchmarks/baselines/v0.4.0/ryzen5800x-rx7700xt">Baseline v0.4: protocolo e CSV</a>; <a href="https://github.com/Caayu/agi-engine/blob/d61094cc8ee153d1c8a655074de21f26323659f3/benchmarks/src/main.cpp">workloads no código medido</a>.</li>
+            <li id="fonte-perf01"><a href="https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/audits/2026-11-29-perf01-baseline.md">PERF-01: ambiente, baseline e limitações</a>.</li>
+            <li id="fonte-testes"><a href="https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/tests">Testes: spatial, golden, profiler, GPU e dodge</a>; GPU_LIFETIME e handoff v0.6.7D.</li>
+          </ol>
+        </section>
+      </div>
+    </article>
+  </main>
+  <footer class="case-footer case-wrap"><a href="../../#agi-engine">← Voltar ao portfólio</a><a href="https://github.com/Caayu/agi-engine">AGI Engine no GitHub ↗</a><a href="#conteudo">Voltar ao início ↑</a></footer>
+</body>
+</html>

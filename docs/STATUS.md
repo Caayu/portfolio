@@ -1,5 +1,15 @@
 # Status — Portfolio 2.0
 
+## Etapa 05 — concluída na branch; não publicada
+
+- Data: 2026-12-07. Branch `feat/portfolio-v2`, base aprovada `409ac2c6ebdfc664cfaf2675e3d24a1d3197479e`. Commit de entrega: o commit que contém esta seção.
+- `projects/agi-engine/index.html`: estudo técnico autoral em nove capítulos, índice sem JS, dois diagramas fundamentados no código, gráfico com dados reais e três capturas históricas identificadas. Estilos reutilizáveis em `case-study.css`, sem dependências novas. Prancha existente ganha CTA destacado e preserva GitHub direto.
+- Engine inspecionada exclusivamente em leitura: `main@76d22e13d03dd62ab25d2718c19fbb1722028253`, integração v0.6.7D, CMake 0.6.6; discrepância README v0.2.1/Playground v0.5 explicada. Decisões: duas árvores AABB/fallback, constantes entre passes e publicação do profiler por epochs. Dados v0.4 e PERF-01 v0.6.4 conservam contexto histórico. [Fontes e commits](evidence/etapa-05/AGI_ENGINE_SOURCES.md).
+- Home e estudo nos cinco viewports: sem overflow/erros/avisos; teclado, links, imagens, diagramas, reduced motion e conteúdo sem JS aprovados. Hero/topo idênticos em pixels nos cinco; HTML/geometria das demais seções preservados. Uma tabela em 320 px e a quebra de título durante troca de fonte foram corrigidas antes da entrega.
+- Lighthouse local, mediana de três por perfil: **100 nas quatro categorias em todas as 12 execuções finais**. Home mobile/desktop: CLS 0,018383/0,009747, LCP 968/423 ms. Estudo mobile/desktop: CLS 0,006566/0,012291, LCP 1.430/532 ms. TBT 0. Método, relatórios e [screenshots](evidence/etapa-05/README.md) arquivados. Metas cumpridas em laboratório, sem alegação de resultado de campo.
+- Limites: nenhum teste nativo/benchmark/playtest da engine executado nesta sessão; D aguarda validação manual, gravidade lateral reprovada/congelada, brutos locais do PERF-01 não auditados. Desenvolvimento independente assistido por IA e créditos de assets explicitados. Sem leitor de tela, navegador adicional ou aparelho físico.
+- **Etapa 04.1 aprovada tecnicamente; suas pendências editoriais abaixo foram preservadas.** Etapa 06 não iniciada. Entrega por commit e push somente para `origin/feat/portfolio-v2`, sem merge ou publicação. A URL canônica do estudo permanece futura.
+
 ## Etapa 04.1 — complementação implementada; conteúdo ainda parcial
 
 Complementação Nkey (2026-12-07): responsabilidades e tecnologias confirmadas pelo proprietário e incorporadas ao registro compacto. Evidência pontual em `evidence/etapa-04/refino-conteudo/nkey/`; medições Lighthouse abaixo correspondem à entrega 04.1 anterior a esta alteração textual.

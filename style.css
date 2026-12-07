@@ -807,6 +807,14 @@ h3 {
   background: var(--black);
   color: var(--paper);
 }
+.repo-link.case-link {
+  background: var(--lime);
+  color: var(--black);
+  border-width: 2px;
+}
+.repo-link.case-link small { color: #34392b; }
+.repo-link.case-link:hover { background: var(--black); color: var(--paper); }
+.repo-link.case-link:hover small { color: var(--lime); }
 .repo-link.solid small {
   color: var(--lime);
 }

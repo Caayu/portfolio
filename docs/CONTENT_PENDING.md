@@ -1,12 +1,12 @@
 # Conteúdo pendente — confirmação do proprietário
 
-Nada nesta lista foi inferido como fato profissional novo. Texto atual é referência editorial a confirmar. Não foram auditados nem modificados outros repositórios.
+Nada nesta lista foi inferido como fato profissional novo. Texto atual é referência editorial a confirmar. Até a Etapa 04.1, não foram auditados outros repositórios; a Etapa 05 inspecionou a AGI Engine somente em leitura, sem modificá-la.
 
 | Etapa | Material necessário | Situação e cuidado |
 | --- | --- | --- |
 | 02 | Posicionamento confirmado no briefing da Etapa 02: sênior, 8+ anos web, sistemas financeiros, integrações bancárias/Pix, multi-tenant, APIs, segurança; C++/Rust, gráficos, engines e jogos como trabalho independente. | Redação aplicada no hero. Assinatura “Da interface ao hardware.” aprovada pelo proprietário (2026-12-07). **Ainda pendente:** confirmar se “Disponível para oportunidades” segue atual e que tipo de oportunidade buscar. |
 | 04 / 04.1 | 12 experiências conhecidas, de abril de 2019 a novembro de 2026, incluindo Nkey e dois vínculos distintos com a Cadmus. Cargos de Fidúcia, Caixa e RD confirmados na Etapa 04.1. | Aplicados cinco destaques e sete registros compactos. **Pendente:** confirmar existência e dados de possíveis experiências anteriores a abril de 2019. Não declarar histórico completo nem inferir justificativas para sobreposição de períodos. Validação de conteúdo ainda parcial. |
-| 05 — AGI Engine | Motivação, autoria, arquitetura, renderizador, física, ferramentas, decisões alternativas, capturas e medições reproduzíveis de CPU/GPU/VRAM. | Site menciona C++20/Direct3D 12 e física. Afirmações precisam de evidência para o estudo de caso. |
+| 05 — AGI Engine | Estudo fundamentado em `main@76d22e1`, entrega documentada v0.6.7D, CMake 0.6.6. Arquitetura, rendering, física, observabilidade, três ADRs e capturas reais com proveniência. | Implementado em `projects/agi-engine/`. Benchmarks v0.4 e relatório PERF-01 v0.6.4 identificados como históricos. Pendente no projeto: playtest D; gravidade lateral reprovada/congelada; nova baseline no commit atual. Não impede a conclusão da publicação técnica sobre o recorte existente. |
 | 06 — Vale Verde | Escopo real dos sistemas, arquitetura Rust/WASM, salvamento, compatibilidade, dificuldades, capturas e demo aprovada. | Link de jogo existe; funcionamento completo e sistemas não auditados nesta etapa. |
 | 07 — Cerne | Público, fluxo dos laboratórios, modelo didático versus execução real, serviço local/GDB, requisitos e limitações. | Distinguir ensino/simulação de medição nativa. |
 | 08 — Material Studio | Estado do protótipo, arquitetura Rust/Tauri/React/Three.js, geração/exportação real, formatos e evidências. | Não apresentar protótipo como produto final. |
@@ -29,3 +29,12 @@ Pendências não bloqueiam a conclusão da auditoria. Na Etapa 02, bastará prim
 - Cadmus 2026 (maio–agosto, remoto) e Cadmus 2019–2020 são registros distintos. Sobreposição com Nkey preservada sem explicação inferida.
 - Fidúcia: cargo exato confirmado e conteúdo complementado (multi-subcontas, permissões granulares, Clean Architecture, LGPD, BACEN, jobs e Flutter/REST). Caixa, RD, act digital e Accenture complementadas conforme briefing de 2026-12-07.
 - Não foram fornecidas métricas, resultados quantitativos ou níveis de liderança. Nenhum foi criado. Revisão editorial do proprietário continua pendente; Etapa 04 não integralmente validada.
+
+## Etapa 05 — limites editoriais preservados
+
+- Não foi confirmada uma atribuição exclusivamente humana de decisões ou implementação. A página declara desenvolvimento independente assistido por IA e preserva os créditos dos assets de terceiros.
+- README, CMake e documentos de entregas têm numerações distintas; o commit é a autoridade para o recorte. A redação não cria uma release/tag oficial.
+- Não há medição da engine executada nesta sessão. O relatório PERF-01 referencia brutos em caminhos locais que não foram auditados; os números são atribuídos ao relatório versionado. Baseline v0.4 tem CSV e protocolo públicos. Não transformar kernels isolados em FPS de um jogo completo.
+- Capturas v0.5.3 e v0.6.6 estão rotuladas. A bancada capturada via `--pose` inicia pausada. Nenhuma imagem gerada ou de branch diferente foi apresentada como demonstração atual.
+- Resultados novos exigem hardware, versão, workload, configuração e método. 8,33 ms é somente o orçamento aritmético de 120 FPS; não foi declarado como meta atingida.
+- Pendências da Etapa 04.1 continuam exatamente como acima. Etapa 06 não iniciada; publicação depende de autorização futura.

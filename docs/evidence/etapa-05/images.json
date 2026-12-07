@@ -1,0 +1,55 @@
+[
+  {
+    "name": "village",
+    "sourceSha256": "d83bf7941537e320c175c6f22b45b917345a2aff4d67a2b05ebff40b8294a335",
+    "versions": [
+      {
+        "filename": "village-800.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 29350,
+        "sha256": "39f6e812e50ce419a7892352e5d612c95387b30c674e3b48de4f859f6f5d2243"
+      },
+      {
+        "filename": "village-1600.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 75690,
+        "sha256": "fd06a133e75a40ca5ced43edee0b29d48313d7c1410899ffcf310054c3eb65f9"
+      }
+    ]
+  },
+  {
+    "name": "collision",
+    "sourceSha256": "5c1176ba5142311635cb05bd8d78fab2dd375e4601b7327bccafe2aeeda256d5",
+    "versions": [
+      {
+        "filename": "collision-800.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 58752,
+        "sha256": "e7b0db26b3fc572bda4a69318a52acc4d960e83d0b6ec89d2123af11d239eb7d"
+      },
+      {
+        "filename": "collision-1600.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 170412,
+        "sha256": "4caea607c9e3515042b59b5dff0da6dec4600ca7279fc3f421136fe223ce04c8"
+      }
+    ]
+  },
+  {
+    "name": "lab",
+    "sourceSha256": "0686b3f8e492341ed79041da4f2c9a19f84db04fad74497f4b09ff42b9d794f4",
+    "versions": [
+      {
+        "filename": "lab-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 26222,
+        "sha256": "69356d8ca89d198bb5706d430b374526c1426c8bb6236097427ee173d6675e19"
+      }
+    ]
+  }
+]

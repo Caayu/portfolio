@@ -1,0 +1,4002 @@
+{
+  "date": "2026-12-07T22:11:25.553Z",
+  "browser": "158.0.8127.108",
+  "base": "http://localhost:5132/portfolio/",
+  "viewports": [
+    {
+      "w": 1920,
+      "h": 1080,
+      "pages": {
+        "home": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "assets/no-toroidal.png",
+              "loaded": true,
+              "width": 620,
+              "height": 430,
+              "declared": true
+            },
+            {
+              "src": "assets/engine.webp",
+              "loaded": true,
+              "width": 869,
+              "height": 488,
+              "declared": true
+            },
+            {
+              "src": "assets/fazendinha.png",
+              "loaded": true,
+              "width": 958,
+              "height": 539,
+              "declared": true
+            },
+            {
+              "src": "assets/cerne.webp",
+              "loaded": true,
+              "width": 948,
+              "height": 659,
+              "declared": true
+            },
+            {
+              "src": "assets/material.webp",
+              "loaded": true,
+              "width": 766,
+              "height": 490,
+              "declared": true
+            },
+            {
+              "src": "assets/vendaguard.svg",
+              "loaded": true,
+              "width": 152,
+              "height": 20,
+              "declared": true
+            },
+            {
+              "src": "assets/vendaguard-acoes.webp",
+              "loaded": true,
+              "width": 491,
+              "height": 360,
+              "declared": true
+            }
+          ],
+          "keyboard": [],
+          "preservation": {
+            ".topbar": {
+              "sameDimensions": true,
+              "changedPixels": 0,
+              "totalPixels": 145920,
+              "maxDelta": 0,
+              "geometry": [
+                {
+                  "width": 1920,
+                  "height": 75.390625
+                },
+                {
+                  "width": 1920,
+                  "height": 75.390625
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            },
+            ".hero": {
+              "sameDimensions": true,
+              "changedPixels": 0,
+              "totalPixels": 1438080,
+              "maxDelta": 0,
+              "geometry": [
+                {
+                  "width": 1920,
+                  "height": 748.6875
+                },
+                {
+                  "width": 1920,
+                  "height": 748.6875
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            },
+            "#experiencia": {
+              "sameDimensions": true,
+              "changedPixels": 0,
+              "totalPixels": 5026560,
+              "maxDelta": 0,
+              "geometry": [
+                {
+                  "width": 1920,
+                  "height": 2617.1875
+                },
+                {
+                  "width": 1920,
+                  "height": 2617.1875
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            },
+            "#tecnologias": {
+              "sameDimensions": true,
+              "changedPixels": 0,
+              "totalPixels": 750720,
+              "maxDelta": 0,
+              "geometry": [
+                {
+                  "width": 1360,
+                  "height": 551.640625
+                },
+                {
+                  "width": 1360,
+                  "height": 551.640625
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            },
+            "#contato": {
+              "sameDimensions": true,
+              "changedPixels": 0,
+              "totalPixels": 746880,
+              "maxDelta": 0,
+              "geometry": [
+                {
+                  "width": 1920,
+                  "height": 388.03125
+                },
+                {
+                  "width": 1920,
+                  "height": 388.03125
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            },
+            ".plate-farm": {
+              "sameDimensions": true,
+              "changedPixels": 0,
+              "totalPixels": 916640,
+              "maxDelta": 0,
+              "geometry": [
+                {
+                  "width": 1360,
+                  "height": 673.0625
+                },
+                {
+                  "width": 1360,
+                  "height": 673.0625
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            },
+            ".plate-cerne": {
+              "sameDimensions": true,
+              "changedPixels": 0,
+              "totalPixels": 1251200,
+              "maxDelta": 0,
+              "geometry": [
+                {
+                  "width": 1360,
+                  "height": 919.703125
+                },
+                {
+                  "width": 1360,
+                  "height": 919.703125
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            },
+            ".plate-pair": {
+              "sameDimensions": true,
+              "changedPixels": 0,
+              "totalPixels": 1301520,
+              "maxDelta": 0,
+              "geometry": [
+                {
+                  "width": 1360,
+                  "height": 956.328125
+                },
+                {
+                  "width": 1360,
+                  "height": 956.328125
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            }
+          },
+          "mesh": "true"
+        },
+        "case": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "../../assets/agi-engine/village-1600.webp",
+              "loaded": true,
+              "width": 1280,
+              "height": 720,
+              "declared": true
+            },
+            {
+              "src": "../../assets/agi-engine/collision-1600.webp",
+              "loaded": true,
+              "width": 1280,
+              "height": 720,
+              "declared": true
+            },
+            {
+              "src": "../../assets/agi-engine/lab-960.webp",
+              "loaded": true,
+              "width": 749,
+              "height": 421,
+              "declared": true
+            }
+          ],
+          "keyboard": [
+            {
+              "tag": "A",
+              "href": "#conteudo",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "../../",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "../../#agi-engine",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-imagens",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#visao",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#arquitetura",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#rendering",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fisica",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#performance",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#decisoes",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#demonstracao",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#validacao",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#autoria",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-base",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-arquitetura",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-imagens",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-estado",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-arquitetura",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-arquitetura",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-render",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-fisica",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-render",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-render",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-trs",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.5.3/02_collision_debug_view_square.png",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-fisica",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-broadphase",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-profiler",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-render",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/benchmarks/baselines/v0.4.0/ryzen5800x-rx7700xt/reference.csv",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-benchmark",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-perf01",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-broadphase",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-trs",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-profiler",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.6.6/lab-connected-debug.png",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/V0_5_CHARACTER_AND_PLAYGROUND.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.6.6/README.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-testes",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-perf01",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-estado",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/assets/LICENSES.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "../../docs/evidence/etapa-05/AGI_ENGINE_SOURCES.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/CMakeLists.txt",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/engine/CMakeLists.txt",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/adr/0003-generational-slot-storage.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/engine/src/renderer",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/GPU_LIFETIME.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/engine/src/physics",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/engine/src/motion/CharacterController.cpp",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/adr/0007-dynamic-aabb-tree-broadphase.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/adr/0005-direct-trs-and-per-frame-object-constants.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/V0_6_7D_DODGE_AND_CAMERA.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/GRAVITY_LATERAL_STATUS.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.5.3",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.6.6",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/adr/0002-profiler-publication.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/benchmarks/baselines/v0.4.0/ryzen5800x-rx7700xt",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/d61094cc8ee153d1c8a655074de21f26323659f3/benchmarks/src/main.cpp",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/audits/2026-11-29-perf01-baseline.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/tests",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "../../#agi-engine",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#conteudo",
+              "visible": true,
+              "outline": "3px"
+            }
+          ],
+          "chapters": 9,
+          "anchors": [
+            {
+              "href": "#conteudo",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#visao",
+              "exists": true
+            },
+            {
+              "href": "#arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#rendering",
+              "exists": true
+            },
+            {
+              "href": "#fisica",
+              "exists": true
+            },
+            {
+              "href": "#performance",
+              "exists": true
+            },
+            {
+              "href": "#decisoes",
+              "exists": true
+            },
+            {
+              "href": "#demonstracao",
+              "exists": true
+            },
+            {
+              "href": "#validacao",
+              "exists": true
+            },
+            {
+              "href": "#autoria",
+              "exists": true
+            },
+            {
+              "href": "#fonte-base",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-estado",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-fisica",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-trs",
+              "exists": true
+            },
+            {
+              "href": "#fonte-fisica",
+              "exists": true
+            },
+            {
+              "href": "#fonte-broadphase",
+              "exists": true
+            },
+            {
+              "href": "#fonte-profiler",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-benchmark",
+              "exists": true
+            },
+            {
+              "href": "#fonte-perf01",
+              "exists": true
+            },
+            {
+              "href": "#fonte-broadphase",
+              "exists": true
+            },
+            {
+              "href": "#fonte-trs",
+              "exists": true
+            },
+            {
+              "href": "#fonte-profiler",
+              "exists": true
+            },
+            {
+              "href": "#fonte-testes",
+              "exists": true
+            },
+            {
+              "href": "#fonte-perf01",
+              "exists": true
+            },
+            {
+              "href": "#fonte-estado",
+              "exists": true
+            },
+            {
+              "href": "#conteudo",
+              "exists": true
+            }
+          ],
+          "indexNavigation": {
+            "hash": "#rendering",
+            "top": 15.84375
+          }
+        }
+      }
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "pages": {
+        "home": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "assets/no-toroidal.png",
+              "loaded": true,
+              "width": 620,
+              "height": 430,
+              "declared": true
+            },
+            {
+              "src": "assets/engine.webp",
+              "loaded": true,
+              "width": 818,
+              "height": 460,
+              "declared": true
+            },
+            {
+              "src": "assets/fazendinha.png",
+              "loaded": true,
+              "width": 958,
+              "height": 539,
+              "declared": true
+            },
+            {
+              "src": "assets/cerne.webp",
+              "loaded": true,
+              "width": 948,
+              "height": 659,
+              "declared": true
+            },
+            {
+              "src": "assets/material.webp",
+              "loaded": true,
+              "width": 722,
+              "height": 461,
+              "declared": true
+            },
+            {
+              "src": "assets/vendaguard.svg",
+              "loaded": true,
+              "width": 152,
+              "height": 20,
+              "declared": true
+            },
+            {
+              "src": "assets/vendaguard-acoes.webp",
+              "loaded": true,
+              "width": 459,
+              "height": 337,
+              "declared": true
+            }
+          ],
+          "keyboard": [],
+          "preservation": {
+            ".topbar": {
+              "sameDimensions": true,
+              "changedPixels": 0,
+              "totalPixels": 109440,
+              "maxDelta": 0,
+              "geometry": [
+                {
+                  "width": 1440,
+                  "height": 75.390625
+                },
+                {
+                  "width": 1440,
+                  "height": 75.390625
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            },
+            ".hero": {
+              "sameDimensions": true,
+              "changedPixels": 0,
+              "totalPixels": 966240,
+              "maxDelta": 0,
+              "geometry": [
+                {
+                  "width": 1440,
+                  "height": 670.375
+                },
+                {
+                  "width": 1440,
+                  "height": 670.375
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            },
+            "#experiencia": {
+              "sameDimensions": true,
+              "changedPixels": 79935,
+              "totalPixels": 3700800,
+              "maxDelta": 228,
+              "geometry": [
+                {
+                  "width": 1440,
+                  "height": 2569.703125
+                },
+                {
+                  "width": 1440,
+                  "height": 2569.703125
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            },
+            "#tecnologias": {
+              "sameDimensions": true,
+              "changedPixels": 23744,
+              "totalPixels": 648692,
+              "maxDelta": 228,
+              "geometry": [
+                {
+                  "width": 1281.59375,
+                  "height": 505.484375
+                },
+                {
+                  "width": 1281.59375,
+                  "height": 505.484375
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            },
+            "#contato": {
+              "sameDimensions": true,
+              "changedPixels": 12931,
+              "totalPixels": 423360,
+              "maxDelta": 234,
+              "geometry": [
+                {
+                  "width": 1440,
+                  "height": 293.59375
+                },
+                {
+                  "width": 1440,
+                  "height": 293.59375
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            },
+            ".plate-farm": {
+              "sameDimensions": true,
+              "changedPixels": 33189,
+              "totalPixels": 864068,
+              "maxDelta": 220,
+              "geometry": [
+                {
+                  "width": 1281.59375,
+                  "height": 673.0625
+                },
+                {
+                  "width": 1281.59375,
+                  "height": 673.0625
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            },
+            ".plate-cerne": {
+              "sameDimensions": true,
+              "changedPixels": 185976,
+              "totalPixels": 1179440,
+              "maxDelta": 220,
+              "geometry": [
+                {
+                  "width": 1281.59375,
+                  "height": 919.703125
+                },
+                {
+                  "width": 1281.59375,
+                  "height": 919.703125
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            },
+            ".plate-pair": {
+              "sameDimensions": true,
+              "changedPixels": 185637,
+              "totalPixels": 1185850,
+              "maxDelta": 239,
+              "geometry": [
+                {
+                  "width": 1281.59375,
+                  "height": 924.0625
+                },
+                {
+                  "width": 1281.59375,
+                  "height": 924.0625
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            }
+          },
+          "mesh": "true"
+        },
+        "case": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "../../assets/agi-engine/village-1600.webp",
+              "loaded": true,
+              "width": 1280,
+              "height": 720,
+              "declared": true
+            },
+            {
+              "src": "../../assets/agi-engine/collision-1600.webp",
+              "loaded": true,
+              "width": 1280,
+              "height": 720,
+              "declared": true
+            },
+            {
+              "src": "../../assets/agi-engine/lab-960.webp",
+              "loaded": true,
+              "width": 749,
+              "height": 421,
+              "declared": true
+            }
+          ],
+          "keyboard": [
+            {
+              "tag": "A",
+              "href": "#conteudo",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "../../",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "../../#agi-engine",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-imagens",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#visao",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#arquitetura",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#rendering",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fisica",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#performance",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#decisoes",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#demonstracao",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#validacao",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#autoria",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-base",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-arquitetura",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-imagens",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-estado",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-arquitetura",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-arquitetura",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-render",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-fisica",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-render",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-render",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-trs",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.5.3/02_collision_debug_view_square.png",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-fisica",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-broadphase",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-profiler",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-render",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/benchmarks/baselines/v0.4.0/ryzen5800x-rx7700xt/reference.csv",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-benchmark",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-perf01",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-broadphase",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-trs",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-profiler",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.6.6/lab-connected-debug.png",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/V0_5_CHARACTER_AND_PLAYGROUND.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.6.6/README.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-testes",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-perf01",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-estado",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/assets/LICENSES.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "../../docs/evidence/etapa-05/AGI_ENGINE_SOURCES.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/CMakeLists.txt",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/engine/CMakeLists.txt",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/adr/0003-generational-slot-storage.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/engine/src/renderer",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/GPU_LIFETIME.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/engine/src/physics",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/engine/src/motion/CharacterController.cpp",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/adr/0007-dynamic-aabb-tree-broadphase.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/adr/0005-direct-trs-and-per-frame-object-constants.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/V0_6_7D_DODGE_AND_CAMERA.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/GRAVITY_LATERAL_STATUS.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.5.3",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.6.6",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/adr/0002-profiler-publication.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/benchmarks/baselines/v0.4.0/ryzen5800x-rx7700xt",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/d61094cc8ee153d1c8a655074de21f26323659f3/benchmarks/src/main.cpp",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/audits/2026-11-29-perf01-baseline.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/tests",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "../../#agi-engine",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#conteudo",
+              "visible": true,
+              "outline": "3px"
+            }
+          ],
+          "chapters": 9,
+          "anchors": [
+            {
+              "href": "#conteudo",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#visao",
+              "exists": true
+            },
+            {
+              "href": "#arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#rendering",
+              "exists": true
+            },
+            {
+              "href": "#fisica",
+              "exists": true
+            },
+            {
+              "href": "#performance",
+              "exists": true
+            },
+            {
+              "href": "#decisoes",
+              "exists": true
+            },
+            {
+              "href": "#demonstracao",
+              "exists": true
+            },
+            {
+              "href": "#validacao",
+              "exists": true
+            },
+            {
+              "href": "#autoria",
+              "exists": true
+            },
+            {
+              "href": "#fonte-base",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-estado",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-fisica",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-trs",
+              "exists": true
+            },
+            {
+              "href": "#fonte-fisica",
+              "exists": true
+            },
+            {
+              "href": "#fonte-broadphase",
+              "exists": true
+            },
+            {
+              "href": "#fonte-profiler",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-benchmark",
+              "exists": true
+            },
+            {
+              "href": "#fonte-perf01",
+              "exists": true
+            },
+            {
+              "href": "#fonte-broadphase",
+              "exists": true
+            },
+            {
+              "href": "#fonte-trs",
+              "exists": true
+            },
+            {
+              "href": "#fonte-profiler",
+              "exists": true
+            },
+            {
+              "href": "#fonte-testes",
+              "exists": true
+            },
+            {
+              "href": "#fonte-perf01",
+              "exists": true
+            },
+            {
+              "href": "#fonte-estado",
+              "exists": true
+            },
+            {
+              "href": "#conteudo",
+              "exists": true
+            }
+          ],
+          "indexNavigation": {
+            "hash": "#rendering",
+            "top": 16.09375
+          }
+        }
+      }
+    },
+    {
+      "w": 768,
+      "h": 1024,
+      "pages": {
+        "home": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "assets/no-toroidal.png",
+              "loaded": true,
+              "width": 620,
+              "height": 430,
+              "declared": true
+            },
+            {
+              "src": "assets/engine.webp",
+              "loaded": true,
+              "width": 682,
+              "height": 383,
+              "declared": true
+            },
+            {
+              "src": "assets/fazendinha.png",
+              "loaded": true,
+              "width": 682,
+              "height": 383,
+              "declared": true
+            },
+            {
+              "src": "assets/cerne.webp",
+              "loaded": true,
+              "width": 682,
+              "height": 473,
+              "declared": true
+            },
+            {
+              "src": "assets/material.webp",
+              "loaded": true,
+              "width": 682,
+              "height": 435,
+              "declared": true
+            },
+            {
+              "src": "assets/vendaguard.svg",
+              "loaded": true,
+              "width": 142,
+              "height": 18,
+              "declared": true
+            },
+            {
+              "src": "assets/vendaguard-acoes.webp",
+              "loaded": true,
+              "width": 338,
+              "height": 248,
+              "declared": true
+            }
+          ],
+          "keyboard": [],
+          "preservation": {
+            ".topbar": {
+              "sameDimensions": true,
+              "changedPixels": 0,
+              "totalPixels": 58368,
+              "maxDelta": 0,
+              "geometry": [
+                {
+                  "width": 768,
+                  "height": 75.390625
+                },
+                {
+                  "width": 768,
+                  "height": 75.390625
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            },
+            ".hero": {
+              "sameDimensions": true,
+              "changedPixels": 0,
+              "totalPixels": 481536,
+              "maxDelta": 0,
+              "geometry": [
+                {
+                  "width": 768,
+                  "height": 626.15625
+                },
+                {
+                  "width": 768,
+                  "height": 626.15625
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            },
+            "#experiencia": {
+              "sameDimensions": true,
+              "changedPixels": 120213,
+              "totalPixels": 2789376,
+              "maxDelta": 237,
+              "geometry": [
+                {
+                  "width": 768,
+                  "height": 3631.953125
+                },
+                {
+                  "width": 768,
+                  "height": 3631.953125
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            },
+            "#tecnologias": {
+              "sameDimensions": true,
+              "changedPixels": 21869,
+              "totalPixels": 374832,
+              "maxDelta": 239,
+              "geometry": [
+                {
+                  "width": 683.515625,
+                  "height": 547.71875
+                },
+                {
+                  "width": 683.515625,
+                  "height": 547.71875
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            },
+            "#contato": {
+              "sameDimensions": true,
+              "changedPixels": 13017,
+              "totalPixels": 215040,
+              "maxDelta": 234,
+              "geometry": [
+                {
+                  "width": 768,
+                  "height": 279.59375
+                },
+                {
+                  "width": 768,
+                  "height": 279.59375
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            },
+            ".plate-farm": {
+              "sameDimensions": true,
+              "changedPixels": 36275,
+              "totalPixels": 541044,
+              "maxDelta": 231,
+              "geometry": [
+                {
+                  "width": 683.515625,
+                  "height": 790.09375
+                },
+                {
+                  "width": 683.515625,
+                  "height": 790.09375
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            },
+            ".plate-cerne": {
+              "sameDimensions": true,
+              "changedPixels": 115564,
+              "totalPixels": 699048,
+              "maxDelta": 220,
+              "geometry": [
+                {
+                  "width": 683.515625,
+                  "height": 1021.90625
+                },
+                {
+                  "width": 683.515625,
+                  "height": 1021.90625
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            },
+            ".plate-pair": {
+              "sameDimensions": true,
+              "changedPixels": 144960,
+              "totalPixels": 1009584,
+              "maxDelta": 233,
+              "geometry": [
+                {
+                  "width": 683.515625,
+                  "height": 1475.0625
+                },
+                {
+                  "width": 683.515625,
+                  "height": 1475.0625
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            }
+          },
+          "mesh": "true"
+        },
+        "case": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "../../assets/agi-engine/village-1600.webp",
+              "loaded": true,
+              "width": 684,
+              "height": 384,
+              "declared": true
+            },
+            {
+              "src": "../../assets/agi-engine/collision-1600.webp",
+              "loaded": true,
+              "width": 684,
+              "height": 384,
+              "declared": true
+            },
+            {
+              "src": "../../assets/agi-engine/lab-960.webp",
+              "loaded": true,
+              "width": 684,
+              "height": 384,
+              "declared": true
+            }
+          ],
+          "keyboard": [
+            {
+              "tag": "A",
+              "href": "#conteudo",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "../../",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "../../#agi-engine",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-imagens",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#visao",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#arquitetura",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#rendering",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fisica",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#performance",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#decisoes",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#demonstracao",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#validacao",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#autoria",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-base",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-arquitetura",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-imagens",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-estado",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-arquitetura",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-arquitetura",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-render",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-fisica",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-render",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-render",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-trs",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.5.3/02_collision_debug_view_square.png",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-fisica",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-broadphase",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-profiler",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-render",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/benchmarks/baselines/v0.4.0/ryzen5800x-rx7700xt/reference.csv",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-benchmark",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-perf01",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-broadphase",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-trs",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-profiler",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.6.6/lab-connected-debug.png",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/V0_5_CHARACTER_AND_PLAYGROUND.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.6.6/README.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-testes",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-perf01",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-estado",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/assets/LICENSES.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "../../docs/evidence/etapa-05/AGI_ENGINE_SOURCES.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/CMakeLists.txt",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/engine/CMakeLists.txt",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/adr/0003-generational-slot-storage.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/engine/src/renderer",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/GPU_LIFETIME.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/engine/src/physics",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/engine/src/motion/CharacterController.cpp",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/adr/0007-dynamic-aabb-tree-broadphase.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/adr/0005-direct-trs-and-per-frame-object-constants.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/V0_6_7D_DODGE_AND_CAMERA.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/GRAVITY_LATERAL_STATUS.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.5.3",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.6.6",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/adr/0002-profiler-publication.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/benchmarks/baselines/v0.4.0/ryzen5800x-rx7700xt",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/d61094cc8ee153d1c8a655074de21f26323659f3/benchmarks/src/main.cpp",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/audits/2026-11-29-perf01-baseline.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/tests",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "../../#agi-engine",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#conteudo",
+              "visible": true,
+              "outline": "3px"
+            }
+          ],
+          "chapters": 9,
+          "anchors": [
+            {
+              "href": "#conteudo",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#visao",
+              "exists": true
+            },
+            {
+              "href": "#arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#rendering",
+              "exists": true
+            },
+            {
+              "href": "#fisica",
+              "exists": true
+            },
+            {
+              "href": "#performance",
+              "exists": true
+            },
+            {
+              "href": "#decisoes",
+              "exists": true
+            },
+            {
+              "href": "#demonstracao",
+              "exists": true
+            },
+            {
+              "href": "#validacao",
+              "exists": true
+            },
+            {
+              "href": "#autoria",
+              "exists": true
+            },
+            {
+              "href": "#fonte-base",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-estado",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-fisica",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-trs",
+              "exists": true
+            },
+            {
+              "href": "#fonte-fisica",
+              "exists": true
+            },
+            {
+              "href": "#fonte-broadphase",
+              "exists": true
+            },
+            {
+              "href": "#fonte-profiler",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-benchmark",
+              "exists": true
+            },
+            {
+              "href": "#fonte-perf01",
+              "exists": true
+            },
+            {
+              "href": "#fonte-broadphase",
+              "exists": true
+            },
+            {
+              "href": "#fonte-trs",
+              "exists": true
+            },
+            {
+              "href": "#fonte-profiler",
+              "exists": true
+            },
+            {
+              "href": "#fonte-testes",
+              "exists": true
+            },
+            {
+              "href": "#fonte-perf01",
+              "exists": true
+            },
+            {
+              "href": "#fonte-estado",
+              "exists": true
+            },
+            {
+              "href": "#conteudo",
+              "exists": true
+            }
+          ],
+          "indexNavigation": {
+            "hash": "#rendering",
+            "top": 16.34375
+          }
+        }
+      }
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "pages": {
+        "home": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "assets/no-toroidal.png",
+              "loaded": true,
+              "width": 620,
+              "height": 430,
+              "declared": true
+            },
+            {
+              "src": "assets/engine.webp",
+              "loaded": true,
+              "width": 390,
+              "height": 219,
+              "declared": true
+            },
+            {
+              "src": "assets/fazendinha.png",
+              "loaded": true,
+              "width": 390,
+              "height": 219,
+              "declared": true
+            },
+            {
+              "src": "assets/cerne.webp",
+              "loaded": true,
+              "width": 390,
+              "height": 271,
+              "declared": true
+            },
+            {
+              "src": "assets/material.webp",
+              "loaded": true,
+              "width": 390,
+              "height": 249,
+              "declared": true
+            },
+            {
+              "src": "assets/vendaguard.svg",
+              "loaded": true,
+              "width": 152,
+              "height": 20,
+              "declared": true
+            },
+            {
+              "src": "assets/vendaguard-acoes.webp",
+              "loaded": true,
+              "width": 390,
+              "height": 286,
+              "declared": true
+            }
+          ],
+          "keyboard": [],
+          "preservation": {
+            ".topbar": {
+              "sameDimensions": true,
+              "changedPixels": 0,
+              "totalPixels": 25350,
+              "maxDelta": 0,
+              "geometry": [
+                {
+                  "width": 390,
+                  "height": 65
+                },
+                {
+                  "width": 390,
+                  "height": 65
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            },
+            ".hero": {
+              "sameDimensions": true,
+              "changedPixels": 0,
+              "totalPixels": 333840,
+              "maxDelta": 0,
+              "geometry": [
+                {
+                  "width": 390,
+                  "height": 855.28125
+                },
+                {
+                  "width": 390,
+                  "height": 855.28125
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            },
+            "#experiencia": {
+              "sameDimensions": true,
+              "changedPixels": 119096,
+              "totalPixels": 1971840,
+              "maxDelta": 239,
+              "geometry": [
+                {
+                  "width": 390,
+                  "height": 5055.6875
+                },
+                {
+                  "width": 390,
+                  "height": 5055.6875
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            },
+            "#tecnologias": {
+              "sameDimensions": true,
+              "changedPixels": 24800,
+              "totalPixels": 304480,
+              "maxDelta": 239,
+              "geometry": [
+                {
+                  "width": 351,
+                  "height": 864.96875
+                },
+                {
+                  "width": 351,
+                  "height": 864.96875
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            },
+            "#contato": {
+              "sameDimensions": true,
+              "changedPixels": 8075,
+              "totalPixels": 154440,
+              "maxDelta": 233,
+              "geometry": [
+                {
+                  "width": 390,
+                  "height": 395.5
+                },
+                {
+                  "width": 390,
+                  "height": 395.5
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            },
+            ".plate-farm": {
+              "sameDimensions": true,
+              "changedPixels": 35487,
+              "totalPixels": 300256,
+              "maxDelta": 220,
+              "geometry": [
+                {
+                  "width": 351,
+                  "height": 852.0625
+                },
+                {
+                  "width": 351,
+                  "height": 852.0625
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            },
+            ".plate-cerne": {
+              "sameDimensions": true,
+              "changedPixels": 66219,
+              "totalPixels": 396352,
+              "maxDelta": 220,
+              "geometry": [
+                {
+                  "width": 351,
+                  "height": 1125.890625
+                },
+                {
+                  "width": 351,
+                  "height": 1125.890625
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            },
+            ".plate-pair": {
+              "sameDimensions": true,
+              "changedPixels": 87083,
+              "totalPixels": 661056,
+              "maxDelta": 239,
+              "geometry": [
+                {
+                  "width": 351,
+                  "height": 1877.453125
+                },
+                {
+                  "width": 351,
+                  "height": 1877.453125
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            }
+          },
+          "mesh": "true"
+        },
+        "case": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "../../assets/agi-engine/village-1600.webp",
+              "loaded": true,
+              "width": 347,
+              "height": 195,
+              "declared": true
+            },
+            {
+              "src": "../../assets/agi-engine/collision-1600.webp",
+              "loaded": true,
+              "width": 347,
+              "height": 195,
+              "declared": true
+            },
+            {
+              "src": "../../assets/agi-engine/lab-960.webp",
+              "loaded": true,
+              "width": 347,
+              "height": 195,
+              "declared": true
+            }
+          ],
+          "keyboard": [
+            {
+              "tag": "A",
+              "href": "#conteudo",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "../../",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "../../#agi-engine",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-imagens",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#visao",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#arquitetura",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#rendering",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fisica",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#performance",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#decisoes",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#demonstracao",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#validacao",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#autoria",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-base",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-arquitetura",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-imagens",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-estado",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-arquitetura",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-arquitetura",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-render",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-fisica",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-render",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-render",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-trs",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.5.3/02_collision_debug_view_square.png",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-fisica",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-broadphase",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-profiler",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-render",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/benchmarks/baselines/v0.4.0/ryzen5800x-rx7700xt/reference.csv",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-benchmark",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-perf01",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-broadphase",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-trs",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-profiler",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.6.6/lab-connected-debug.png",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/V0_5_CHARACTER_AND_PLAYGROUND.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.6.6/README.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-testes",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-perf01",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-estado",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/assets/LICENSES.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "../../docs/evidence/etapa-05/AGI_ENGINE_SOURCES.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/CMakeLists.txt",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/engine/CMakeLists.txt",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/adr/0003-generational-slot-storage.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/engine/src/renderer",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/GPU_LIFETIME.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/engine/src/physics",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/engine/src/motion/CharacterController.cpp",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/adr/0007-dynamic-aabb-tree-broadphase.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/adr/0005-direct-trs-and-per-frame-object-constants.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/V0_6_7D_DODGE_AND_CAMERA.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/GRAVITY_LATERAL_STATUS.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.5.3",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.6.6",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/adr/0002-profiler-publication.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/benchmarks/baselines/v0.4.0/ryzen5800x-rx7700xt",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/d61094cc8ee153d1c8a655074de21f26323659f3/benchmarks/src/main.cpp",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/audits/2026-11-29-perf01-baseline.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/tests",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "../../#agi-engine",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#conteudo",
+              "visible": true,
+              "outline": "3px"
+            }
+          ],
+          "chapters": 9,
+          "anchors": [
+            {
+              "href": "#conteudo",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#visao",
+              "exists": true
+            },
+            {
+              "href": "#arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#rendering",
+              "exists": true
+            },
+            {
+              "href": "#fisica",
+              "exists": true
+            },
+            {
+              "href": "#performance",
+              "exists": true
+            },
+            {
+              "href": "#decisoes",
+              "exists": true
+            },
+            {
+              "href": "#demonstracao",
+              "exists": true
+            },
+            {
+              "href": "#validacao",
+              "exists": true
+            },
+            {
+              "href": "#autoria",
+              "exists": true
+            },
+            {
+              "href": "#fonte-base",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-estado",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-fisica",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-trs",
+              "exists": true
+            },
+            {
+              "href": "#fonte-fisica",
+              "exists": true
+            },
+            {
+              "href": "#fonte-broadphase",
+              "exists": true
+            },
+            {
+              "href": "#fonte-profiler",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-benchmark",
+              "exists": true
+            },
+            {
+              "href": "#fonte-perf01",
+              "exists": true
+            },
+            {
+              "href": "#fonte-broadphase",
+              "exists": true
+            },
+            {
+              "href": "#fonte-trs",
+              "exists": true
+            },
+            {
+              "href": "#fonte-profiler",
+              "exists": true
+            },
+            {
+              "href": "#fonte-testes",
+              "exists": true
+            },
+            {
+              "href": "#fonte-perf01",
+              "exists": true
+            },
+            {
+              "href": "#fonte-estado",
+              "exists": true
+            },
+            {
+              "href": "#conteudo",
+              "exists": true
+            }
+          ],
+          "indexNavigation": {
+            "hash": "#rendering",
+            "top": 16.234375
+          }
+        }
+      }
+    },
+    {
+      "w": 320,
+      "h": 568,
+      "pages": {
+        "home": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "assets/no-toroidal.png",
+              "loaded": true,
+              "width": 620,
+              "height": 430,
+              "declared": true
+            },
+            {
+              "src": "assets/engine.webp",
+              "loaded": true,
+              "width": 320,
+              "height": 180,
+              "declared": true
+            },
+            {
+              "src": "assets/fazendinha.png",
+              "loaded": true,
+              "width": 320,
+              "height": 180,
+              "declared": true
+            },
+            {
+              "src": "assets/cerne.webp",
+              "loaded": true,
+              "width": 320,
+              "height": 222,
+              "declared": true
+            },
+            {
+              "src": "assets/material.webp",
+              "loaded": true,
+              "width": 320,
+              "height": 204,
+              "declared": true
+            },
+            {
+              "src": "assets/vendaguard.svg",
+              "loaded": true,
+              "width": 134,
+              "height": 17,
+              "declared": true
+            },
+            {
+              "src": "assets/vendaguard-acoes.webp",
+              "loaded": true,
+              "width": 320,
+              "height": 235,
+              "declared": true
+            }
+          ],
+          "keyboard": [],
+          "preservation": {
+            ".topbar": {
+              "sameDimensions": true,
+              "changedPixels": 0,
+              "totalPixels": 20800,
+              "maxDelta": 0,
+              "geometry": [
+                {
+                  "width": 320,
+                  "height": 65
+                },
+                {
+                  "width": 320,
+                  "height": 65
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            },
+            ".hero": {
+              "sameDimensions": true,
+              "changedPixels": 0,
+              "totalPixels": 270080,
+              "maxDelta": 0,
+              "geometry": [
+                {
+                  "width": 320,
+                  "height": 843.078125
+                },
+                {
+                  "width": 320,
+                  "height": 843.078125
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            },
+            "#experiencia": {
+              "sameDimensions": true,
+              "changedPixels": 131933,
+              "totalPixels": 1772160,
+              "maxDelta": 233,
+              "geometry": [
+                {
+                  "width": 320,
+                  "height": 5537.6875
+                },
+                {
+                  "width": 320,
+                  "height": 5537.6875
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            },
+            "#tecnologias": {
+              "sameDimensions": true,
+              "changedPixels": 16760,
+              "totalPixels": 264096,
+              "maxDelta": 228,
+              "geometry": [
+                {
+                  "width": 288,
+                  "height": 916.78125
+                },
+                {
+                  "width": 288,
+                  "height": 916.78125
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            },
+            "#contato": {
+              "sameDimensions": true,
+              "changedPixels": 8063,
+              "totalPixels": 135040,
+              "maxDelta": 233,
+              "geometry": [
+                {
+                  "width": 320,
+                  "height": 421.40625
+                },
+                {
+                  "width": 320,
+                  "height": 421.40625
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            },
+            ".plate-farm": {
+              "sameDimensions": true,
+              "changedPixels": 21592,
+              "totalPixels": 234720,
+              "maxDelta": 220,
+              "geometry": [
+                {
+                  "width": 288,
+                  "height": 814.171875
+                },
+                {
+                  "width": 288,
+                  "height": 814.171875
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            },
+            ".plate-cerne": {
+              "sameDimensions": true,
+              "changedPixels": 44213,
+              "totalPixels": 323136,
+              "maxDelta": 220,
+              "geometry": [
+                {
+                  "width": 288,
+                  "height": 1121.71875
+                },
+                {
+                  "width": 288,
+                  "height": 1121.71875
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            },
+            ".plate-pair": {
+              "sameDimensions": true,
+              "changedPixels": 76349,
+              "totalPixels": 525600,
+              "maxDelta": 239,
+              "geometry": [
+                {
+                  "width": 288,
+                  "height": 1824.671875
+                },
+                {
+                  "width": 288,
+                  "height": 1824.671875
+                }
+              ],
+              "normalizedToWholePixelY": true,
+              "identicalMarkup": true
+            }
+          },
+          "mesh": "true"
+        },
+        "case": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "../../assets/agi-engine/village-1600.webp",
+              "loaded": true,
+              "width": 285,
+              "height": 160,
+              "declared": true
+            },
+            {
+              "src": "../../assets/agi-engine/collision-1600.webp",
+              "loaded": true,
+              "width": 285,
+              "height": 160,
+              "declared": true
+            },
+            {
+              "src": "../../assets/agi-engine/lab-960.webp",
+              "loaded": true,
+              "width": 285,
+              "height": 160,
+              "declared": true
+            }
+          ],
+          "keyboard": [
+            {
+              "tag": "A",
+              "href": "#conteudo",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "../../",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "../../#agi-engine",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-imagens",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#visao",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#arquitetura",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#rendering",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fisica",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#performance",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#decisoes",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#demonstracao",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#validacao",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#autoria",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-base",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-arquitetura",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-imagens",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-estado",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-arquitetura",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-arquitetura",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-render",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-fisica",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-render",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-render",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-trs",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.5.3/02_collision_debug_view_square.png",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-fisica",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-broadphase",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-profiler",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-render",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/benchmarks/baselines/v0.4.0/ryzen5800x-rx7700xt/reference.csv",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-benchmark",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-perf01",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-broadphase",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-trs",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-profiler",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.6.6/lab-connected-debug.png",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/V0_5_CHARACTER_AND_PLAYGROUND.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.6.6/README.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-testes",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-perf01",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#fonte-estado",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/assets/LICENSES.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "../../docs/evidence/etapa-05/AGI_ENGINE_SOURCES.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/CMakeLists.txt",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/engine/CMakeLists.txt",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/adr/0003-generational-slot-storage.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/engine/src/renderer",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/GPU_LIFETIME.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/engine/src/physics",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/engine/src/motion/CharacterController.cpp",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/adr/0007-dynamic-aabb-tree-broadphase.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/adr/0005-direct-trs-and-per-frame-object-constants.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/V0_6_7D_DODGE_AND_CAMERA.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/GRAVITY_LATERAL_STATUS.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.5.3",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/releases/evidence/v0.6.6",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/adr/0002-profiler-publication.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/benchmarks/baselines/v0.4.0/ryzen5800x-rx7700xt",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/d61094cc8ee153d1c8a655074de21f26323659f3/benchmarks/src/main.cpp",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/blob/76d22e13d03dd62ab25d2718c19fbb1722028253/docs/audits/2026-11-29-perf01-baseline.md",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine/tree/76d22e13d03dd62ab25d2718c19fbb1722028253/tests",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "../../#agi-engine",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "https://github.com/Caayu/agi-engine",
+              "visible": true,
+              "outline": "3px"
+            },
+            {
+              "tag": "A",
+              "href": "#conteudo",
+              "visible": true,
+              "outline": "3px"
+            }
+          ],
+          "chapters": 9,
+          "anchors": [
+            {
+              "href": "#conteudo",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#visao",
+              "exists": true
+            },
+            {
+              "href": "#arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#rendering",
+              "exists": true
+            },
+            {
+              "href": "#fisica",
+              "exists": true
+            },
+            {
+              "href": "#performance",
+              "exists": true
+            },
+            {
+              "href": "#decisoes",
+              "exists": true
+            },
+            {
+              "href": "#demonstracao",
+              "exists": true
+            },
+            {
+              "href": "#validacao",
+              "exists": true
+            },
+            {
+              "href": "#autoria",
+              "exists": true
+            },
+            {
+              "href": "#fonte-base",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-estado",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-fisica",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-trs",
+              "exists": true
+            },
+            {
+              "href": "#fonte-fisica",
+              "exists": true
+            },
+            {
+              "href": "#fonte-broadphase",
+              "exists": true
+            },
+            {
+              "href": "#fonte-profiler",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-benchmark",
+              "exists": true
+            },
+            {
+              "href": "#fonte-perf01",
+              "exists": true
+            },
+            {
+              "href": "#fonte-broadphase",
+              "exists": true
+            },
+            {
+              "href": "#fonte-trs",
+              "exists": true
+            },
+            {
+              "href": "#fonte-profiler",
+              "exists": true
+            },
+            {
+              "href": "#fonte-testes",
+              "exists": true
+            },
+            {
+              "href": "#fonte-perf01",
+              "exists": true
+            },
+            {
+              "href": "#fonte-estado",
+              "exists": true
+            },
+            {
+              "href": "#conteudo",
+              "exists": true
+            }
+          ],
+          "indexNavigation": {
+            "hash": "#rendering",
+            "top": 15.921875
+          }
+        }
+      }
+    }
+  ],
+  "noJS": [
+    {
+      "w": 1920,
+      "name": "home",
+      "overflow": false,
+      "images": 7,
+      "words": 1231
+    },
+    {
+      "w": 1920,
+      "name": "case",
+      "overflow": false,
+      "images": 3,
+      "words": 2846
+    },
+    {
+      "w": 1440,
+      "name": "home",
+      "overflow": false,
+      "images": 7,
+      "words": 1231
+    },
+    {
+      "w": 1440,
+      "name": "case",
+      "overflow": false,
+      "images": 3,
+      "words": 2846
+    },
+    {
+      "w": 768,
+      "name": "home",
+      "overflow": false,
+      "images": 7,
+      "words": 1231
+    },
+    {
+      "w": 768,
+      "name": "case",
+      "overflow": false,
+      "images": 3,
+      "words": 2846
+    },
+    {
+      "w": 390,
+      "name": "home",
+      "overflow": false,
+      "images": 7,
+      "words": 1231
+    },
+    {
+      "w": 390,
+      "name": "case",
+      "overflow": false,
+      "images": 3,
+      "words": 2846
+    },
+    {
+      "w": 320,
+      "name": "home",
+      "overflow": false,
+      "images": 7,
+      "words": 1231
+    },
+    {
+      "w": 320,
+      "name": "case",
+      "overflow": false,
+      "images": 3,
+      "words": 2846
+    }
+  ],
+  "reducedMotion": {
+    "scroll": "auto",
+    "animated": 0
+  },
+  "internalLinks": [
+    {
+      "url": "http://localhost:5132/portfolio/projects/agi-engine/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5132/portfolio/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5132/portfolio/docs/evidence/etapa-05/AGI_ENGINE_SOURCES.md",
+      "status": 200
+    }
+  ]
+}

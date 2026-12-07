@@ -1,0 +1,10 @@
+import fs from 'node:fs';import {execFileSync} from 'node:child_process';import assert from 'node:assert/strict';import crypto from 'node:crypto';
+const cwd=new URL('../github-pages/',import.meta.url),base='409ac2c6ebdfc664cfaf2675e3d24a1d3197479e';
+const git=(...args)=>execFileSync('git',args,{cwd});const lf=s=>s.toString().replace(/\r\n/g,'\n');
+const old=lf(git('show',`${base}:index.html`));const now=lf(fs.readFileSync(new URL('index.html',cwd)));
+const reverted=now.replace('style.css?v=estudo-05','style.css?v=projetos-03b').replace(/                  <a class="repo-link case-link"[\s\S]*?<\/a>\n/,'');assert.equal(reverted,old,'home only adds the case link and cache key');
+const css=lf(fs.readFileSync(new URL('style.css',cwd))).replace(/\n\.repo-link\.case-link \{[\s\S]*?\.repo-link\.case-link:hover small \{ color: var\(--lime\); \}\n/,'\n');assert.equal(css,lf(git('show',`${base}:style.css`)),'shared styles only add scoped CTA rules');
+const files=git('ls-tree','-r','--name-only',base,'assets','app.js','malha.js','favicon.svg').toString().trim().split('\n');
+const sha=b=>crypto.createHash('sha256').update(b).digest('hex');
+const normalized=(p,b)=>/\.(js|txt|svg)$/.test(p)?Buffer.from(lf(b)):b; const hashes=files.map(p=>({path:p,normalizeLF:/\.(js|txt|svg)$/.test(p),before:sha(normalized(p,git('show',`${base}:${p}`))),after:sha(normalized(p,fs.readFileSync(new URL(p,cwd))))}));assert(hashes.every(x=>x.before===x.after));
+fs.writeFileSync(new URL('docs/evidence/etapa-05/source-preservation.json',cwd),JSON.stringify({base,homeOnlyAddsCTAAndCacheKey:true,sharedCSSOnlyAddsScopedCTA:true,existingAssetsAndScriptsUnchanged:hashes},null,2));console.log('source preservation passed',hashes.length,'files');

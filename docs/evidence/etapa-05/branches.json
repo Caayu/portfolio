@@ -1,0 +1,122 @@
+[
+  {
+    "name": "backup/cleanup-20261201-ag-engine",
+    "commit": {
+      "sha": "67a4f0e17dd6070a88a722cc92f0402ad99c9d64",
+      "url": "https://api.github.com/repos/Caayu/agi-engine/commits/67a4f0e17dd6070a88a722cc92f0402ad99c9d64"
+    },
+    "protected": false
+  },
+  {
+    "name": "backup/cleanup-20261201-ag-engine-golden-v022",
+    "commit": {
+      "sha": "89d37a8834e6f1d75a1ebe3cb961d83c1fdd02b9",
+      "url": "https://api.github.com/repos/Caayu/agi-engine/commits/89d37a8834e6f1d75a1ebe3cb961d83c1fdd02b9"
+    },
+    "protected": false
+  },
+  {
+    "name": "claude/agi-motion-animation-quality-7a6f44",
+    "commit": {
+      "sha": "76d22e13d03dd62ab25d2718c19fbb1722028253",
+      "url": "https://api.github.com/repos/Caayu/agi-engine/commits/76d22e13d03dd62ab25d2718c19fbb1722028253"
+    },
+    "protected": false
+  },
+  {
+    "name": "claude/agi-motion-m7-combat-a427f0",
+    "commit": {
+      "sha": "76d22e13d03dd62ab25d2718c19fbb1722028253",
+      "url": "https://api.github.com/repos/Caayu/agi-engine/commits/76d22e13d03dd62ab25d2718c19fbb1722028253"
+    },
+    "protected": false
+  },
+  {
+    "name": "claude/agi-motion-rigged-import-61bd9b",
+    "commit": {
+      "sha": "a7efffb1a1eb5ad7757d78b15f01552a2a350ff2",
+      "url": "https://api.github.com/repos/Caayu/agi-engine/commits/a7efffb1a1eb5ad7757d78b15f01552a2a350ff2"
+    },
+    "protected": false
+  },
+  {
+    "name": "claude/northern-valley-startup-perf-abc899",
+    "commit": {
+      "sha": "fdc4da5f96a406235fe6129a3ba40a8245991fa1",
+      "url": "https://api.github.com/repos/Caayu/agi-engine/commits/fdc4da5f96a406235fe6129a3ba40a8245991fa1"
+    },
+    "protected": false
+  },
+  {
+    "name": "codex/agi-motion-m0",
+    "commit": {
+      "sha": "ded7fe80ab27e41e59b5064dc6c9007272d2b92e",
+      "url": "https://api.github.com/repos/Caayu/agi-engine/commits/ded7fe80ab27e41e59b5064dc6c9007272d2b92e"
+    },
+    "protected": false
+  },
+  {
+    "name": "codex/perf-01-integration",
+    "commit": {
+      "sha": "aa59354c514ce52a57c7c7cbeb571945bead23f5",
+      "url": "https://api.github.com/repos/Caayu/agi-engine/commits/aa59354c514ce52a57c7c7cbeb571945bead23f5"
+    },
+    "protected": false
+  },
+  {
+    "name": "codex/perf-01-observatory",
+    "commit": {
+      "sha": "fb476f7ef3fe517b31d7291e9af06f49e2919049",
+      "url": "https://api.github.com/repos/Caayu/agi-engine/commits/fb476f7ef3fe517b31d7291e9af06f49e2919049"
+    },
+    "protected": false
+  },
+  {
+    "name": "feat/agi-motion-m6",
+    "commit": {
+      "sha": "6868f159fff9ffb704c80a5b651ec6cd424a8313",
+      "url": "https://api.github.com/repos/Caayu/agi-engine/commits/6868f159fff9ffb704c80a5b651ec6cd424a8313"
+    },
+    "protected": false
+  },
+  {
+    "name": "feat/agi-motion-m7",
+    "commit": {
+      "sha": "1b4a19c3e69b6216c83cee3c2ff9eaae054b174b",
+      "url": "https://api.github.com/repos/Caayu/agi-engine/commits/1b4a19c3e69b6216c83cee3c2ff9eaae054b174b"
+    },
+    "protected": false
+  },
+  {
+    "name": "feat/first-playable-living-village",
+    "commit": {
+      "sha": "fdc4da5f96a406235fe6129a3ba40a8245991fa1",
+      "url": "https://api.github.com/repos/Caayu/agi-engine/commits/fdc4da5f96a406235fe6129a3ba40a8245991fa1"
+    },
+    "protected": false
+  },
+  {
+    "name": "feat/v0.6.7d-dodge-camera",
+    "commit": {
+      "sha": "7bb53ce6e1b40de3f876665efec78c0f9f297f8a",
+      "url": "https://api.github.com/repos/Caayu/agi-engine/commits/7bb53ce6e1b40de3f876665efec78c0f9f297f8a"
+    },
+    "protected": false
+  },
+  {
+    "name": "fix/v0.6.7c-r2-gravity-continuity",
+    "commit": {
+      "sha": "44967ba54dcba059bae0d13fbe77ea3424d4b5e3",
+      "url": "https://api.github.com/repos/Caayu/agi-engine/commits/44967ba54dcba059bae0d13fbe77ea3424d4b5e3"
+    },
+    "protected": false
+  },
+  {
+    "name": "main",
+    "commit": {
+      "sha": "76d22e13d03dd62ab25d2718c19fbb1722028253",
+      "url": "https://api.github.com/repos/Caayu/agi-engine/commits/76d22e13d03dd62ab25d2718c19fbb1722028253"
+    },
+    "protected": false
+  }
+]

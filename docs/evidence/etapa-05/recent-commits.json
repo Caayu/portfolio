@@ -1,0 +1,62 @@
+[
+  {
+    "sha": "76d22e13d03dd62ab25d2718c19fbb1722028253",
+    "message": "docs(v0.6.7D): R1, R2 and D integrated into main by fast-forward\n\nAt the owner's request (2026-11-30). Integrating approves nothing: the\nplaytest of D is pending and lateral gravity stays frozen.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "date": "2026-11-30T22:03:33Z"
+  },
+  {
+    "sha": "7bb53ce6e1b40de3f876665efec78c0f9f297f8a",
+    "message": "docs(v0.6.7D): dodge and camera refinement: rule, numbers, how to test, handoff\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "date": "2026-11-30T21:45:01Z"
+  },
+  {
+    "sha": "1c465fe1452314a6bef72ff1dcb286b1134738f0",
+    "message": "test(dodge): the dodge in the controller, the camera and the village\n\nagi_dodge_tests: profile, distance at 60/120/240 Hz, hand-over to walking,\nsteering window, walls, corner, step, edge, refusals, interruptions,\ncrouch, speedScale, a crate, determinism, the camera's dip, fov, facing\nand trail. agi_dodge_village_tests: cost, refusal, heavy attack broken\noff, attack held, guard, buffer, the walls of a lane.\nagi_input_camera_tests: the boom with a post passing and standing, a wall\nflickering, a camera inside something.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "date": "2026-11-30T21:45:01Z"
+  },
+  {
+    "sha": "14a3314fa83c3fd89625eb28e295b958d84261bf",
+    "message": "feat(village): Alt dodges, paid in stamina, through the sword's states\n\nArcanaGame::updateDodge: 15 stamina when it begins (refused with a\nmessage otherwise), a press waits 0.2 s for the moment a dodge can begin,\nthe sword's windup, cut and guard are broken off, and an attack asked for\nduring the dodge is given to the sword at its last stride. The village\nbinds Alt, passes where the movement keys point, feeds the camera the\ndodge, shows the key on the HUD and logs the dodges of a smoke run.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "date": "2026-11-30T21:45:01Z"
+  },
+  {
+    "sha": "d22e47a1165ec4be3d8cd499604a1cbe0d6e7789",
+    "message": "feat(camera): a boom that neither clips nor jumps, and a dodge seen from the eyes\n\nThird person: a wall, or a camera inside something, still brings the boom\nin the same frame; something thin across the line to a camera that is in\nthe open is let stand for occlusionTolerance; the way back out is\ncritically damped (no first-frame lurch, no overshoot, no pumping at a\ncorner). In a dodge the body keeps its facing and the rig trails briefly.\nFirst person: the eyes dip and the view widens as a sine of the dodge;\nthe aim is untouched.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "date": "2026-11-30T21:45:00Z"
+  },
+  {
+    "sha": "b674aeb4b567d3b436197a8944517194364b28d7",
+    "message": "feat(combat): a dodge breaks off what the sword was doing\n\nSwordFighter::interrupt sends a windup or a cut to its recovery from the\npose the clock had it at (the solid sword is carried from there, never\nplaced) and drops the guard; a recovery goes on.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "date": "2026-11-30T21:45:00Z"
+  },
+  {
+    "sha": "0ccf4a8cb53801b3ffff4394aa0949fe968439f3",
+    "message": "feat(motion): the dodge, a move of the character controller\n\nCharacterController::dodge(direction) is accepted with weight, on the\nground or within coyote time, and begins in the next update already at its\npeak speed. Each tick moves the exact integral of the profile (full speed\nfor dodgeBurst of the duration, then 1 - smoothstep down to the exit\nspeed), so 3.0 m in 0.32 s at any tick rate; the exit speed is handed to\nwalking. It slides, climbs steps, pushes bodies and goes on over an edge\nas walking does. A jump, an outside change of velocity above\ndodgeInterruptSpeed, a teleport and the loss of weight end it.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+    "date": "2026-11-30T21:45:00Z"
+  },
+  {
+    "sha": "44967ba54dcba059bae0d13fbe77ea3424d4b5e3",
+    "message": "docs(gravity): carry the rejection of lateral gravity into the R1/R2 branch\n\nMerges main's decision record and adds dated errata to the R1 and R2 documents,\nincluding that the executable named for the R2 playtest did not contain R2.\nDocumentation only.\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>",
+    "date": "2026-11-30T21:00:29Z"
+  },
+  {
+    "sha": "3f070d8ced10ca03320f95ebb7a5806cf631864b",
+    "message": "docs(gravity): lateral gravity rejected in human validation; gameplay approval gate\n\nOwner's decision of 2026-11-30: lateral gravity is rejected after manual\nvalidation and frozen, whatever its tests say; earlier approval is superseded\n(history kept). Gameplay is approved only by the owner's manual validation:\nprinciple, quality gate, roadmap, status, handoff errata and skills.\nDocumentation only.\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>",
+    "date": "2026-11-30T20:59:50Z"
+  },
+  {
+    "sha": "8de0a208794f9551999cb441890908b67e6c8d0d",
+    "message": "docs(v0.6.7C-R2): gravity continuity, landing and camera stability: cause, rule, evidence, handoff\n\nThe diagnosis in the real village (tick logs before and after at house_sw),\nwhat changed and why, the measures of the ten acceptance scenarios, the\ncontracts that changed, limits and the playtest script. Skills, AGENTS, the\nindex and the roadmap point to it; the v0.6.7B and R1 documents say what was\nsuperseded. The handoff records the closing matrix and a hazard found in the\nbuild tooling (header dependencies lost when the console code page of the\nconfigure and of the build differ).\n\nNot merged into main: awaits independent review and the owner's playtest.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>",
+    "date": "2026-11-30T20:10:28Z"
+  },
+  {
+    "sha": "4ba114ef38c601e412407f12a5f240d42d21c9c6",
+    "message": "fix(village): the probe measures the view in the frame's own time; the continuity test reports what the turn costs\n\nThe frame log divided the view's turn by the simulation's time: at 240 frames\na second, or with uneven frames, a frame with no tick read 15,000 deg/s.\nEach frame now records its own length (frame_dt) and the summary uses it.\nagi_gravity_continuity_tests --report prints the cost of the controller's and\nthe camera's update while turning and otherwise (not judged).\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>",
+    "date": "2026-11-30T19:46:27Z"
+  },
+  {
+    "sha": "c1d925282130990b2dbaa67139969eb1e124cb53",
+    "message": "test(gravity): continuity of body, landing and view through a change of gravity, as the game runs it\n\nagi_gravity_continuity_tests plays the game, the character and the camera with\nframes of any length: wall to floor when the field ends (from 1.4 to 6 m) and\nwalking out of its edge, ceiling to floor, changes of 90 and 180 degrees,\nfields that overlap, landings with little room (lying 25 cm over the floor,\nan alley, a ledge), the view being turned meanwhile in first and third\nperson, 60, 120 and 240 frames a second and uneven frames. It measures the\nview's rate and acceleration, the time out of line and how much of it on the\nground, the angle at touchdown, the eyes against what is solid and against\ntheir own path, the drift of the body's middle from a ballistic fall, the\nlanding speed and the health lost; and that the simulation is the same, to\nthe bit, whatever the frames. --report prints the table.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>",
+    "date": "2026-11-30T19:31:55Z"
+  }
+]
