@@ -1,0 +1,345 @@
+{
+  "date": "2026-12-07T21:02:11.907Z",
+  "viewports": [
+    {
+      "w": 1920,
+      "h": 1080,
+      "errors": [],
+      "structure": {
+        "articles": 4,
+        "history": 6,
+        "dates": 20,
+        "headings": [
+          "H2: Experiência.",
+          "H3: Fidúcia SCM",
+          "H4: Entre o banco, os serviços e o aplicativo.",
+          "H3: Caixa Vida e Previdência",
+          "H4: Da interface às regras da aplicação.",
+          "H3: RD",
+          "H4: Interfaces conectadas a microsserviços.",
+          "H3: Accenture Brasil",
+          "H4: Outras telas, outras formas de interação.",
+          "H3: Outras experiências",
+          "H4: act digital",
+          "H4: Entelgy",
+          "H4: IOUU",
+          "H4: Cadmus Soluções em TI",
+          "H4: Tegra",
+          "H4: Bonsai UX"
+        ],
+        "scope": "Recorte de abril de 2019 a janeiro de 2026.\n            Esta seleção ainda não contempla todos os trabalhos de 2026 nem\n            possíveis experiências anteriores a abril de 2019."
+      },
+      "overflow": {
+        "page": false,
+        "section": []
+      },
+      "preserved": {
+        "topbar": true,
+        "hero": true,
+        "fiveProjectPlates": true
+      },
+      "pixelComparison": {
+        "topbar": {
+          "sameDimensions": true,
+          "changedPixels": 0,
+          "totalPixels": 145920,
+          "maxDelta": 0
+        },
+        "hero": {
+          "sameDimensions": true,
+          "changedPixels": 0,
+          "totalPixels": 1440000,
+          "maxDelta": 0
+        },
+        "fiveProjectPlates": {
+          "sameDimensions": true,
+          "changedPixels": 0,
+          "totalPixels": 8186880,
+          "maxDelta": 0
+        }
+      },
+      "keyboard": {
+        "target": "mailto:henrycay@outlook.com",
+        "inContact": true,
+        "outline": "solid",
+        "outlineWidth": "3px"
+      },
+      "mesh": "true"
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "errors": [],
+      "structure": {
+        "articles": 4,
+        "history": 6,
+        "dates": 20,
+        "headings": [
+          "H2: Experiência.",
+          "H3: Fidúcia SCM",
+          "H4: Entre o banco, os serviços e o aplicativo.",
+          "H3: Caixa Vida e Previdência",
+          "H4: Da interface às regras da aplicação.",
+          "H3: RD",
+          "H4: Interfaces conectadas a microsserviços.",
+          "H3: Accenture Brasil",
+          "H4: Outras telas, outras formas de interação.",
+          "H3: Outras experiências",
+          "H4: act digital",
+          "H4: Entelgy",
+          "H4: IOUU",
+          "H4: Cadmus Soluções em TI",
+          "H4: Tegra",
+          "H4: Bonsai UX"
+        ],
+        "scope": "Recorte de abril de 2019 a janeiro de 2026.\n            Esta seleção ainda não contempla todos os trabalhos de 2026 nem\n            possíveis experiências anteriores a abril de 2019."
+      },
+      "overflow": {
+        "page": false,
+        "section": []
+      },
+      "preserved": {
+        "topbar": true,
+        "hero": true,
+        "fiveProjectPlates": true
+      },
+      "pixelComparison": {
+        "topbar": {
+          "sameDimensions": true,
+          "changedPixels": 0,
+          "totalPixels": 109440,
+          "maxDelta": 0
+        },
+        "hero": {
+          "sameDimensions": true,
+          "changedPixels": 0,
+          "totalPixels": 966240,
+          "maxDelta": 0
+        },
+        "fiveProjectPlates": {
+          "sameDimensions": true,
+          "changedPixels": 0,
+          "totalPixels": 5855040,
+          "maxDelta": 0
+        }
+      },
+      "keyboard": {
+        "target": "mailto:henrycay@outlook.com",
+        "inContact": true,
+        "outline": "solid",
+        "outlineWidth": "3px"
+      },
+      "mesh": "true"
+    },
+    {
+      "w": 768,
+      "h": 1024,
+      "errors": [],
+      "structure": {
+        "articles": 4,
+        "history": 6,
+        "dates": 20,
+        "headings": [
+          "H2: Experiência.",
+          "H3: Fidúcia SCM",
+          "H4: Entre o banco, os serviços e o aplicativo.",
+          "H3: Caixa Vida e Previdência",
+          "H4: Da interface às regras da aplicação.",
+          "H3: RD",
+          "H4: Interfaces conectadas a microsserviços.",
+          "H3: Accenture Brasil",
+          "H4: Outras telas, outras formas de interação.",
+          "H3: Outras experiências",
+          "H4: act digital",
+          "H4: Entelgy",
+          "H4: IOUU",
+          "H4: Cadmus Soluções em TI",
+          "H4: Tegra",
+          "H4: Bonsai UX"
+        ],
+        "scope": "Recorte de abril de 2019 a janeiro de 2026.\n            Esta seleção ainda não contempla todos os trabalhos de 2026 nem\n            possíveis experiências anteriores a abril de 2019."
+      },
+      "overflow": {
+        "page": false,
+        "section": []
+      },
+      "preserved": {
+        "topbar": true,
+        "hero": true,
+        "fiveProjectPlates": false
+      },
+      "pixelComparison": {
+        "topbar": {
+          "sameDimensions": true,
+          "changedPixels": 0,
+          "totalPixels": 58368,
+          "maxDelta": 0
+        },
+        "hero": {
+          "sameDimensions": true,
+          "changedPixels": 0,
+          "totalPixels": 481536,
+          "maxDelta": 0
+        },
+        "fiveProjectPlates": {
+          "sameDimensions": true,
+          "changedPixels": 101,
+          "totalPixels": 3741696,
+          "maxDelta": 1
+        }
+      },
+      "keyboard": {
+        "target": "mailto:henrycay@outlook.com",
+        "inContact": true,
+        "outline": "solid",
+        "outlineWidth": "3px"
+      },
+      "mesh": "true"
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "errors": [],
+      "structure": {
+        "articles": 4,
+        "history": 6,
+        "dates": 20,
+        "headings": [
+          "H2: Experiência.",
+          "H3: Fidúcia SCM",
+          "H4: Entre o banco, os serviços e o aplicativo.",
+          "H3: Caixa Vida e Previdência",
+          "H4: Da interface às regras da aplicação.",
+          "H3: RD",
+          "H4: Interfaces conectadas a microsserviços.",
+          "H3: Accenture Brasil",
+          "H4: Outras telas, outras formas de interação.",
+          "H3: Outras experiências",
+          "H4: act digital",
+          "H4: Entelgy",
+          "H4: IOUU",
+          "H4: Cadmus Soluções em TI",
+          "H4: Tegra",
+          "H4: Bonsai UX"
+        ],
+        "scope": "Recorte de abril de 2019 a janeiro de 2026.\n            Esta seleção ainda não contempla todos os trabalhos de 2026 nem\n            possíveis experiências anteriores a abril de 2019."
+      },
+      "overflow": {
+        "page": false,
+        "section": []
+      },
+      "preserved": {
+        "topbar": true,
+        "hero": true,
+        "fiveProjectPlates": true
+      },
+      "pixelComparison": {
+        "topbar": {
+          "sameDimensions": true,
+          "changedPixels": 0,
+          "totalPixels": 25350,
+          "maxDelta": 0
+        },
+        "hero": {
+          "sameDimensions": true,
+          "changedPixels": 0,
+          "totalPixels": 333840,
+          "maxDelta": 0
+        },
+        "fiveProjectPlates": {
+          "sameDimensions": true,
+          "changedPixels": 0,
+          "totalPixels": 2231580,
+          "maxDelta": 0
+        }
+      },
+      "keyboard": {
+        "target": "mailto:henrycay@outlook.com",
+        "inContact": true,
+        "outline": "solid",
+        "outlineWidth": "3px"
+      },
+      "mesh": "true",
+      "nav": "#experiencia"
+    },
+    {
+      "w": 320,
+      "h": 568,
+      "errors": [],
+      "structure": {
+        "articles": 4,
+        "history": 6,
+        "dates": 20,
+        "headings": [
+          "H2: Experiência.",
+          "H3: Fidúcia SCM",
+          "H4: Entre o banco, os serviços e o aplicativo.",
+          "H3: Caixa Vida e Previdência",
+          "H4: Da interface às regras da aplicação.",
+          "H3: RD",
+          "H4: Interfaces conectadas a microsserviços.",
+          "H3: Accenture Brasil",
+          "H4: Outras telas, outras formas de interação.",
+          "H3: Outras experiências",
+          "H4: act digital",
+          "H4: Entelgy",
+          "H4: IOUU",
+          "H4: Cadmus Soluções em TI",
+          "H4: Tegra",
+          "H4: Bonsai UX"
+        ],
+        "scope": "Recorte de abril de 2019 a janeiro de 2026.\n            Esta seleção ainda não contempla todos os trabalhos de 2026 nem\n            possíveis experiências anteriores a abril de 2019."
+      },
+      "overflow": {
+        "page": false,
+        "section": []
+      },
+      "preserved": {
+        "topbar": true,
+        "hero": true,
+        "fiveProjectPlates": true
+      },
+      "pixelComparison": {
+        "topbar": {
+          "sameDimensions": true,
+          "changedPixels": 0,
+          "totalPixels": 20800,
+          "maxDelta": 0
+        },
+        "hero": {
+          "sameDimensions": true,
+          "changedPixels": 0,
+          "totalPixels": 270080,
+          "maxDelta": 0
+        },
+        "fiveProjectPlates": {
+          "sameDimensions": true,
+          "changedPixels": 0,
+          "totalPixels": 1790720,
+          "maxDelta": 0
+        }
+      },
+      "keyboard": {
+        "target": "mailto:henrycay@outlook.com",
+        "inContact": true,
+        "outline": "solid",
+        "outlineWidth": "3px"
+      },
+      "mesh": "true",
+      "nav": "#experiencia"
+    }
+  ],
+  "noJS": [
+    {
+      "w": 1440,
+      "companies": 10,
+      "words": 470
+    },
+    {
+      "w": 390,
+      "companies": 10,
+      "words": 470
+    }
+  ],
+  "reducedMotion": true
+}

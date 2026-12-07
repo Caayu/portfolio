@@ -607,49 +607,126 @@
         id="experiencia"
         aria-labelledby="titulo-experiencia"
       >
-        <div class="wrap split-section">
-          <div class="section-intro">
-            <h2 id="titulo-experiencia">Experiência<span>.</span></h2>
-            <p>
-              Na web, cuido do caminho entre a interface, a API e os dados. Em
-              jogos, minha atenção vai para o que cabe no tempo de um quadro.
-            </p>
+        <div class="wrap career">
+          <header class="career-intro">
+            <div>
+              <p class="eyebrow">Trajetória profissional / seleção</p>
+              <h2 id="titulo-experiencia">Experiência<span>.</span></h2>
+            </div>
+            <p>Da integração bancária à navegação por controle remoto: problemas
+              de engenharia que atravessam serviços, interfaces e plataformas.</p>
+          </header>
+          <p class="career-scope">Recorte de abril de 2019 a janeiro de 2026.
+            Esta seleção ainda não contempla todos os trabalhos de 2026 nem
+            possíveis experiências anteriores a abril de 2019.</p>
+
+          <article class="career-lead" aria-labelledby="fiducia-title">
+            <div class="career-side">
+              <p class="career-axis">01 / Engenharia financeira</p>
+              <h3 id="fiducia-title">Fidúcia SCM</h3>
+              <p class="career-role">Backend / Core Banking</p>
+              <p class="career-date"><time datetime="2025-07">Jul 2025</time> — <time datetime="2026-01">Jan 2026</time></p>
+            </div>
+            <div class="career-story">
+              <h4>Entre o banco, os serviços e o aplicativo.</h4>
+              <p>Desenvolvimento de APIs financeiras e integrações com APIs do
+                Banco Central, em uma arquitetura multi-tenant com autenticação,
+                autorização e permissões.</p>
+              <p>Conciliação bancária, processamento assíncrono e jobs no backend;
+                integração das APIs com aplicações mobile em Flutter.</p>
+              <p class="career-tools">Node.js / NestJS · Prisma / MySQL · REST</p>
+            </div>
+          </article>
+
+          <div class="career-pair">
+            <article aria-labelledby="caixa-title">
+              <p class="career-axis">02 / Arquitetura de software</p>
+              <h3 id="caixa-title">Caixa Vida e Previdência</h3>
+              <p class="career-role">Full-Stack</p>
+              <p class="career-date"><time datetime="2024-09">Set 2024</time> — <time datetime="2024-12">Dez 2024</time></p>
+              <h4>Da interface às regras da aplicação.</h4>
+              <p>Desenvolvimento de aplicações financeiras com .NET e React,
+                integrando interfaces e APIs com Clean Architecture.</p>
+            </article>
+            <article aria-labelledby="rd-title">
+              <p class="career-axis">03 / Engenharia de interfaces</p>
+              <h3 id="rd-title">RD</h3>
+              <p class="career-role">Front-End</p>
+              <p class="career-date"><time datetime="2022-11">Nov 2022</time> — <time datetime="2024-06">Jun 2024</time></p>
+              <h4>Interfaces conectadas a microsserviços.</h4>
+              <p>Desenvolvimento de interfaces e integração com microsserviços
+                via GraphQL e Apollo Client. Trabalho com design systems,
+                testes e CI/CD.</p>
+            </article>
           </div>
-          <div class="experience-rows">
-            <article>
-              <svg class="icon"><use href="#code" /></svg>
-              <div>
-                <h3>Engenharia web</h3>
-                <p>
-                  Construo interfaces responsivas e aplicações com renderização
-                  no servidor. No backend, desenho APIs REST, modelos de dados e
-                  controles de acesso para sistemas que atendem múltiplos
-                  clientes.
-                </p>
-              </div>
-            </article>
-            <article>
-              <svg class="icon"><use href="#terminal" /></svg>
-              <div>
-                <h3>Sistemas financeiros</h3>
-                <p>
-                  Trabalho com integração de pagamentos, Pix e conciliação
-                  bancária. Organizo as regras de negócio em módulos para que os
-                  fluxos financeiros possam evoluir com segurança.
-                </p>
-              </div>
-            </article>
-            <article>
-              <svg class="icon"><use href="#cube" /></svg>
-              <div>
-                <h3>Desenvolvimento de jogos</h3>
-                <p>
-                  Em projetos próprios, implemento mecânicas de jogo e investigo
-                  física, colisões e renderização. Na AGI Engine, acompanho o
-                  tempo que a CPU e a GPU gastam em cada quadro.
-                </p>
-              </div>
-            </article>
+
+          <article class="career-platform" aria-labelledby="accenture-title">
+            <div class="career-side">
+              <p class="career-axis">04 / Engenharia multiplataforma</p>
+              <h3 id="accenture-title">Accenture Brasil</h3>
+              <p class="career-role">Desenvolvedor Front-End</p>
+              <p class="career-date"><time datetime="2021-04">Abr 2021</time> — <time datetime="2022-04">Abr 2022</time></p>
+            </div>
+            <div class="career-story">
+              <h4>Outras telas, outras formas de interação.</h4>
+              <p>Aplicações desktop com Electron e integração a recursos do
+                Windows. Em Smart TVs, interfaces adaptadas à navegação por
+                controle remoto, no contexto de serviços de streaming.</p>
+              <p>Atuação também em aplicações bancárias, sistemas de gestão de
+                compras e desenvolvimento de APIs, com testes e CI/CD.</p>
+              <p class="career-tools">Electron · Tizen / webOS / Android TV · Angular / React / Vue · NestJS / Node.js</p>
+            </div>
+          </article>
+
+          <div class="career-archive">
+            <header class="career-archive-head">
+              <h3>Outras experiências</h3>
+              <p>Ordem cronológica inversa · períodos fornecidos</p>
+            </header>
+            <ol class="career-history">
+              <li>
+                <p class="career-date"><time datetime="2022-04">Abr 2022</time> — <time datetime="2022-11">Nov 2022</time></p>
+                <div><h4>act digital</h4><p class="career-role">Desenvolvedor Front-End</p></div>
+                <p>Formulários para saúde com validação de dados e componentes
+                  reutilizáveis em React e Angular. Integração com backend e
+                  testes unitários com Jest e React Testing Library.</p>
+              </li>
+              <li>
+                <p class="career-date"><time datetime="2020-10">Out 2020</time> — <time datetime="2021-01">Jan 2021</time></p>
+                <div><h4>Entelgy</h4><p class="career-role">Desenvolvedor Front-End</p></div>
+                <p>Gestão de conteúdo com Liferay CMS; comunicação com BFFs via
+                  GraphQL e Apollo Client. Design systems internos, testes
+                  unitários e CI/CD com GitLab.</p>
+              </li>
+              <li>
+                <p class="career-date"><time datetime="2020-07">Jul 2020</time> — <time datetime="2020-09">Set 2020</time></p>
+                <div><h4>IOUU</h4><p class="career-role">Desenvolvedor Back-End</p></div>
+                <p>Serviços web em Go e Node.js e integração com aplicações web.
+                  Desenvolvimento frontend e mobile com React Native, incluindo
+                  publicação na App Store e Play Store.</p>
+              </li>
+              <li>
+                <p class="career-date"><time datetime="2019-12">Dez 2019</time> — <time datetime="2020-03">Mar 2020</time></p>
+                <div><h4>Cadmus Soluções em TI</h4><p class="career-role">Desenvolvedor Front-End</p></div>
+                <p>Gestão de documentos para o setor bancário: componentes React
+                  alinhados ao design system do cliente, integração com backend
+                  e persistência no MongoDB. CI/CD com Azure DevOps.</p>
+              </li>
+              <li>
+                <p class="career-date"><time datetime="2019-08">Ago 2019</time> — <time datetime="2019-11">Nov 2019</time></p>
+                <div><h4>Tegra</h4><p class="career-role">Desenvolvedor Front-End</p></div>
+                <p>Dashboards e visualização interativa de dados, integração com
+                  APIs externas e serviços web. Soluções serverless no Azure,
+                  testes unitários e CI/CD.</p>
+              </li>
+              <li>
+                <p class="career-date"><time datetime="2019-04">Abr 2019</time> — <time datetime="2019-08">Ago 2019</time></p>
+                <div><h4>Bonsai UX</h4><p class="career-role">Desenvolvedor Front-End</p></div>
+                <p>Aplicações web e landing pages, incluindo projetos ligados à
+                  sustentabilidade. Animações e interações em CSS com React,
+                  Angular, JavaScript, HTML e CSS.</p>
+              </li>
+            </ol>
           </div>
         </div>
       </section>

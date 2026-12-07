@@ -5,7 +5,7 @@ Nada nesta lista foi inferido como fato profissional novo. Texto atual é refer�
 | Etapa | Material necessário | Situação e cuidado |
 | --- | --- | --- |
 | 02 | Posicionamento confirmado no briefing da Etapa 02: sênior, 8+ anos web, sistemas financeiros, integrações bancárias/Pix, multi-tenant, APIs, segurança; C++/Rust, gráficos, engines e jogos como trabalho independente. | Redação aplicada no hero. Assinatura “Da interface ao hardware.” aprovada pelo proprietário (2026-12-07). **Ainda pendente:** confirmar se “Disponível para oportunidades” segue atual e que tipo de oportunidade buscar. |
-| 04 | Empresas/clientes publicáveis, cargos, datas, contexto de equipe, responsabilidades, decisões, resultados e limites de confidencialidade. | Ausentes no site. Não preencher cronologia, números ou nomes por suposição. |
+| 04 | Histórico de 10 experiências fornecido no briefing de 2026-12-07, de Bonsai UX (abr 2019) a Fidúcia SCM (jan 2026). | Aplicado como seleção, com quatro destaques e seis registros compactos. **Pendente:** trabalhos de 2026 ainda não contemplados e possíveis experiências anteriores a abril de 2019. Cargos formais não fornecidos para Fidúcia, Caixa e RD: mantidas apenas as áreas informadas. Não inferir continuidade, liderança, clientes, métricas ou resultados. Etapa ainda não integralmente validada. |
 | 05 — AGI Engine | Motivação, autoria, arquitetura, renderizador, física, ferramentas, decisões alternativas, capturas e medições reproduzíveis de CPU/GPU/VRAM. | Site menciona C++20/Direct3D 12 e física. Afirmações precisam de evidência para o estudo de caso. |
 | 06 — Vale Verde | Escopo real dos sistemas, arquitetura Rust/WASM, salvamento, compatibilidade, dificuldades, capturas e demo aprovada. | Link de jogo existe; funcionamento completo e sistemas não auditados nesta etapa. |
 | 07 — Cerne | Público, fluxo dos laboratórios, modelo didático versus execução real, serviço local/GDB, requisitos e limitações. | Distinguir ensino/simulação de medição nativa. |
@@ -21,3 +21,7 @@ Para cada caso, reunir: problema → papel/autoria → restrições → decisõe
 As datas fixas de atividade foram removidas na Etapa 03; se voltarem, precisam de fonte e política de atualização. Dados sensíveis de empregadores/clientes exigem conteúdo liberado pelo proprietário; não pesquisar nem publicar detalhes privados como preenchimento automático.
 
 Pendências não bloqueiam a conclusão da auditoria. Na Etapa 02, bastará primeiro validar o posicionamento e a atualidade das declarações já presentes; coleta de experiência e estudos completos pertence às etapas correspondentes.
+
+## Etapa 04 — fechamento de conteúdo pendente
+
+Confirmar quais trabalhos de 2026 devem ser incluídos, com empresas, cargos/áreas, períodos e responsabilidades publicáveis; confirmar se existem experiências anteriores a abril de 2019 e fornecer seus dados. Rever a seleção editorial após essa complementação. Os períodos informados foram mantidos, inclusive encontros no mesmo mês; não foram classificados como vínculos simultâneos ou lacunas. Não há resultados quantitativos fornecidos. Nenhum foi criado.

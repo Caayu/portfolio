@@ -1295,7 +1295,6 @@ h3 {
   gap: 8%;
 }
 .section-intro > p:last-child,
-.experience-rows p,
 .tech-grid p,
 .contact-info > p {
   line-height: 1.62;
@@ -1305,29 +1304,78 @@ h3 {
   color: var(--sub);
   max-width: 24rem;
 }
-.experience-rows article {
-  display: flex;
-  gap: 1.15rem;
-  align-items: flex-start;
-  padding: 1.2rem 0;
-  border-top: 1px solid var(--line);
-}
-.experience-rows article:last-child {
-  padding-bottom: 0;
-}
-.experience-rows .icon {
-  color: var(--lime);
-  width: 1.4rem;
-  height: 1.4rem;
-}
-.experience-rows p,
 .tech-grid p {
   color: var(--sub);
   margin-top: 0.45rem;
 }
-.experience-rows h3,
-.tech-grid h3 {
-  font-size: 1.42rem;
+.tech-grid h3 { font-size: 1.42rem; }
+/* Etapa 04 — trajetórias, matérias e arquivo cronológico. */
+.career-intro, .career-lead, .career-platform {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  gap: clamp(2rem, 5vw, 5rem);
+}
+.career-intro { align-items: end; }
+.career-intro > p { max-width: 41ch; color: var(--sub); }
+.career-scope {
+  max-width: 78ch;
+  margin: 1.6rem 0 3.5rem;
+  padding-left: 1rem;
+  border-left: 2px solid var(--pink);
+  color: var(--sub);
+  font-size: 0.9rem;
+}
+.career-axis, .career-date, .career-tools, .career-archive-head > p {
+  font: 500 0.78rem/1.65 var(--mono);
+}
+.career-axis { color: var(--lime); margin-bottom: 1.2rem; }
+.career-date { color: var(--sub); margin-top: 0.35rem; }
+.career h3 { font-size: clamp(1.65rem, 2.5vw, 2.4rem); line-height: 1.15; }
+.career-role { margin-top: 0.65rem; color: var(--sub); font-size: 0.9rem; }
+.career h4 { margin: 0 0 0.8rem; font-size: 1.25rem; line-height: 1.35; font-weight: 500; }
+.career-story > p + p { margin-top: 1rem; }
+.career-story > p:not(.career-tools), .career-pair article > p:last-child { max-width: 57ch; color: var(--sub); }
+.career-tools { color: var(--sub); }
+.career-lead { padding: 2rem 0 3rem; border-top: 3px solid var(--lime); }
+.career-lead h3 {
+  font: italic 900 clamp(3.5rem, 6vw, 6rem)/0.95 var(--display);
+  text-transform: uppercase;
+}
+.career-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(2rem, 5vw, 5rem);
+  padding-bottom: 3rem;
+}
+.career-pair article { border-top: 1px solid var(--line); padding-top: 1.5rem; }
+.career-pair h4 { margin-top: 1.6rem; }
+.career-platform { border-top: 1px solid var(--pink); padding: 2rem 0 3.5rem; }
+.career-platform .career-axis { color: var(--pink); }
+.career-archive-head {
+  display: flex; justify-content: space-between; align-items: baseline;
+  flex-wrap: wrap; gap: 1rem; padding-bottom: 1.5rem;
+}
+.career-archive-head > p { color: var(--sub); }
+.career-archive-head h3 { font-size: 1.5rem; }
+.career-history { list-style: none; padding: 0; margin: 0; }
+.career-history li {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr) minmax(0, 1.8fr);
+  gap: 1.5rem;
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--line);
+}
+.career-history h4 { font-size: 1.1rem; margin: 0; }
+.career-history li > p:last-child { color: var(--sub); font-size: 0.95rem; }
+@media (max-width: 900px) {
+  .career-history li { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 0.8rem 1.5rem; }
+  .career-history li > p:last-child { grid-column: 2; }
+}
+@media (max-width: 640px) {
+  .career-intro, .career-lead, .career-platform, .career-pair { grid-template-columns: minmax(0, 1fr); gap: 1.8rem; }
+  .career-scope { margin-bottom: 2.5rem; }
+  .career-history li { grid-template-columns: minmax(0, 1fr); gap: 0.8rem; }
+  .career-history li > p:last-child { grid-column: auto; }
 }
 .tech-grid {
   display: grid;

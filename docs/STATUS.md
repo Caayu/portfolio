@@ -1,5 +1,16 @@
 # Status — Portfolio 2.0
 
+## Etapa 04 — implementada; validação de conteúdo pendente
+
+- Data: 2026-12-07. Branch: `feat/portfolio-v2`. Base aprovada: `65dd3a11881a1b5573d62f3c02c712de40f5cba3`. Commit da entrega: o commit que contém este estado (`git log -1 --format=%H`).
+- Escopo exclusivo: experiência profissional. Site alterado apenas em `index.html` (seção de experiência) e `style.css` (regras dessa seção). Sem dependências novas. Hero, visualizador, cinco pranchas, scripts e assets preservados; comparação de fonte e pixels em [evidence/etapa-04](evidence/etapa-04/README.md).
+- Quatro destaques editoriais: Fidúcia SCM (financeira), Caixa Vida e Previdência (arquitetura), RD (interfaces) e Accenture Brasil (multiplataforma). Seis experiências em histórico cronológico compacto, todas visíveis sem expansão. Problemas e implementações reais; sem números, liderança ou cargos inferidos. Conteúdo de gráficos/jogos independentes separado da experiência.
+- Identidade existente: preto, lima, magenta, linhas estruturais, contraste entre display e texto, datas/metadados em mono. HTML acessível sem JS, headings e datas semânticos; sem cards corporativos repetidos ou logotipos.
+- Verificação técnica: cinco viewports (1920×1080, 1440×900, 768×1024, 390×844, 320×568) capturados e inspecionados; sem overflow/erros/avisos de console. Teclado, âncora móvel, controles do visualizador, reduced motion e dez empresas sem JS verificados. Topo/hero idênticos nos cinco; projetos idênticos em quatro, com diferença residual de rasterização de 101 pixels por 1/255 em 768 px, sem mudança de geometria. Contraste Lighthouse aprovado.
+- Lighthouse local, mediana de 3 antes/depois: mobile CLS 0,018383 → 0,018383, LCP 972 → 978 ms; desktop CLS 0,009747 → 0,009747, LCP 425 → 419 ms. Performance, A11y, Best Practices e SEO 100 em todas as execuções. Transferência inicial +~1,7 KB. Relatórios e limites nas evidências.
+- **Não integralmente validada:** faltam trabalhos de 2026 ainda não contemplados e confirmação de possíveis experiências anteriores a abril de 2019. A seção declara seleção; A01 tratado parcialmente. Ver [CONTENT_PENDING](CONTENT_PENDING.md). Sem testes com leitores de tela, outros navegadores ou aparelhos físicos.
+- Entrega por commit e push apenas para `origin/feat/portfolio-v2`. Sem merge na main, publicação ou início da Etapa 05. Próxima ação: revisão do proprietário e complementação dos dados; nenhuma etapa seguinte autorizada.
+
 ## Etapa 03 — concluída
 
 - Escopo: apresentação dos projetos. Sem merge, publicação ou mudança em hero, toro, experiência, tecnologias, contato ou outros repositórios.

@@ -1,0 +1,27 @@
+{
+  "base": "65dd3a11881a1b5573d62f3c02c712de40f5cba3",
+  "note": "Texto normalizado para LF (git archive usa LF; checkout Windows usa CRLF).",
+  "unchanged": {
+    "app.js": true,
+    "malha.js": true
+  },
+  "htmlOutsideExperienceIdentical": true,
+  "assetHashes": {
+    "BarlowCondensed-OFL.txt": "10b0e6bb43166a50fbe7cde2895bd7f703738a5da843acb5c97c95dc9ea26817",
+    "caayu-cartaz.jpg": "3cb44481545605997d45b02be2d7573f2b85c0f290cf872590cfab593cf2cc53",
+    "cerne.webp": "0d61a43a4327c85656bb538dcf4df02f76b1fb1c5c829706bd1a68fb31cee321",
+    "engine.webp": "2e9815e0547ce7519a243c90df0e4338dac391e574ad7bca6af610a233fc7f2a",
+    "fazendinha.png": "aea5fffd3775b220c6c0b4e3c69a2de959be87e20fb4d5e558448458e25cd025",
+    "IBMPlexMono-OFL.txt": "d741e57d5f865e294df801f96b7b5161a88b211df65887e4358d271c9fc5fb4f",
+    "material.webp": "a54777c0e59218c0b83a1ed143e2e7998216c4bb2ab0717e9563543c61f7200f",
+    "mono.ttf": "a9b4c49bb299e05b5f6c481e7fb5e78943d2793249a0c8874ab574a2d1ea6755",
+    "no-toroidal.png": "a4475024ad687d9d89cbe407f10674e700f0ef8a4a697348aa837684c5d4cf40",
+    "poster.ttf": "e1ed5d7e50c6a4498454d40509ce2362384a2c7870df3418fdbd010f81dffad3",
+    "space.ttf": "acad6de1fc93436f5c0f1f4137751ef04f1aea3063e7036535970ffcfbd79f72",
+    "SpaceGrotesk-OFL.txt": "18a4de52385f6b988782639d5d0cc1326e5a8c2de9a7f01d7b20d9aedcc60943",
+    "vale-verde.webp": "2f849483af07923aaa5f9e930d01f740e2c3a9f231749b288d245c0798576fcc",
+    "vendaguard-acoes.webp": "4970741bac1142f930299f63a1df71e58dcab1cb82db6ed1a3d53c12e2f0dbf1",
+    "vendaguard-componentes.jpg": "de2298a3b8f65fea8bfc55e11d6bd01e8673cb3e59a9e3a5a25c7171764fbee0",
+    "vendaguard.svg": "bc865a4f6c1e74a672b2ea7f6fdf72276bcea283337d4d3f8d54d41d5d24c6b0"
+  }
+}
