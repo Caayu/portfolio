@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#070b13" />
+    <meta name="theme-color" content="#10110f" />
     <meta
       name="description"
       content="Portfólio de Caio Henrique, engenheiro de software sênior. Conheça sua experiência em aplicações web, sistemas financeiros, jogos em Rust e computação gráfica em C++."
@@ -21,27 +21,28 @@
     <meta property="og:url" content="https://caayu.github.io/portfolio/" />
     <meta
       property="og:image"
-      content="https://caayu.github.io/portfolio/assets/orbita-social.jpg"
+      content="https://caayu.github.io/portfolio/assets/caayu-cartaz.jpg"
     />
     <meta
       property="og:image:alt"
-      content="Caio Henrique, engenharia de software. Um astronauta em órbita sob luzes ciano e violeta."
+      content="Caio Henrique, engenheiro de software. Cartaz em preto, lima e magenta com um nó toroidal em retícula."
     />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="canonical" href="https://caayu.github.io/portfolio/" />
     <title>Caio Henrique — Engenharia de software</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="style.css" />
-    <script src="app.js" defer></script>
+    <link rel="stylesheet" href="style.css?v=reticula" />
+    <script src="app.js?v=reticula" defer></script>
+    <script src="malha.js" defer></script>
   </head>
   <body>
     <svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <symbol id="brand-mark" viewBox="0 0 40 32">
+      <symbol id="brand-mark" viewBox="0 0 44 38">
         <path
           fill="currentColor"
-          d="M17 3h8l9 24h-7l-1.7-5h-8.8l4.1-5.4h3L21 9.8 8.4 27H.7z"
+          d="M12 3h28l-6 8H17l-6 8 4 8h13l-6 8H9L1 19z"
         />
-        <path fill="#c79aff" d="m29 3 9 0-5.8 6.8z" />
+        <path fill="#ff338e" d="m27 14 13 0-6 8H21z" />
       </symbol>
       <symbol id="mail" viewBox="0 0 24 24">
         <rect x="3" y="5" width="18" height="14" rx="2" />
@@ -117,114 +118,137 @@
     </header>
     <main id="conteudo">
       <section class="hero" aria-labelledby="nome">
-        <picture class="hero-art" aria-hidden="true">
-          <source
-            media="(max-width: 650px)"
-            srcset="assets/orbita-mobile.webp"
-          />
-          <img src="assets/orbita.webp" alt="" fetchpriority="high" />
-        </picture>
-        <div class="hero-grain" aria-hidden="true"></div>
         <div class="wrap hero-inner">
           <div class="intro">
-            <p class="eyebrow role">Engenheiro de software sênior</p>
-            <h1 id="nome" aria-label="Caio Henrique">Caio<br /><span>Henrique</span></h1>
+            <p class="availability">
+              <i aria-hidden="true"></i>Disponível para oportunidades
+            </p>
+            <h1 id="nome" aria-label="Caio Henrique">
+              Caio<br /><span>Henrique</span><i aria-hidden="true">.</i>
+            </h1>
+            <p class="role">Engenheiro de software sênior</p>
             <p class="summary">
-              Há mais de oito anos construo aplicações web. Nos jogos, exploro o
-              que acontece entre uma linha de C++ e um pixel na tela.
+              Trabalho com aplicações web há mais de oito anos. Nos meus
+              projetos pessoais, escrevo jogos em Rust e uma engine 3D em C++.
             </p>
             <div class="actions">
               <a class="btn primary" href="#projetos"
-                ><svg class="icon"><use href="#grid" /></svg>Explorar
-                projetos</a
+                ><svg class="icon"><use href="#grid" /></svg>Ver projetos</a
               ><a class="btn secondary" href="https://github.com/Caayu"
                 ><svg class="icon"><use href="#git" /></svg>GitHub</a
               >
             </div>
-            <p class="availability">
-              <i aria-hidden="true"></i>Disponível para oportunidades
+          </div>
+          <figure class="mesh-study">
+            <div class="mesh-stage">
+              <img
+                class="mesh-still"
+                src="assets/no-toroidal.png"
+                width="620"
+                height="430"
+                alt="Um nó toroidal magenta impresso em retícula, cercado por anéis segmentados em verde-lima."
+              />
+              <canvas
+                id="mesh-canvas"
+                width="620"
+                height="430"
+                tabindex="0"
+                hidden
+                aria-label="Nó toroidal em 3D"
+                aria-describedby="mesh-help"
+              ></canvas>
+            </div>
+            <figcaption>
+              <div class="mesh-label">
+                <span class="registration-mark" aria-hidden="true"></span
+                ><span
+                  >Nó toroidal <b>2:3</b
+                  ><small class="mesh-hint" hidden
+                    >Arraste para girar</small
+                  ></span
+                >
+              </div>
+              <div
+                class="mesh-modes"
+                role="group"
+                aria-label="Visualização da geometria"
+                hidden
+              >
+                <button type="button" data-mode="print" aria-pressed="true">
+                  Retícula</button
+                ><button type="button" data-mode="wire" aria-pressed="false">
+                  Malha
+                </button>
+              </div>
+            </figcaption>
+            <p id="mesh-help" class="sr-only">
+              Arraste a figura ou use as setas do teclado para girá-la. A tecla
+              Home restaura a posição inicial.
             </p>
-          </div>
-          <div class="reticle" aria-hidden="true">
-            <i></i><i></i><i></i><i></i>
-          </div>
+          </figure>
         </div>
       </section>
-      <div class="discipline-strip">
-        <div class="wrap disciplines">
-          <span
-            ><svg class="icon"><use href="#code" /></svg>Desenvolvimento
-            web</span
-          ><i></i
-          ><span
-            ><svg class="icon"><use href="#terminal" /></svg>Engenharia de
-            software</span
-          ><i></i
-          ><span
-            ><svg class="icon"><use href="#cube" /></svg>Game dev &amp;
-            gráficos</span
-          >
-        </div>
-      </div>
       <section
-        class="wrap work section-space"
+        class="work section-space"
         id="projetos"
         aria-labelledby="titulo-projetos"
       >
-        <div class="section-row">
-          <div>
-            <p class="eyebrow">Seleção do GitHub</p>
-            <h2 id="titulo-projetos">Projetos selecionados<span>.</span></h2>
+        <div class="wrap">
+          <div class="section-row">
+            <div>
+              <p class="eyebrow">Código aberto</p>
+              <h2 id="titulo-projetos">Projetos selecionados<span>.</span></h2>
+            </div>
+            <div class="slider-nav" aria-label="Controles do carrossel">
+              <output id="slider-count" aria-hidden="true"></output
+              ><button
+                class="icon-btn"
+                id="previous"
+                type="button"
+                aria-label="Projetos anteriores"
+              >
+                <svg class="icon"><use href="#prev" /></svg></button
+              ><button
+                class="icon-btn"
+                id="next-project"
+                type="button"
+                aria-label="Próximos projetos"
+              >
+                <svg class="icon"><use href="#next" /></svg>
+              </button>
+            </div>
           </div>
-          <div class="slider-nav" aria-label="Controles do carrossel">
-            <output id="slider-count" aria-hidden="true"></output
-            ><button
-              class="icon-btn"
-              id="previous"
-              type="button"
-              aria-label="Projetos anteriores"
-            >
-              <svg class="icon"><use href="#prev" /></svg></button
-            ><button
-              class="icon-btn"
-              id="next-project"
-              type="button"
-              aria-label="Próximos projetos"
-            >
-              <svg class="icon"><use href="#next" /></svg>
-            </button>
-          </div>
+          <div
+            class="rail"
+            id="project-rail"
+            tabindex="0"
+            role="region"
+            aria-label="Projetos selecionados"
+            aria-roledescription="carrossel"
+          ></div>
+          <p class="sr-only" id="slider-status" role="status"></p>
+          <noscript
+            ><ul>
+              <li>
+                <a href="https://github.com/Caayu/agi-engine">AGI Engine</a>
+              </li>
+              <li>
+                <a href="https://caayu.github.io/fazendinha/"
+                  >Jogar Fazendinha Vale Verde</a
+                >
+              </li>
+              <li><a href="https://github.com/Caayu/cerne-dev">Cerne</a></li>
+              <li>
+                <a href="https://github.com/Caayu/venda-guard">VendaGuard</a>
+              </li>
+              <li>
+                <a href="https://github.com/Caayu/agi-material-studio"
+                  >AGI Material Studio</a
+                >
+              </li>
+            </ul></noscript
+          >
         </div>
-        <div
-          class="rail"
-          id="project-rail"
-          tabindex="0"
-          role="region"
-          aria-label="Projetos selecionados"
-          aria-roledescription="carrossel"
-        ></div>
-        <p class="sr-only" id="slider-status" role="status"></p>
-        <noscript
-          ><ul>
-            <li>
-              <a href="https://github.com/Caayu/agi-engine">AGI Engine</a>
-            </li>
-            <li>
-              <a href="https://caayu.github.io/fazendinha/"
-                >Jogar Fazendinha Vale Verde</a
-              >
-            </li>
-            <li><a href="https://github.com/Caayu/cerne-dev">Cerne</a></li>
-            <li>
-              <a href="https://github.com/Caayu/venda-guard">VendaGuard</a>
-            </li>
-            <li>
-              <a href="https://github.com/Caayu/agi-material-studio"
-                >AGI Material Studio</a
-              >
-            </li>
-          </ul></noscript
-        >
       </section>
       <section
         class="experience section-space"
@@ -233,11 +257,10 @@
       >
         <div class="wrap split-section">
           <div class="section-intro">
-            <p class="eyebrow">Experiência</p>
-            <h2 id="titulo-experiencia">Do produto <br />ao <em>pixel.</em></h2>
+            <h2 id="titulo-experiencia">Experiência<span>.</span></h2>
             <p>
-              Minha base é a engenharia web. Levo a mesma curiosidade sobre
-              desempenho para a programação de jogos e gráficos em tempo real.
+              Na web, cuido do caminho entre a interface, a API e os dados. Em
+              jogos, minha atenção vai para o que cabe no tempo de um quadro.
             </p>
           </div>
           <div class="experience-rows">
@@ -283,8 +306,7 @@
         id="tecnologias"
         aria-labelledby="titulo-tech"
       >
-        <p class="eyebrow">Tecnologias</p>
-        <h2 id="titulo-tech">Minha caixa de ferramentas<span>.</span></h2>
+        <h2 id="titulo-tech">Tecnologias<span>.</span></h2>
         <div class="tech-grid">
           <article>
             <h3>Interfaces web</h3>
@@ -327,7 +349,7 @@
         <div class="wrap contact-layout">
           <div>
             <p class="eyebrow">Contato</p>
-            <h2>Vamos trabalhar<br />juntos<span>?</span></h2>
+            <h2>Vamos conversar<span>?</span></h2>
           </div>
           <div class="contact-info">
             <p>

@@ -4,7 +4,7 @@ const projects = [
     type: "Engine 3D",
     theme: "engine",
     tags: ["C++20", "Direct3D 12"],
-    cover: "malha.webp",
+    cover: "engine.webp",
     shot: "engine.webp",
     alt: "Cena renderizada na AGI Engine com um moinho, árvores e montanhas.",
     summary:
