@@ -1,0 +1,16 @@
+{
+  "checkedOn": "2026-12-07",
+  "repository": "https://github.com/Caayu/portfolio",
+  "mainSHA": "4bb04544e8055a5908a89112160f041d100664b9",
+  "pages": {
+    "build_type": "legacy",
+    "html_url": "https://caayu.github.io/portfolio/",
+    "https_enforced": true,
+    "source": { "branch": "main", "path": "/" },
+    "status": "built"
+  },
+  "workflows": {
+    "total_count": 1,
+    "workflows": [{ "name": "pages-build-deployment", "path": "dynamic/pages/pages-build-deployment", "state": "active" }]
+  }
+}

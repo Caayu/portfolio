@@ -1,0 +1,24 @@
+# Roadmap — Portfolio 2.0
+
+Cada etapa será executada separadamente, mediante autorização explícita do proprietário. A conclusão da etapa 01 não autoriza a etapa 02. Sem migração para frameworks ou troca genérica de identidade.
+
+| Etapa | Escopo | Critério de conclusão | Estado |
+| --- | --- | --- | --- |
+| 01 | Auditoria e fundação | Git preservado, branch própria, auditorias, screenshots, baseline e documentos persistidos. | Concluída |
+| 02 | Hero e posicionamento profissional | Texto validado que conecta senioridade web e investigação independente; hierarquia/CTA revistos nos cinco tamanhos, preservando o toro e a identidade. | Aguardando autorização |
+| 03 | Nova exposição dos projetos, sem carrossel obrigatório | Cinco projetos descobertos e comparáveis; links claros e acesso por teclado; layout definido a partir do conteúdo. | Aguardando autorização |
+| 04 | Experiência profissional | Cargos, períodos, responsabilidades e impactos fornecidos/confirmados; distinção entre trabalho profissional e independente. | Aguardando autorização |
+| 05 | Estudo de caso da AGI Engine | Problema, arquitetura, decisões, limites e evidências técnicas verificáveis; URL compartilhável. | Aguardando autorização |
+| 06 | Estudo de caso do Vale Verde | Sistemas de jogo, Rust/WASM, persistência e demonstração documentados a partir de evidência autorizada. | Aguardando autorização |
+| 07 | Estudo de caso do Cerne | Fluxo de estudo, arquitetura local, integração C++/GDB e limites reais explicados. | Aguardando autorização |
+| 08 | Estudos de caso do Material Studio e VendaGuard | Dois relatos com maturidade real, decisões e capturas legíveis; separar protótipo, identidade e produto implementado. | Aguardando autorização |
+| 09 | Refinamento e documentação do visualizador 3D | Matemática, pipeline Canvas 2D, interação e fallback documentados; nitidez e custo medidos antes de ajustes. | Aguardando autorização |
+| 10 | Internacionalização | PT/EN revisados, navegação de idioma acessível, metadados e URLs coerentes; sem traduções profissionais inventadas. | Aguardando autorização |
+| 11 | Currículos e contato | Currículos aprovados, links válidos, idioma identificado e contato verificado por teclado/mobile. | Aguardando autorização |
+| 12 | Engineering Journal | Estrutura editorial e entradas reais aprovadas; datas, autoria e navegação claras. | Aguardando autorização |
+| 13 | Performance e acessibilidade | Nova medição comparável; tratar CLS e nomes acessíveis; teclado, leitores, zoom e dispositivos avaliados. | Aguardando autorização |
+| 14 | Refinamento e validação final | Revisão de conteúdo, responsividade, links, SEO e baseline; aprovação final separada para eventual publicação. | Aguardando autorização |
+
+Conteúdo pendente: [CONTENT_PENDING.md](CONTENT_PENDING.md). Achados e prioridade: [AUDIT.md](AUDIT.md). Direção visual: [DESIGN_DIRECTION.md](DESIGN_DIRECTION.md). Estado operacional: [STATUS.md](STATUS.md).
+
+Problemas de acessibilidade e estabilidade devem orientar o desenho das etapas anteriores à 13, evitando regressões; isso não autoriza antecipar a implementação de outras etapas. Sem dados novos, reduzir ou marcar conteúdo como pendente, sem criar números, clientes, cargos ou resultados.
