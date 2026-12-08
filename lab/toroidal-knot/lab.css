@@ -1,0 +1,29 @@
+.knot-study .case-hero h1 { font-size: clamp(5.4rem, 14vw, 12rem); }
+.knot-study .case-deck h2 { color: var(--pink); }
+.lab-bench { padding-block: 2rem 3rem; border-top: 4px solid var(--pink); }
+.bench-heading { display: grid; grid-template-columns: 1.2fr 1fr; gap: 2rem; align-items: end; }
+.bench-heading h2 { font: 900 italic clamp(2.4rem,4.5vw,4.5rem)/1 var(--display); margin-top: .7rem; }
+.bench-heading > p { color: var(--sub); max-width: 48ch; }
+.bench-grid { display: grid; grid-template-columns: minmax(0,1.6fr) minmax(0,1fr); gap: 2rem; align-items: start; margin-top: 2rem; }
+.bench-figure { min-width: 0; }
+.bench-figure figcaption { border-top: 1px solid var(--line); min-height: 4rem; color: var(--sub); }
+.lab-modes { border: 0; margin: 0; padding: 0; }
+.lab-modes legend { font: 500 .75rem var(--mono); color: var(--lime); margin-bottom: .6rem; }
+.lab-modes label { display: flex; align-items: center; gap: .6rem; padding: .5rem; border-top: 1px solid var(--line); min-height: 44px; cursor: pointer; }
+.lab-modes label:has(:checked) { background: var(--lime); color: var(--black); }
+.lab-modes input, .normal-control input { accent-color: #bd1756; width: 1.1rem; height: 1.1rem; flex-shrink: 0; }
+.lab-modes label:focus-within { outline: 2px solid var(--pink); outline-offset: 2px; }
+.lab-sliders { margin-top: 1rem; }
+.lab-sliders label { display: flex; justify-content: space-between; align-items: center; gap: 1rem; font-size: .87rem; }
+.lab-sliders output { color: var(--lime); font-family: var(--mono); }
+.lab-sliders input { width: 100%; min-height: 36px; accent-color: var(--lime); margin: .3rem 0 .6rem; }
+.normal-control { display: flex; align-items: center; gap: .5rem; min-height: 44px; margin-top: .5rem; }
+.lab-small { font-size: .8rem; color: var(--sub); margin-block: .6rem; }
+#lab-reset { margin-top: .5rem; }
+.equation { border-left: 3px solid var(--case-accent); padding: .8rem 1rem; margin-block: 1.2rem; font: 500 clamp(.78rem,1.4vw,.94rem)/1.9 var(--mono); background: #dedcce; overflow-wrap: anywhere; }
+.equation p + p { margin-top: .4rem; }
+.case-diagram img { width: 100%; height: auto; }
+.case-note h3 { font-size: 1rem; margin-bottom: .7rem; }
+.case-note h3:not(:first-child) { margin-top: 1.4rem; }
+@media (max-width: 800px) { .bench-grid, .bench-heading { grid-template-columns: minmax(0,1fr); gap: 1.5rem; } .bench-figure { max-width: 620px; } }
+@media (max-width: 480px) { .equation { padding-inline: .6rem; } .knot-study .case-hero h1 { font-size: clamp(5rem,24vw,7rem); } .case-diagram { padding: .8rem .4rem; } }
