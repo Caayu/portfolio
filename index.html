@@ -34,7 +34,7 @@
     <link rel="stylesheet" href="style.css?v=11.1" />
     <link rel="stylesheet" href="hero/hero.css?v=11.1" />
     <script type="module" src="app.js?v=cv-11"></script>
-    <script type="module" src="hero/hero.js?v=11.1"></script>
+    <script type="module" async src="hero/hero.js?v=11.1"></script>
     <link rel="modulepreload" href="hero/core.js" />
     <link rel="modulepreload" href="hero/sculpture.js" />
     <link rel="modulepreload" href="hero/renderer.js" />
@@ -164,10 +164,13 @@
           <div
             class="core"
             data-still="hero/core-still.webp"
+            data-still-srcset="hero/core-still-640.webp 640w, hero/core-still.webp 1100w"
+            data-still-sizes="(max-width: 760px) 80vw, (max-width: 1000px) 70vw, min(42vw, 643px)"
             data-still-width="1100"
             data-still-height="1449"
           >
             <canvas
+              role="img"
               tabindex="0"
               hidden
               aria-label="Núcleo computacional em 3D: uma torre de quatro estratos — interface, serviços, dados e computação — atravessada por um condutor verde-lima."
@@ -179,6 +182,9 @@
               ><img
                 class="core-still"
                 src="hero/core-still.webp"
+                srcset="hero/core-still-640.webp 640w, hero/core-still.webp 1100w"
+                sizes="(max-width: 760px) 80vw, (max-width: 1000px) 70vw, min(42vw, 643px)"
+                fetchpriority="high"
                 width="1100"
                 height="1449"
                 alt="Núcleo computacional em vista explodida: uma torre de quatro estratos — interface, serviços, dados e computação — atravessada por um condutor verde-lima."

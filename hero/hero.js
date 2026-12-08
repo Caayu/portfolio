@@ -1,12 +1,25 @@
 // Hero integration: wires the Computational Core to the page.
 // Policy: draw only when something changes; run the continuous loop only while the hero is
 // on screen, the tab is visible, motion is allowed and the visitor has not paused it.
-import { createCore } from './core.js';
+// The renderer is imported only after a hardware WebGL2 context exists: a browser without one
+// shows the static image at once and never downloads or parses the 3D code.
 
-const root = document.querySelector('[data-hero]');
-if (root) boot(root);
+// Same attributes as renderer.js: the first getContext call on a canvas decides them.
+const CONTEXT = {
+  alpha: true, premultipliedAlpha: true, antialias: true, depth: true, stencil: false,
+  preserveDrawingBuffer: false, powerPreference: 'default', failIfMajorPerformanceCaveat: true,
+};
 
-function boot(stage) {
+// The script is async: it may run before the parser reaches the hero, and it never waits
+// for the other scripts of the page.
+function start() {
+  const root = document.querySelector('[data-hero]');
+  if (root) boot(root);
+}
+if (document.readyState === 'loading') document.addEventListener('readystatechange', start, { once: true });
+else start();
+
+async function boot(stage) {
   const host = stage.querySelector('.core');
   const canvas = host.querySelector('canvas');
   const frameBox = host.querySelector('.core-frame');
@@ -21,8 +34,10 @@ function boot(stage) {
   const fine = matchMedia('(hover: hover) and (pointer: fine)');
 
   let core = null;
+  if (debug === 'nogl' || !canvas.getContext('webgl2', CONTEXT)) return still();
   try {
-    core = debug === 'nogl' ? null : createCore(canvas, {
+    const { createCore } = await import('./core.js');
+    core = createCore(canvas, {
       detail: narrow.matches ? 0.6 : 1,
       shadowSize: narrow.matches ? 1024 : 2048,
       profile: debug === 'stats',
@@ -36,8 +51,9 @@ function boot(stage) {
 
   // ── State ──
   let raf = 0, last = 0, live = false, visible = true, paused = reduce.matches, introDone = false;
-  let scale = 1, budget = narrow.matches ? 2.4e6 : 3.6e6, slow = 0, windowSum = 0, windowN = 0, refresh = 0;
-  let locked = -1, hot = -1, drag = null, homeTimer = 0;
+  let scale = 1, budget = narrow.matches ? 2.4e6 : 3.6e6, slow = 0, windowSum = 0, windowN = 0, trial = null, settled = false;
+  let locked = -1, hot = -1, drag = null, homeTimer = 0, device = null, activeMask = 0;
+  const dot = stage.querySelector('.masthead i');
   const base = core.cfg;
   const stats = debug === 'stats' ? { dt: [], cpu: [], gpu: [], scale: () => scale, core, frames: 0 } : null;
   if (stats) window.__hero = stats;
@@ -76,13 +92,20 @@ function boot(stage) {
     focusLayer();
   }
 
-  // ── Layout: canvas resolution follows the real box, the pixel density and a pixel budget. ──
+  // ── Layout: the buffer matches the box in device pixels exactly (no resampling by the
+  //    compositor) unless that exceeds the pixel budget, in which case it is scaled down. ──
   function layout() {
     const box = host.getBoundingClientRect(), f = frameBox.getBoundingClientRect();
     if (box.width < 2 || box.height < 2) return;
     const dpr = Math.max(1, window.devicePixelRatio || 1);
-    scale = Math.min(dpr, Math.sqrt(budget / (box.width * box.height)));
-    core.resize(box.width, box.height, scale, f.left - box.left, f.top - box.top, f.width, f.height);
+    // The snapped size is trusted only when it agrees with CSS size × density: under emulated
+    // densities some browsers report it unscaled.
+    const exact = device && Math.abs(device[0] - box.width * dpr) < 2 && Math.abs(device[1] - box.height * dpr) < 2;
+    const dw = exact ? device[0] : Math.round(box.width * dpr), dh = exact ? device[1] : Math.round(box.height * dpr);
+    const k = Math.min(1, Math.sqrt(budget / (dw * dh)));
+    const pw = Math.round(dw * k), ph = Math.round(dh * k);
+    scale = pw / box.width;
+    core.resize(box.width, box.height, scale, f.left - box.left, f.top - box.top, f.width, f.height, pw, ph);
     // Captions sit at the resting height of each stratum; the canvas draws the connecting wires.
     const wide = !compact.matches, listBox = list.getBoundingClientRect();
     items.forEach((item, l) => {
@@ -99,7 +122,14 @@ function boot(stage) {
     base.zoomAssembled = wide ? 1.22 : 1.12;
     request();
   }
-  new ResizeObserver(layout).observe(host);
+  // device-pixel-content-box reports the box after the browser snaps it to the pixel grid;
+  // where it is not supported the size is derived from CSS pixels × devicePixelRatio.
+  const sizes = new ResizeObserver((entries) => {
+    const size = entries[entries.length - 1].devicePixelContentBoxSize?.[0];
+    device = size ? [size.inlineSize, size.blockSize] : null;
+    layout();
+  });
+  try { sizes.observe(canvas, { box: 'device-pixel-content-box' }); } catch { sizes.observe(canvas); }
   compact.addEventListener('change', layout);
 
   // ── Frame loop ──
@@ -110,6 +140,7 @@ function boot(stage) {
     const t0 = stats ? performance.now() : 0;
     const active = core.tick(dt, live && introDone);
     core.render();
+    echo();
     if (stats) {
       stats.frames++;
       if (stats.dt.length < 6000) { stats.dt.push(dt * 1000); stats.cpu.push(performance.now() - t0); stats.gpu.push(core.renderer.pollGpu()); }
@@ -119,19 +150,44 @@ function boot(stage) {
   }
   function request() { if (!raf && !core.renderer.lost) raf = requestAnimationFrame(frame); }
 
-  // Resolution governor: if the measured cadence falls well behind the display for two
-  // consecutive windows, drop the pixel budget one step. It never climbs back on its own,
-  // so there is no oscillation; a resize starts over.
+  // The page answers the core: the caption of the stratum being crossed lights up and, when the
+  // request reaches computation, the full stop of the name beats once. DOM is touched only
+  // when a stratum changes state (a handful of times per cycle), never per frame.
+  function echo() {
+    let mask = 0;
+    for (let l = 0; l < items.length; l++) if (core.frame.layerB[l * 4] > 0.2 && core.target.focus < 0) mask |= 1 << l;
+    if (mask === activeMask) return;
+    for (let l = 0; l < items.length; l++) items[l].classList.toggle('is-act', (mask >> l & 1) === 1);
+    if (mask & 8 && !(activeMask & 8) && dot && !reduce.matches) {
+      dot.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.22)', offset: 0.3 }, { transform: 'scale(1)' }], { duration: 900, easing: 'cubic-bezier(0.34, 1.56, 0.64, 1)' });
+    }
+    activeMask = mask;
+  }
+
+  // Resolution governor. Frame intervals are averaged over windows of 90 frames. Two slow
+  // windows in a row (under ~48 frames per second) start a trial at 60% of the pixels:
+  // if the cadence improves by 15% or more the GPU was the limit and the lower budget stays
+  // (and may be tried again); if it does not, the rate is capped by something else — a 30 Hz
+  // display, a power-saving mode — so the resolution is restored and the governor retires.
   function adapt(dt) {
     const ms = dt * 1000;
-    if (ms > 250) return;                                // tab switch or debugger pause
-    if (!refresh || ms < refresh) refresh = Math.max(ms, 4);
+    if (settled || ms > 250) return;                     // ms > 250: tab switch or debugger pause
     windowSum += ms; windowN++;
     if (windowN < 90) return;
     const mean = windowSum / windowN;
     windowSum = 0; windowN = 0;
-    slow = mean > Math.max(refresh * 1.45, 21) ? slow + 1 : 0;
-    if (slow >= 2 && budget > 0.6e6) { budget *= 0.7; slow = 0; layout(); }
+    if (trial) {
+      if (trial.skip) { trial.skip = false; return; }    // first window after a resize is not representative
+      if (mean > trial.mean * 0.85) { budget = trial.budget; settled = true; layout(); }
+      trial = null; slow = 0;
+      return;
+    }
+    slow = mean > 21 ? slow + 1 : 0;
+    if (slow < 2) return;
+    if (scale <= 0.8) { settled = true; return; }        // floor: never far below one buffer pixel per CSS pixel
+    trial = { budget, mean, skip: true };
+    budget = Math.min(budget, canvas.width * canvas.height) * 0.6;
+    layout();
   }
 
   function policy() {
@@ -265,7 +321,7 @@ function boot(stage) {
   layout();
   policy();
   request();
-  if (stats) Object.assign(stats, { toggle, lock, layout, request, finishIntro, info: () => ({ ...core.renderer.info(), scale, budget, live, css: [core.layout.w, core.layout.h], buffer: [canvas.width, canvas.height] }) });
+  if (stats) Object.assign(stats, { toggle, lock, layout, request, finishIntro, info: () => ({ ...core.renderer.info(), scale, budget, live, settled, trial: !!trial, css: [core.layout.w, core.layout.h], buffer: [canvas.width, canvas.height] }) });
 
   // Static image: the same picture the no-JavaScript page shows.
   function still() {
@@ -273,6 +329,9 @@ function boot(stage) {
     image.className = 'core-still';
     image.alt = canvas.getAttribute('aria-label');
     image.width = +host.dataset.stillWidth; image.height = +host.dataset.stillHeight;
+    image.fetchPriority = 'high';
+    image.sizes = host.dataset.stillSizes;
+    image.srcset = host.dataset.stillSrcset;
     image.src = host.dataset.still;
     canvas.replaceWith(image);
   }

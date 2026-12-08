@@ -48,10 +48,12 @@ export function createCore(canvas, { detail = 1, profile = false, shadowSize = 2
     return (yTop + 0.3) * Math.cos(pitch) + 2 * RADIUS * Math.sin(pitch);
   }
 
-  function resize(cssW, cssH, scale, fx = 0, fy = 0, fw = cssW, fh = cssH) {
+  // cssW × cssH is the canvas box, scale the buffer pixels per CSS pixel, (fx, fy, fw, fh) the
+  // rectangle the tower must fit. pxW × pxH, when given, is the exact buffer size to allocate.
+  function resize(cssW, cssH, scale, fx = 0, fy = 0, fw = cssW, fh = cssH, pxW = Math.round(cssW * scale), pxH = Math.round(cssH * scale)) {
     Object.assign(layout, { w: cssW, h: cssH, scale, fx, fy, fw, fh });
     moving = true;
-    return renderer.resize(Math.max(1, Math.round(cssW * scale)), Math.max(1, Math.round(cssH * scale)));
+    return renderer.resize(Math.max(1, pxW), Math.max(1, pxH));
   }
 
   // Advances the simulation. `live` runs the request cycle; otherwise only springs settle.

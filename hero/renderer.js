@@ -47,6 +47,8 @@ function unitCylinder(segments = 32) {
 }
 
 export function createRenderer(canvas, scene, { shadowSize = 2048, profile = false, onLost, onRestored } = {}) {
+  // hero.js asks for the context first, with these same attributes, to decide between the
+  // renderer and the static image; this call then returns that context.
   const gl = canvas.getContext('webgl2', {
     alpha: true, premultipliedAlpha: true, antialias: true, depth: true, stencil: false,
     preserveDrawingBuffer: false, powerPreference: 'default', failIfMajorPerformanceCaveat: true,

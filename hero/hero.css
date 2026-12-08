@@ -282,10 +282,12 @@ button.core-layer {
   color: var(--white);
 }
 .core-layers li.is-hot .core-layer b,
+.core-layers li.is-act .core-layer b,
 .core-layer[aria-pressed="true"] b {
   color: var(--tint);
 }
 .core-layers li.is-hot .core-layer::before,
+.core-layers li.is-act .core-layer::before,
 .core-layer[aria-pressed="true"]::before {
   transform: scale(1.5) rotate(45deg);
 }
@@ -665,6 +667,7 @@ button.core-layer {
 }
 @media (max-width: 380px) {
   .stage .role { font-size: 1.12rem; }
+  .stage .signature { max-width: 9.2rem; }
   .stage .summary { font-size: 0.92rem; padding-left: 0.7rem; }
   .stage-inner > .core { min-height: 23rem; margin-left: -2rem; }
   .stage .actions .btn { min-width: 8.6rem; }
