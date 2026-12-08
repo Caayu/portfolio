@@ -1,5 +1,23 @@
 # Direção de design — identidade preservada
 
+## Hero Reimagined — prancha "Pilha" (Etapa 11.1)
+
+Candidato aguardando aprovação artística do proprietário. Vale para o hero das duas homes; as demais seções, os estudos e o laboratório seguem as direções registradas abaixo.
+
+- Ideia: a assinatura "Da interface ao hardware" vira a própria figura. Uma torre axonométrica de quatro estratos — interface, serviços, dados, computação — lida de cima para baixo, atravessada por um condutor lima. O objeto é uma metáfora esculpida, não um diagrama de arquitetura nem hardware literal.
+- Composição editorial: o nome é o título da capa, em dois andares, e fica uma camada atrás da escultura; em repouso os dois se tocam e, quando um estrato gira ou a torre se fecha, ela passa na frente das letras. Tudo no palco é medido em unidades do corpo do nome (`--mast`), para que nome, torre e chamadas mantenham a mesma relação em qualquer largura. Chamadas 01–04 à direita, ligadas aos estratos por fios de 1 px desenhados no próprio canvas. Marcas de corte nos cantos; título da figura no alto, controles discretos no pé.
+- Hierarquia de cor: preto domina; lima é a cor do nome, da ação principal e do condutor; cada estrato tem um único acento (branco quente → lima → amarelo → magenta, do mais próximo da pessoa ao mais próximo da máquina); magenta fora da torre aparece só no ponto final do nome e na régua da assinatura. Sem gradientes, brilho, vidro ou partículas.
+- Desenho "duas chapas": cor chapada + retícula de pontos ancorada na face do objeto (gira com ele, não desliza na tela), com antialiasing analítico e limite de banda; contorno de largura constante em pixels; nenhuma linha abaixo de ~1,2 px do dispositivo. A retícula só entra nas sombras das peças claras e nas luzes das peças escuras.
+- Personalidade por estrato: Interface é uma janela em pé com grade de layout, cartões e um cartão lima destacado; Serviços é um barramento em anel com módulos heterogêneos e uma gaiola aberta; Dados é uma bandeja com racks de lâminas, pilha de discos e régua de índice; Computação é o substrato com pinos, aletas e a matriz de células que disparam.
+- Movimento com sentido: o ciclo de requisição (11,5 s) desce da interface à computação e a resposta sobe de volta. Cada estrato acorda quando a requisição chega (onda de atividade, quarto de volta com mola), um pulso percorre o condutor e a legenda correspondente acende; quando chega à computação, o ponto final do nome pulsa uma vez. Nada gira sem motivo: a deriva de câmera é lenta e limitada.
+- Entrada (≈ 2,3 s, sem bloquear leitura nem links): o nome sobe com a chapa magenta fora de registro e acerta em três passos; o núcleo condensa peça a peça, base primeiro, fica um instante montado e então abre; as chamadas e os fios entram por último. Só opacidade, transform, clip e sombra de texto.
+- Interação sem painel: arrastar gira (com inércia e retorno à pose), tocar/clicar alterna montado/explodido, apontar para um estrato ou para sua legenda o isola, e três alternâncias de texto (Explodido, Malha, Movimento) cobrem os estados. Cada gesto tem equivalente por teclado.
+- Mobile e tablet têm composição própria: a torre corre ao lado do texto, vaza pela margem direita e as chamadas viram uma legenda em grade; não é a prancha desktop reduzida.
+- Tecnologia: WebGL2 com renderizador e shaders próprios, sem biblioteca, apenas no hero. A restrição a Canvas 2D e a regra de bitmap fixo da Etapa 09 continuam valendo para o laboratório toroidal, que não foi tocado. A resolução do hero acompanha a caixa real em pixels do dispositivo, com orçamento de pixels e regulador.
+- Degradação: sem JavaScript, sem WebGL2 ou com WebGL só por software, a mesma figura aparece como imagem estática gerada pelo próprio renderizador; com movimento reduzido, um quadro estático interativo sem laço contínuo. O layout é idêntico nos três casos.
+- Estilos isolados em hero/hero.css, carregado só pelas homes; do style.css compartilhado saíram apenas as regras do hero anterior.
+- Justificativa da escolha entre três estudos, capturas, sequências e medições: [evidence/hero-reimagined](evidence/hero-reimagined/README.md).
+
 ## Internacionalização — Etapa 10
 
 - Preservar identidade, composição do hero, paleta, fontes, ritmo e diagramas dos estudos. Inglês natural pode mudar quebras e alturas; não reduzir conteúdo técnico para imitar a quantidade de linhas portuguesa.
@@ -9,7 +27,7 @@
 
 ## Nó toroidal — laboratório de computação gráfica (Etapa 09)
 
-- Preservar a matriz visual do hero: canvas620×430, centro(325,209), orientação inicial, paleta, retícula5px, marcas e faixas fora de registro. Link discreto Como funciona e reset ficam sob a legenda, sem alterar a caixa do hero ou o canvas.
+- (Desde a Etapa 11.1 este item descreve o laboratório; o hero das homes tem direção própria, acima.) Preservar a matriz visual do visualizador: canvas620×430, centro(325,209), orientação inicial, paleta, retícula5px, marcas e faixas fora de registro. Link discreto Como funciona e reset ficam sob a legenda, sem alterar a caixa do hero ou o canvas.
 - O estudo em lab/toroidal-knot reutiliza case-study.css intacto e as três fontes. Abertura preta/lima, bancada em preto, seis capítulos em papel e fechamento de arquitetura em preto. Texto de leitura e equações nativas, sem rasterizar conteúdo matemático.
 - Cinco estágios: curva, seções, malha, cinza iluminado e retícula. A mesma geometria/projeção do hero; callbacks e controles específicos só no laboratório. Normais amarelas selecionadas nos modos Malha/Superfície, com representação e limites explicados.
 - Diagramas SVG estáticos mostram sinais periódicos, referencial e costura, além da comparação cinza/máscara/magenta. Versões verticais para320–600px evitam reduzir rótulos desktop até ficarem ilegíveis. Conteúdo e diagramas permanecem sem JS; imagem original é o fallback.

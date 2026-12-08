@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-08T15:56:15.461Z",
+  "method": "12 s de animação contínua por configuração, após a entrada; PT home; Chrome headless com GPU real (fonte de quadros sintética, sem monitor); CPU desacelerada 6× via CDP",
+  "environment": {
+    "renderer": "ANGLE (AMD, AMD Radeon RX 7700 XT (0x0000747E) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "samples": 4,
+    "shadow": 2048,
+    "timer": true,
+    "instances": 326,
+    "scale": 1.0000406388426057,
+    "budget": 3600000,
+    "live": true,
+    "settled": false,
+    "trial": false,
+    "css": [
+      768.96875,
+      825.59375
+    ],
+    "buffer": [
+      769,
+      826
+    ],
+    "os": "Windows_NT 10.0.26300 x64",
+    "cpu": "AMD Ryzen 7 5800X 8-Core Processor",
+    "chrome": "158.0.8127.108",
+    "headless": true
+  },
+  "rows": [
+    {
+      "config": "1440×900 @1x",
+      "cpuThrottle": 6,
+      "viewport": [
+        1440,
+        900,
+        1
+      ],
+      "canvasCss": [
+        769,
+        825.6
+      ],
+      "buffer": [
+        769,
+        826
+      ],
+      "megapixels": 0.64,
+      "bufferPerCssPixel": 1,
+      "budgetMP": 3.6,
+      "msaaSamples": 4,
+      "seconds": 12.01,
+      "frames": 1439,
+      "framesPerSecond": 119.8,
+      "frameIntervalMs": {
+        "n": 1439,
+        "p50": 8.3,
+        "p95": 8.4,
+        "p99": 8.5,
+        "max": 16.7,
+        "mean": 8.345
+      },
+      "scriptPerFrameMs": {
+        "n": 1439,
+        "p50": 0.4,
+        "p95": 0.6,
+        "p99": 0.7,
+        "max": 1.7,
+        "mean": 0.413
+      },
+      "gpuPerFrameMs": {
+        "n": 1440,
+        "p50": 0.087,
+        "p95": 0.096,
+        "p99": 0.739,
+        "max": 4.71,
+        "mean": 0.119
+      },
+      "over20ms": 0,
+      "over33ms": 0,
+      "mainThreadPercent": {
+        "task": 19.06,
+        "script": 5.9,
+        "layout": 0.09,
+        "style": 0.82
+      },
+      "jsHeapMB": 3.32,
+      "jsHeapDeltaMB": 0.54,
+      "errors": []
+    },
+    {
+      "config": "1440×900 @2x (Retina)",
+      "cpuThrottle": 6,
+      "viewport": [
+        1440,
+        900,
+        2
+      ],
+      "canvasCss": [
+        769,
+        825.6
+      ],
+      "buffer": [
+        1538,
+        1651
+      ],
+      "megapixels": 2.54,
+      "bufferPerCssPixel": 2,
+      "budgetMP": 3.6,
+      "msaaSamples": 4,
+      "seconds": 12,
+      "frames": 1438,
+      "framesPerSecond": 119.8,
+      "frameIntervalMs": {
+        "n": 1438,
+        "p50": 8.3,
+        "p95": 8.4,
+        "p99": 8.5,
+        "max": 16.7,
+        "mean": 8.345
+      },
+      "scriptPerFrameMs": {
+        "n": 1438,
+        "p50": 0.4,
+        "p95": 0.6,
+        "p99": 0.9,
+        "max": 1.4,
+        "mean": 0.4
+      },
+      "gpuPerFrameMs": {
+        "n": 1439,
+        "p50": 0.162,
+        "p95": 0.169,
+        "p99": 0.473,
+        "max": 6.368,
+        "mean": 0.184
+      },
+      "over20ms": 0,
+      "over33ms": 0,
+      "mainThreadPercent": {
+        "task": 21.02,
+        "script": 5.86,
+        "layout": 0.08,
+        "style": 0.89
+      },
+      "jsHeapMB": 2.72,
+      "jsHeapDeltaMB": 0.004,
+      "errors": []
+    },
+    {
+      "config": "390×844 @3x",
+      "cpuThrottle": 6,
+      "viewport": [
+        390,
+        844,
+        3
+      ],
+      "canvasCss": [
+        208.8,
+        408
+      ],
+      "buffer": [
+        626,
+        1224
+      ],
+      "megapixels": 0.77,
+      "bufferPerCssPixel": 2.998,
+      "budgetMP": 2.4,
+      "msaaSamples": 4,
+      "seconds": 12,
+      "frames": 1438,
+      "framesPerSecond": 119.8,
+      "frameIntervalMs": {
+        "n": 1438,
+        "p50": 8.3,
+        "p95": 8.4,
+        "p99": 8.5,
+        "max": 16.7,
+        "mean": 8.345
+      },
+      "scriptPerFrameMs": {
+        "n": 1438,
+        "p50": 0.3,
+        "p95": 0.5,
+        "p99": 0.7,
+        "max": 1.4,
+        "mean": 0.328
+      },
+      "gpuPerFrameMs": {
+        "n": 1439,
+        "p50": 0.101,
+        "p95": 0.109,
+        "p99": 0.4,
+        "max": 2.516,
+        "mean": 0.111
+      },
+      "over20ms": 0,
+      "over33ms": 0,
+      "mainThreadPercent": {
+        "task": 20.69,
+        "script": 5.13,
+        "layout": 0.12,
+        "style": 0.86
+      },
+      "jsHeapMB": 3.51,
+      "jsHeapDeltaMB": 0.316,
+      "errors": []
+    }
+  ]
+}
