@@ -33,7 +33,7 @@
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="style.css?v=estudo-05" />
     <script src="app.js?v=projetos-03" defer></script>
-    <script src="malha.js" defer></script>
+    <script type="module" src="malha.js"></script>
   </head>
   <body>
     <svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -190,6 +190,10 @@
                 </button>
               </div>
             </figcaption>
+            <div class="mesh-details">
+              <a href="lab/toroidal-knot/">Como funciona <span aria-hidden="true">↗</span></a>
+              <button type="button" data-mesh-reset hidden>Restaurar posição</button>
+            </div>
             <p id="mesh-help" class="sr-only">
               Arraste a figura ou use as setas do teclado para girá-la. A tecla
               Home restaura a posição inicial.

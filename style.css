@@ -1684,3 +1684,11 @@ h3 {
   letter-spacing: 0;
   color: var(--sub);
 }
+
+/* Etapa 09: links under the existing caption; canvas and hero geometry stay fixed. */
+.mesh-study { position: relative; }
+.mesh-details { position: absolute; top: 100%; left: 9%; right: 5%; display: flex; justify-content: space-between; gap: .6rem; font: 500 .7rem/1.4 var(--mono); color: var(--sub); }
+.mesh-details a, .mesh-details button { min-height: 32px; display: inline-flex; align-items: center; padding: .35rem 0; }
+.mesh-details a { text-decoration: underline; text-underline-offset: .2em; }
+.mesh-details button { background: none; border: 0; font: inherit; }
+.mesh-details a:hover, .mesh-details button:hover { color: var(--lime); }
