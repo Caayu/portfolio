@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-08T00:00:31.869Z",
+  "sourceCommit": "e56db49a975b6abef84792e0a403c4dfabc54999",
+  "sourceStatus": "",
+  "portfolioBase": "f006f9586d697098a9f75552f842c07d093e9af8",
+  "tags": [],
+  "tagsCheck": "git ls-remote --tags origin: sucesso, saída vazia",
+  "releases": [],
+  "releaseCheck": "Conector GitHub GET /repos/Caayu/cerne-dev/releases: []",
+  "inspection": "Somente leitura de fontes, relatórios e imagens; nenhuma instalação, build, suíte ou execução do Cerne."
+}

@@ -90,3 +90,13 @@ Paleta e fontes originais, HTML/CSS nativos, conteúdo completo sem JavaScript e
 - Capturas HD-2D são históricas e rotuladas, sem alegar que mostram todo upgrade atual. Nenhuma imagem gerada. O jogo e vídeos não são carregados automaticamente.
 - A home recebe somente um CTA na prancha Fazendinha; Jogar, GitHub, imagem e identidade preservados. Hero, histórico profissional e estudo da AGI não são redesenhados.
 - Texto completo e índice em HTML, sem JavaScript. As mesmas regras de foco e tabela responsiva da Etapa 05 são reaproveitadas. Métricas da publicação são separadas dos registros históricos de desempenho do jogo.
+
+## Cerne — caderno de investigação computacional (Etapa 07)
+
+- Reutiliza case-study.css intacto. Extensões locais em projects/cerne/cerne.css: papel verde discreto, retícula de caderno apenas nos diagramas, verde escuro de anotação e régua lima. Fontes, preto/papel e linguagem Caayu preservados.
+- Ritmo editorial: questão educacional → lugares de execução → evidências de aprendizagem → três experimentos → toolchain → sessão GDB → método de benchmark → decisões → limites/autoria. O conteúdo científico organiza a composição, sem dashboard de métricas nem réplica interativa do produto.
+- Quatro diagramas HTML/CSS: arquitetura com fronteiras navegador/host/container/rede; evidências independentes e ciclo de revisão; compilação/linking/execução/relatório; controle e observação do GDB. Ordem de leitura linear e responsiva, sem biblioteca ou JavaScript.
+- Gráfico estático com dados reais de um único ensaio Ryzen: barras com zero e escala comum, valores e intervalos também em texto/tabela. Não comparar com os números Apple da screenshot histórica adjacente. Modelos didáticos e hipóteses recebem rótulo próprio.
+- Cinco capturas originais WebP de fases anteriores, sem recorte/reencodificação, e um detalhe real do debugger para ampliação. Legendas registram versão e contexto. Não foram criadas imagens artificiais ou dados cenográficos. Tela pequena oferece acesso ao original para leitura em zoom.
+- Home recebe CTA na prancha existente. position:relative apenas na cerne-aside resolve a legenda posicionada que interceptava cliques no desktop, sem mudança de tamanho ou CSS compartilhado. GitHub direto preservado; nenhuma demo pública criada.
+- Hero, histórico profissional, AGI Engine e Vale Verde preservados. Navegação e conteúdo estáticos; animações e dependências novas não foram introduzidas. Lighthouse do portfólio é evidência separada da validação histórica do Cerne.

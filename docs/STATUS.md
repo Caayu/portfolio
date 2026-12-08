@@ -1,5 +1,16 @@
 # Status — Portfolio 2.0
 
+## Etapa 07 — concluída na branch; não publicada
+
+- Data: 2026-12-07 (America/Sao_Paulo). Branch feat/portfolio-v2, base aprovada f006f9586d697098a9f75552f842c07d093e9af8. Commit de entrega: o que contém esta seção.
+- projects/cerne/index.html: nove capítulos estáticos, quatro diagramas HTML/CSS, três Workbenches comprovados, execução C++ por três rotas, GDB real, método de benchmark e gráfico extraído do JSON Ryzen. Cinco capturas históricas reais e um detalhe, com origem e versão. case-study.css intacto; extensões apenas em projects/cerne/cerne.css.
+- Cerne analisado somente em leitura: main e56db49a975b6abef84792e0a403c4dfabc54999. Validação recente Windows ad1e865 tem oito portões PASS históricos; Fase 3 Windows c901be6 e Apple f6eae90 separados. Sem tags/releases encontradas; package.json 0.2.0 e critérios de mérito/editoriais abertos. Windows 11 x64 é o alvo principal mantido. Nenhuma suíte do Cerne reexecutada. [Fontes e limites](evidence/etapa-07/CERNE_SOURCES.md).
+- Três decisões: conteúdo/motor/persistência separados; consentimento nativo versus isolamento explícito; correção e preservação das amostras no benchmark. Container.remove() documentado com corrida medida, correção, validação histórica e vínculo causal inferido com a asserção original não reproduzida. Desenvolvimento independente assistido por IA explicitado.
+- Home: CTA adicionado à prancha existente, GitHub direto preservado. position:relative local no aside evita que a legenda intercepte cliques. Hero/topo idênticos em pixels nos cinco tamanhos; histórico, CSS compartilhado, scripts e os dois estudos anteriores intactos. 309 arquivos existentes preservados, com normalização LF/CRLF para textos e comparação binária dos assets.
+- Home, Cerne, AGI e Vale Verde passaram nos cinco viewports e sem JS: sem overflow, erros/avisos de console ou falhas de recursos. Teclado/foco/âncoras e reduced motion verificados; 41 URLs externas 200 e dez URLs internas do Cerne 200 sob /portfolio/. 43 screenshots, com inspeção das aberturas nos cinco e recortes editoriais. [Relatório](evidence/etapa-07/README.md).
+- Lighthouse, mesma metodologia aprovada (três execuções por página/perfil): home mobile/desktop Performance 100/100, demais categorias 100; CLS 0,018383/0,009747 e LCP 981/417 ms. Cerne mobile/desktop Performance 99/100, demais categorias 100; CLS 0/0,030093 e LCP 1.881/624 ms. TBT mediano 23/0 ms no Cerne. Todas as execuções cumprem P≥95 e CLS<0,05; sem run warnings. Medições locais do portfólio, não do Cerne nem de produção. Lighthouse anterior não repetido: regressões aprovadas e arquivos compartilhados intactos.
+- STATUS, ROADMAP, CONTENT_PENDING e DESIGN_DIRECTION atualizados. Pendências editoriais anteriores preservadas. Commit e push restritos a origin/feat/portfolio-v2, sem merge, publicação, modificação do Cerne ou início da Etapa 08.
+
 ## Etapa 06 — concluída na branch; não publicada
 
 - Data: 2026-12-07. Branch feat/portfolio-v2, base aprovada f0cbf88fbaf14efa93aa1cc3c089213f6d22808b. Commit de entrega: o que contém esta seção.

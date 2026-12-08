@@ -1,0 +1,131 @@
+{
+  "sourceCommit": "e56db49a975b6abef84792e0a403c4dfabc54999",
+  "path": "docs/fase-3/resultados/investigacao-1-inicial-win32-x64.cerne-benchmark.json",
+  "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/docs/fase-3/resultados/investigacao-1-inicial-win32-x64.cerne-benchmark.json",
+  "sha256": "4c978ab76e5e476a5dd5a749f37905779a842cf7f52eba943802d61641fd37b2",
+  "producedAt": "2026-12-04T08:10:05.553Z",
+  "id": "b3e397ca-5a14-4324-bf33-10651e6ba7c3",
+  "environment": {
+    "os": {
+      "platform": "win32",
+      "release": "10.0.26300",
+      "name": "Microsoft Windows 11 Pro"
+    },
+    "machine": {
+      "cpu": "AMD Ryzen 7 5800X 8-Core Processor",
+      "arch": "x64",
+      "logicalCores": 16,
+      "memoryBytes": 34280906752,
+      "physicalCores": 8,
+      "groups": [
+        {
+          "name": "núcleos",
+          "physical": 8,
+          "logical": 16
+        }
+      ],
+      "cacheLineBytes": null,
+      "fingerprint": "6b3159814bdee839"
+    },
+    "modality": "native",
+    "toolchain": {
+      "family": "clang",
+      "name": "clang version 22.1.3 (https://github.com/llvm/llvm-project e9846648fd6183ee6d8cbdb4502213fcf902a211) (x86_64-pc-windows-msvc)",
+      "target": "x86_64-pc-windows-msvc"
+    },
+    "simd": [
+      "sse2",
+      "sse4.1",
+      "avx",
+      "avx2"
+    ],
+    "conditions": [
+      {
+        "label": "Plano de energia",
+        "value": "Alto desempenho"
+      }
+    ]
+  },
+  "plan": {
+    "rounds": 10,
+    "samples": 5,
+    "iterations": 0,
+    "warmupMs": 120,
+    "minRegionMs": 5,
+    "order": "random",
+    "orderSeed": 1
+  },
+  "hashes": {
+    "harness": "b06888099355d5fe6140ef927de9e70752dbe2eecb4d47b9ce956ee0ed4f21ab",
+    "shared": "ae30189c11a87a6d6639295eb30a051f92dd800cbf4727d5891828c51e517988",
+    "variants": {
+      "pares": "d8325eca56fc806eb9a2895a83560f1aaa9eca71bf5ad9b9323781703ef04b70",
+      "grade": "fedc53e3e8a2e401828896b7a9f9ca03f20d582105d1f83e5c5bef54f44a1270",
+      "varredura": "6470eebcb5ff5cb76dca19e102b1003365b1d46e30fc74b5991b205a4f892eb4"
+    }
+  },
+  "point": {
+    "n": 512,
+    "threads": 1,
+    "arg": 0
+  },
+  "checks": [
+    {
+      "variant": "pares",
+      "calculatedMedianNs": 103939.28571428571,
+      "recorded": {
+        "point": 2,
+        "variant": "pares",
+        "medianNs": 103939.28571428571,
+        "ci": {
+          "low": 101939.28571428571,
+          "high": 104272.32142857142
+        },
+        "speedup": null
+      },
+      "rounds": 10,
+      "samples": 50
+    },
+    {
+      "variant": "grade",
+      "calculatedMedianNs": 30266.57894736842,
+      "recorded": {
+        "point": 2,
+        "variant": "grade",
+        "medianNs": 30266.57894736842,
+        "ci": {
+          "low": 30026.052631578947,
+          "high": 30500.789473684214
+        },
+        "speedup": {
+          "value": 3.4341273222530124,
+          "low": 3.3622595560691746,
+          "high": 3.4636493099576646
+        }
+      },
+      "rounds": 10,
+      "samples": 50
+    },
+    {
+      "variant": "varredura",
+      "calculatedMedianNs": 38093.33333333333,
+      "recorded": {
+        "point": 2,
+        "variant": "varredura",
+        "medianNs": 38093.33333333333,
+        "ci": {
+          "low": 37995.333333333336,
+          "high": 38407.333333333336
+        },
+        "speedup": {
+          "value": 2.728542677133857,
+          "low": 2.672636843020895,
+          "high": 2.739398480332039
+        }
+      },
+      "rounds": 10,
+      "samples": 50
+    }
+  ],
+  "note": "Recalculadas apenas as medianas do artefato; nenhum benchmark novo. Intervalos e razões atribuídos a derived do JSON original; o bruto permanece na fonte fixada."
+}

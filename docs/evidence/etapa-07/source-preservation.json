@@ -1,0 +1,1584 @@
+{
+  "base": "f006f9586d697098a9f75552f842c07d093e9af8",
+  "homeOnlyChange": "4-line CTA plus position:relative on Cerne aside to keep caption from intercepting links; all other bytes normalized LF match",
+  "unchangedExistingFiles": 309,
+  "files": [
+    {
+      "path": ".nojekyll",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "app.js",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "assets/BarlowCondensed-OFL.txt",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "assets/IBMPlexMono-OFL.txt",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "assets/SpaceGrotesk-OFL.txt",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "assets/agi-engine/collision-1600.webp",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "assets/agi-engine/collision-800.webp",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "assets/agi-engine/lab-960.webp",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "assets/agi-engine/village-1600.webp",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "assets/agi-engine/village-800.webp",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "assets/caayu-cartaz.jpg",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "assets/cerne.webp",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "assets/engine.webp",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "assets/fazendinha.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "assets/material.webp",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "assets/mono.ttf",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "assets/no-toroidal.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "assets/poster.ttf",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "assets/space.ttf",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "assets/vale-verde.webp",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "assets/vale-verde/farm.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "assets/vale-verde/hd2d-morning.webp",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "assets/vale-verde/hd2d-winter.webp",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "assets/vale-verde/house.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "assets/vendaguard-acoes.webp",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "assets/vendaguard-componentes.jpg",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "assets/vendaguard.svg",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "case-study.css",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/AUDIT.md",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/PERFORMANCE_BASELINE.md",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/1440x900-full.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/1440x900.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/1920x1080-full.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/1920x1080.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/320x568-full.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/320x568.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/390x844-full.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/390x844.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/768x1024-full.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/768x1024.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/browser-audit.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-02/README.md",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-02/browser-checks.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-02/fallback-geometry-antes.txt",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-02/fallback-geometry.txt",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-02/lighthouse-antes-desktop.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-02/lighthouse-antes-mobile.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-02/lighthouse-compare.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-02/lighthouse-depois-desktop.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-02/lighthouse-depois-mobile.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-02/screens/1440x900-full.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-02/screens/1440x900.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-02/screens/1920x1080-full.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-02/screens/1920x1080.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-02/screens/320x568-full.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-02/screens/320x568.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-02/screens/390x844-full.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-02/screens/390x844-sem-js.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-02/screens/390x844.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-02/screens/768x1024-full.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-02/screens/768x1024.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-02/tools/checks.mjs",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-02/tools/diag.mjs",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-02/tools/lh-compare-sim.mjs",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-02/tools/lh-compare.mjs",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-02/tools/serve2.mjs",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-02/tools/shots.mjs",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-03/README.md",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-03/browser-checks.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-03/lighthouse-compare.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-03/lighthouse-depois-desktop.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-03/lighthouse-depois-mobile.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-03/refino-vendaguard/antes-1440x900.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-03/refino-vendaguard/antes-390x844.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-03/refino-vendaguard/depois-1440x900.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-03/refino-vendaguard/depois-1920x1080.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-03/refino-vendaguard/depois-320x568.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-03/refino-vendaguard/depois-390x844.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-03/refino-vendaguard/depois-768x1024.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-03/refino-vendaguard/lighthouse-compare.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-03/screens/1440x900-full.jpg",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-03/screens/1440x900-sem-js.jpg",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-03/screens/1440x900.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-03/screens/1920x1080-full.jpg",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-03/screens/1920x1080.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-03/screens/320x568-full.jpg",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-03/screens/320x568.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-03/screens/390x844-full.jpg",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-03/screens/390x844-sem-js.jpg",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-03/screens/390x844.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-03/screens/768x1024-full.jpg",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-03/screens/768x1024.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-03/screens/antes-1440x900-projetos.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-03/screens/antes-1920x1080-projetos.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-03/screens/antes-320x568-projetos.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-03/screens/antes-390x844-projetos.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-03/screens/antes-768x1024-projetos.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-03/tools/checks3.mjs",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-03/tools/crop.mjs",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-03/tools/lh-compare-sim.mjs",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-03/tools/mkimg.mjs",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-03/tools/serve2.mjs",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-03/tools/shot-el.mjs",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-03/tools/shots3.mjs",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-04/README.md",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-04/browser-checks.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-04/lighthouse-compare.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-04/lighthouse-depois-desktop.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-04/lighthouse-depois-mobile.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-04/refino-conteudo/README.md",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-04/refino-conteudo/browser-checks.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-04/refino-conteudo/lighthouse-compare.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-04/refino-conteudo/lighthouse-depois-desktop.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-04/refino-conteudo/lighthouse-depois-mobile.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-04/refino-conteudo/nkey/1440x900.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-04/refino-conteudo/nkey/1920x1080.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-04/refino-conteudo/nkey/320x568.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-04/refino-conteudo/nkey/390x844.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-04/refino-conteudo/nkey/768x1024.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-04/refino-conteudo/nkey/checks.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-04/refino-conteudo/no-js-technologies.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-04/refino-conteudo/screens/1440x900-experiencia.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-04/refino-conteudo/screens/1440x900-sem-js.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-04/refino-conteudo/screens/1440x900-tecnologias.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-04/refino-conteudo/screens/1920x1080-experiencia.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-04/refino-conteudo/screens/1920x1080-tecnologias.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-04/refino-conteudo/screens/320x568-experiencia.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-04/refino-conteudo/screens/320x568-tecnologias.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-04/refino-conteudo/screens/390x844-experiencia.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-04/refino-conteudo/screens/390x844-sem-js.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-04/refino-conteudo/screens/390x844-tecnologias.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-04/refino-conteudo/screens/768x1024-experiencia.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-04/refino-conteudo/screens/768x1024-tecnologias.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-04/refino-conteudo/source-preservation.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-04/refino-conteudo/tools/checks41.mjs",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-04/screens/1440x900-experiencia.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-04/screens/1440x900-sem-js.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-04/screens/1920x1080-experiencia.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-04/screens/320x568-experiencia.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-04/screens/390x844-experiencia.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-04/screens/390x844-sem-js.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-04/screens/768x1024-experiencia.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-04/source-preservation.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-04/tools/checks4.mjs",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-04/tools/lh-compare-sim.mjs",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-04/tools/serve2.mjs",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-05/AGI_ENGINE_SOURCES.md",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-05/README.md",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-05/SOURCE_EXCERPTS.md",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-05/branches.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-05/broadphase-v040-reference.csv",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-05/browser-checks-case-final.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-05/browser-checks.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-05/external-links.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-05/images.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-05/initial-case-mobile-1.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-05/lh-case-desktop-1.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-05/lh-case-desktop-2.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-05/lh-case-desktop-3.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-05/lh-case-mobile-1.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-05/lh-case-mobile-2.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-05/lh-case-mobile-3.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-05/lh-home-desktop-1.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-05/lh-home-desktop-2.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-05/lh-home-desktop-3.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-05/lh-home-mobile-1.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-05/lh-home-mobile-2.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-05/lh-home-mobile-3.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-05/lighthouse-compare.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-05/lighthouse-initial.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-05/recent-commits.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/case-1440x900-architecture.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/case-1440x900-demo.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/case-1440x900-full.jpg",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/case-1440x900-no-js.jpg",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/case-1440x900-performance.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/case-1440x900-pipeline.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/case-1440x900-validation.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/case-1440x900.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/case-1920x1080-architecture.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/case-1920x1080-demo.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/case-1920x1080-full.jpg",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/case-1920x1080-performance.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/case-1920x1080-pipeline.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/case-1920x1080.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/case-320x568-architecture.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/case-320x568-demo.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/case-320x568-full.jpg",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/case-320x568-performance.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/case-320x568-pipeline.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/case-320x568-validation.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/case-320x568.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/case-390x844-architecture.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/case-390x844-demo.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/case-390x844-full.jpg",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/case-390x844-no-js.jpg",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/case-390x844-performance.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/case-390x844-pipeline.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/case-390x844.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/case-768x1024-architecture.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/case-768x1024-demo.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/case-768x1024-full.jpg",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/case-768x1024-performance.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/case-768x1024-pipeline.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/case-768x1024.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/home-1440x900-agi.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/home-1440x900-full.jpg",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/home-1440x900.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/home-1920x1080-agi.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/home-1920x1080-full.jpg",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/home-1920x1080.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/home-320x568-agi.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/home-320x568-full.jpg",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/home-320x568.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/home-390x844-agi.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/home-390x844-full.jpg",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/home-390x844.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/home-768x1024-agi.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/home-768x1024-full.jpg",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/screens/home-768x1024.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-05/source-preservation.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-05/tools/agi-images.mjs",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-05/tools/checks5.mjs",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-05/tools/lighthouse5.mjs",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-05/tools/links5.mjs",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-05/tools/preservation5.mjs",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-05/tools/serve5.mjs",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-05/tools/shots-final5.mjs",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-06/README.md",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-06/SOURCE_EXCERPTS.md",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-06/VALE_VERDE_SOURCES.md",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-06/branches.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-06/browser-checks.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-06/external-links.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-06/game/publication.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-06/hd2d-ci.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-06/lh-home-desktop-1.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-06/lh-home-desktop-2.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-06/lh-home-desktop-3.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-06/lh-home-mobile-1.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-06/lh-home-mobile-2.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-06/lh-home-mobile-3.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-06/lh-vale-verde-desktop-1.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-06/lh-vale-verde-desktop-2.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-06/lh-vale-verde-desktop-3.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-06/lh-vale-verde-mobile-1.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-06/lh-vale-verde-mobile-2.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-06/lh-vale-verde-mobile-3.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-06/lighthouse-compare.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/agi-engine-1440x900.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/agi-engine-1920x1080.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/agi-engine-320x568.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/agi-engine-390x844.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/agi-engine-768x1024.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/chapter-arquitetura-1440.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/chapter-arquitetura-390.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/chapter-arte-1440.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/chapter-arte-390.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/chapter-demonstracao-1440.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/chapter-demonstracao-390.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/chapter-persistencia-1440.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/chapter-persistencia-390.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/chapter-sistemas-1440.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/chapter-sistemas-390.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/home-1440x900.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/home-1920x1080.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/home-320x568.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/home-390x844.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/home-768x1024.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/home-farm-1440x900.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/home-farm-1920x1080.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/home-farm-320x568.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/home-farm-390x844.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/home-farm-768x1024.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/vale-verde-1440x900-full.jpg",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/vale-verde-1440x900.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/vale-verde-1920x1080-full.jpg",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/vale-verde-1920x1080.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/vale-verde-320x568-full.jpg",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/vale-verde-320x568.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/vale-verde-390-no-js.jpg",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/vale-verde-390x844-full.jpg",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/vale-verde-390x844.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/vale-verde-768x1024-full.jpg",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/screens/vale-verde-768x1024.png",
+      "identical": true,
+      "binary": true
+    },
+    {
+      "path": "docs/evidence/etapa-06/source-preservation.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-06/tools/checks6.mjs",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-06/tools/inspect-game6.mjs",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-06/tools/lh6-run.mjs",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-06/tools/lighthouse5.mjs",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-06/tools/links6.mjs",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-06/tools/preservation6.mjs",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-06/tools/serve5.mjs",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/etapa-06/workflow-runs.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/lighthouse-desktop.html",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/lighthouse-desktop.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/lighthouse-mobile.html",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/lighthouse-mobile.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/lighthouse-summary.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/publication.json",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/tools/README.md",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/tools/audit.mjs",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "docs/evidence/tools/lighthouse.mjs",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "favicon.svg",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "malha.js",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "projects/agi-engine/index.html",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "projects/vale-verde/index.html",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "projects/vale-verde/vale-verde.css",
+      "identical": true,
+      "binary": false
+    },
+    {
+      "path": "style.css",
+      "identical": true,
+      "binary": false
+    }
+  ],
+  "assets": [
+    {
+      "name": "aos-soa.webp",
+      "bytes": 88334,
+      "sha256": "441876a54016c9d14569fb00bfaa736013b40f2c845f8f358fb7744dddfd03ea"
+    },
+    {
+      "name": "cache.webp",
+      "bytes": 69714,
+      "sha256": "6b9c3a70a39fb76aa7d663bf320c2c4a91287d676df233f747894ec556674bb4"
+    },
+    {
+      "name": "debugger-detail.webp",
+      "bytes": 50296,
+      "sha256": "195be07ab5e91c19130f0c0c2531181b1eb16d74704d4e21fdc493f314e0f9d9"
+    },
+    {
+      "name": "debugger.webp",
+      "bytes": 125096,
+      "sha256": "f66fe72bbb0d5fe80627a5c91e138a54c34693e3cd6c054b9db64bc9748b56c4"
+    },
+    {
+      "name": "performance.webp",
+      "bytes": 81262,
+      "sha256": "cadd84ab7aefbd36b1f4fae2937afc69833e4ca870f504bfcbf6369d9ee5dd75"
+    },
+    {
+      "name": "transformacoes.webp",
+      "bytes": 72162,
+      "sha256": "1bb3ec33695dea7a00f5f80ab2e25f424f55b5d275dfad4da2b0bdae85db0a3f"
+    }
+  ]
+}

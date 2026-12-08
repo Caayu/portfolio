@@ -1,0 +1,3121 @@
+{
+  "date": "2026-12-08T00:17:12.761Z",
+  "browser": "158.0.8127.108",
+  "viewports": [
+    {
+      "w": 1920,
+      "h": 1080,
+      "pages": {
+        "home": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "assets/no-toroidal.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "assets/engine.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "assets/fazendinha.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "assets/cerne.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "assets/material.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "assets/vendaguard.svg",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "assets/vendaguard-acoes.webp",
+              "loaded": true,
+              "declared": true
+            }
+          ]
+        },
+        "cerne": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "../../assets/cerne/aos-soa.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/cerne/cache.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/cerne/transformacoes.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/cerne/debugger.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/cerne/performance.webp",
+              "loaded": true,
+              "declared": true
+            }
+          ],
+          "chapters": 9,
+          "anchors": [
+            {
+              "href": "#conteudo",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#motivacao",
+              "exists": true
+            },
+            {
+              "href": "#arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#aprendizagem",
+              "exists": true
+            },
+            {
+              "href": "#workbenches",
+              "exists": true
+            },
+            {
+              "href": "#execucao",
+              "exists": true
+            },
+            {
+              "href": "#debugger",
+              "exists": true
+            },
+            {
+              "href": "#performance",
+              "exists": true
+            },
+            {
+              "href": "#decisoes",
+              "exists": true
+            },
+            {
+              "href": "#validacao",
+              "exists": true
+            },
+            {
+              "href": "#fonte-base",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-aprendizagem",
+              "exists": true
+            },
+            {
+              "href": "#fonte-aprendizagem",
+              "exists": true
+            },
+            {
+              "href": "#fonte-editorial",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-workbenches",
+              "exists": true
+            },
+            {
+              "href": "#fonte-runtime",
+              "exists": true
+            },
+            {
+              "href": "#fonte-runtime",
+              "exists": true
+            },
+            {
+              "href": "#fonte-debugger",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-debugger",
+              "exists": true
+            },
+            {
+              "href": "#fonte-performance",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-performance",
+              "exists": true
+            },
+            {
+              "href": "#fonte-base",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-runtime",
+              "exists": true
+            },
+            {
+              "href": "#fonte-performance",
+              "exists": true
+            },
+            {
+              "href": "#fonte-validacao",
+              "exists": true
+            },
+            {
+              "href": "#conteudo",
+              "exists": true
+            }
+          ],
+          "keyboard": {
+            "links": 87,
+            "passed": 87
+          },
+          "embeds": 0
+        },
+        "agi-engine": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "../../assets/agi-engine/village-1600.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/agi-engine/collision-1600.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/agi-engine/lab-960.webp",
+              "loaded": true,
+              "declared": true
+            }
+          ],
+          "chapters": 9,
+          "anchors": [
+            {
+              "href": "#conteudo",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#visao",
+              "exists": true
+            },
+            {
+              "href": "#arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#rendering",
+              "exists": true
+            },
+            {
+              "href": "#fisica",
+              "exists": true
+            },
+            {
+              "href": "#performance",
+              "exists": true
+            },
+            {
+              "href": "#decisoes",
+              "exists": true
+            },
+            {
+              "href": "#demonstracao",
+              "exists": true
+            },
+            {
+              "href": "#validacao",
+              "exists": true
+            },
+            {
+              "href": "#autoria",
+              "exists": true
+            },
+            {
+              "href": "#fonte-base",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-estado",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-fisica",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-trs",
+              "exists": true
+            },
+            {
+              "href": "#fonte-fisica",
+              "exists": true
+            },
+            {
+              "href": "#fonte-broadphase",
+              "exists": true
+            },
+            {
+              "href": "#fonte-profiler",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-benchmark",
+              "exists": true
+            },
+            {
+              "href": "#fonte-perf01",
+              "exists": true
+            },
+            {
+              "href": "#fonte-broadphase",
+              "exists": true
+            },
+            {
+              "href": "#fonte-trs",
+              "exists": true
+            },
+            {
+              "href": "#fonte-profiler",
+              "exists": true
+            },
+            {
+              "href": "#fonte-testes",
+              "exists": true
+            },
+            {
+              "href": "#fonte-perf01",
+              "exists": true
+            },
+            {
+              "href": "#fonte-estado",
+              "exists": true
+            },
+            {
+              "href": "#conteudo",
+              "exists": true
+            }
+          ],
+          "keyboard": {
+            "links": 65,
+            "passed": 65
+          },
+          "embeds": 0
+        },
+        "vale-verde": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "../../assets/vale-verde/farm.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/vale-verde/farm.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/vale-verde/hd2d-morning.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/vale-verde/hd2d-winter.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/vale-verde/house.png",
+              "loaded": true,
+              "declared": true
+            }
+          ],
+          "chapters": 9,
+          "anchors": [
+            {
+              "href": "#conteudo",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#mundo",
+              "exists": true
+            },
+            {
+              "href": "#arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#sistemas",
+              "exists": true
+            },
+            {
+              "href": "#arte",
+              "exists": true
+            },
+            {
+              "href": "#persistencia",
+              "exists": true
+            },
+            {
+              "href": "#decisoes",
+              "exists": true
+            },
+            {
+              "href": "#performance",
+              "exists": true
+            },
+            {
+              "href": "#demonstracao",
+              "exists": true
+            },
+            {
+              "href": "#validacao",
+              "exists": true
+            },
+            {
+              "href": "#fonte-publicacao",
+              "exists": true
+            },
+            {
+              "href": "#fonte-estado",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-hd2d",
+              "exists": true
+            },
+            {
+              "href": "#fonte-sistemas",
+              "exists": true
+            },
+            {
+              "href": "#fonte-sistemas",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arte",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-save",
+              "exists": true
+            },
+            {
+              "href": "#fonte-save-hd2d",
+              "exists": true
+            },
+            {
+              "href": "#fonte-perf",
+              "exists": true
+            },
+            {
+              "href": "#fonte-testes",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#conteudo",
+              "exists": true
+            }
+          ],
+          "keyboard": {
+            "links": 77,
+            "passed": 77
+          },
+          "embeds": 0
+        }
+      }
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "pages": {
+        "home": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "assets/no-toroidal.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "assets/engine.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "assets/fazendinha.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "assets/cerne.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "assets/material.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "assets/vendaguard.svg",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "assets/vendaguard-acoes.webp",
+              "loaded": true,
+              "declared": true
+            }
+          ]
+        },
+        "cerne": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "../../assets/cerne/aos-soa.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/cerne/cache.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/cerne/transformacoes.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/cerne/debugger.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/cerne/performance.webp",
+              "loaded": true,
+              "declared": true
+            }
+          ],
+          "chapters": 9,
+          "anchors": [
+            {
+              "href": "#conteudo",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#motivacao",
+              "exists": true
+            },
+            {
+              "href": "#arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#aprendizagem",
+              "exists": true
+            },
+            {
+              "href": "#workbenches",
+              "exists": true
+            },
+            {
+              "href": "#execucao",
+              "exists": true
+            },
+            {
+              "href": "#debugger",
+              "exists": true
+            },
+            {
+              "href": "#performance",
+              "exists": true
+            },
+            {
+              "href": "#decisoes",
+              "exists": true
+            },
+            {
+              "href": "#validacao",
+              "exists": true
+            },
+            {
+              "href": "#fonte-base",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-aprendizagem",
+              "exists": true
+            },
+            {
+              "href": "#fonte-aprendizagem",
+              "exists": true
+            },
+            {
+              "href": "#fonte-editorial",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-workbenches",
+              "exists": true
+            },
+            {
+              "href": "#fonte-runtime",
+              "exists": true
+            },
+            {
+              "href": "#fonte-runtime",
+              "exists": true
+            },
+            {
+              "href": "#fonte-debugger",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-debugger",
+              "exists": true
+            },
+            {
+              "href": "#fonte-performance",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-performance",
+              "exists": true
+            },
+            {
+              "href": "#fonte-base",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-runtime",
+              "exists": true
+            },
+            {
+              "href": "#fonte-performance",
+              "exists": true
+            },
+            {
+              "href": "#fonte-validacao",
+              "exists": true
+            },
+            {
+              "href": "#conteudo",
+              "exists": true
+            }
+          ],
+          "keyboard": {
+            "links": 87,
+            "passed": 87
+          },
+          "embeds": 0
+        },
+        "agi-engine": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "../../assets/agi-engine/village-1600.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/agi-engine/collision-1600.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/agi-engine/lab-960.webp",
+              "loaded": true,
+              "declared": true
+            }
+          ],
+          "chapters": 9,
+          "anchors": [
+            {
+              "href": "#conteudo",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#visao",
+              "exists": true
+            },
+            {
+              "href": "#arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#rendering",
+              "exists": true
+            },
+            {
+              "href": "#fisica",
+              "exists": true
+            },
+            {
+              "href": "#performance",
+              "exists": true
+            },
+            {
+              "href": "#decisoes",
+              "exists": true
+            },
+            {
+              "href": "#demonstracao",
+              "exists": true
+            },
+            {
+              "href": "#validacao",
+              "exists": true
+            },
+            {
+              "href": "#autoria",
+              "exists": true
+            },
+            {
+              "href": "#fonte-base",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-estado",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-fisica",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-trs",
+              "exists": true
+            },
+            {
+              "href": "#fonte-fisica",
+              "exists": true
+            },
+            {
+              "href": "#fonte-broadphase",
+              "exists": true
+            },
+            {
+              "href": "#fonte-profiler",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-benchmark",
+              "exists": true
+            },
+            {
+              "href": "#fonte-perf01",
+              "exists": true
+            },
+            {
+              "href": "#fonte-broadphase",
+              "exists": true
+            },
+            {
+              "href": "#fonte-trs",
+              "exists": true
+            },
+            {
+              "href": "#fonte-profiler",
+              "exists": true
+            },
+            {
+              "href": "#fonte-testes",
+              "exists": true
+            },
+            {
+              "href": "#fonte-perf01",
+              "exists": true
+            },
+            {
+              "href": "#fonte-estado",
+              "exists": true
+            },
+            {
+              "href": "#conteudo",
+              "exists": true
+            }
+          ],
+          "keyboard": {
+            "links": 65,
+            "passed": 65
+          },
+          "embeds": 0
+        },
+        "vale-verde": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "../../assets/vale-verde/farm.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/vale-verde/farm.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/vale-verde/hd2d-morning.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/vale-verde/hd2d-winter.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/vale-verde/house.png",
+              "loaded": true,
+              "declared": true
+            }
+          ],
+          "chapters": 9,
+          "anchors": [
+            {
+              "href": "#conteudo",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#mundo",
+              "exists": true
+            },
+            {
+              "href": "#arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#sistemas",
+              "exists": true
+            },
+            {
+              "href": "#arte",
+              "exists": true
+            },
+            {
+              "href": "#persistencia",
+              "exists": true
+            },
+            {
+              "href": "#decisoes",
+              "exists": true
+            },
+            {
+              "href": "#performance",
+              "exists": true
+            },
+            {
+              "href": "#demonstracao",
+              "exists": true
+            },
+            {
+              "href": "#validacao",
+              "exists": true
+            },
+            {
+              "href": "#fonte-publicacao",
+              "exists": true
+            },
+            {
+              "href": "#fonte-estado",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-hd2d",
+              "exists": true
+            },
+            {
+              "href": "#fonte-sistemas",
+              "exists": true
+            },
+            {
+              "href": "#fonte-sistemas",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arte",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-save",
+              "exists": true
+            },
+            {
+              "href": "#fonte-save-hd2d",
+              "exists": true
+            },
+            {
+              "href": "#fonte-perf",
+              "exists": true
+            },
+            {
+              "href": "#fonte-testes",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#conteudo",
+              "exists": true
+            }
+          ],
+          "keyboard": {
+            "links": 77,
+            "passed": 77
+          },
+          "embeds": 0
+        }
+      }
+    },
+    {
+      "w": 768,
+      "h": 1024,
+      "pages": {
+        "home": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "assets/no-toroidal.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "assets/engine.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "assets/fazendinha.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "assets/cerne.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "assets/material.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "assets/vendaguard.svg",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "assets/vendaguard-acoes.webp",
+              "loaded": true,
+              "declared": true
+            }
+          ]
+        },
+        "cerne": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "../../assets/cerne/aos-soa.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/cerne/cache.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/cerne/transformacoes.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/cerne/debugger.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/cerne/performance.webp",
+              "loaded": true,
+              "declared": true
+            }
+          ],
+          "chapters": 9,
+          "anchors": [
+            {
+              "href": "#conteudo",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#motivacao",
+              "exists": true
+            },
+            {
+              "href": "#arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#aprendizagem",
+              "exists": true
+            },
+            {
+              "href": "#workbenches",
+              "exists": true
+            },
+            {
+              "href": "#execucao",
+              "exists": true
+            },
+            {
+              "href": "#debugger",
+              "exists": true
+            },
+            {
+              "href": "#performance",
+              "exists": true
+            },
+            {
+              "href": "#decisoes",
+              "exists": true
+            },
+            {
+              "href": "#validacao",
+              "exists": true
+            },
+            {
+              "href": "#fonte-base",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-aprendizagem",
+              "exists": true
+            },
+            {
+              "href": "#fonte-aprendizagem",
+              "exists": true
+            },
+            {
+              "href": "#fonte-editorial",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-workbenches",
+              "exists": true
+            },
+            {
+              "href": "#fonte-runtime",
+              "exists": true
+            },
+            {
+              "href": "#fonte-runtime",
+              "exists": true
+            },
+            {
+              "href": "#fonte-debugger",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-debugger",
+              "exists": true
+            },
+            {
+              "href": "#fonte-performance",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-performance",
+              "exists": true
+            },
+            {
+              "href": "#fonte-base",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-runtime",
+              "exists": true
+            },
+            {
+              "href": "#fonte-performance",
+              "exists": true
+            },
+            {
+              "href": "#fonte-validacao",
+              "exists": true
+            },
+            {
+              "href": "#conteudo",
+              "exists": true
+            }
+          ],
+          "keyboard": {
+            "links": 87,
+            "passed": 87
+          },
+          "embeds": 0
+        },
+        "agi-engine": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "../../assets/agi-engine/village-1600.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/agi-engine/collision-1600.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/agi-engine/lab-960.webp",
+              "loaded": true,
+              "declared": true
+            }
+          ],
+          "chapters": 9,
+          "anchors": [
+            {
+              "href": "#conteudo",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#visao",
+              "exists": true
+            },
+            {
+              "href": "#arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#rendering",
+              "exists": true
+            },
+            {
+              "href": "#fisica",
+              "exists": true
+            },
+            {
+              "href": "#performance",
+              "exists": true
+            },
+            {
+              "href": "#decisoes",
+              "exists": true
+            },
+            {
+              "href": "#demonstracao",
+              "exists": true
+            },
+            {
+              "href": "#validacao",
+              "exists": true
+            },
+            {
+              "href": "#autoria",
+              "exists": true
+            },
+            {
+              "href": "#fonte-base",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-estado",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-fisica",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-trs",
+              "exists": true
+            },
+            {
+              "href": "#fonte-fisica",
+              "exists": true
+            },
+            {
+              "href": "#fonte-broadphase",
+              "exists": true
+            },
+            {
+              "href": "#fonte-profiler",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-benchmark",
+              "exists": true
+            },
+            {
+              "href": "#fonte-perf01",
+              "exists": true
+            },
+            {
+              "href": "#fonte-broadphase",
+              "exists": true
+            },
+            {
+              "href": "#fonte-trs",
+              "exists": true
+            },
+            {
+              "href": "#fonte-profiler",
+              "exists": true
+            },
+            {
+              "href": "#fonte-testes",
+              "exists": true
+            },
+            {
+              "href": "#fonte-perf01",
+              "exists": true
+            },
+            {
+              "href": "#fonte-estado",
+              "exists": true
+            },
+            {
+              "href": "#conteudo",
+              "exists": true
+            }
+          ],
+          "keyboard": {
+            "links": 65,
+            "passed": 65
+          },
+          "embeds": 0
+        },
+        "vale-verde": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "../../assets/vale-verde/farm.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/vale-verde/farm.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/vale-verde/hd2d-morning.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/vale-verde/hd2d-winter.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/vale-verde/house.png",
+              "loaded": true,
+              "declared": true
+            }
+          ],
+          "chapters": 9,
+          "anchors": [
+            {
+              "href": "#conteudo",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#mundo",
+              "exists": true
+            },
+            {
+              "href": "#arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#sistemas",
+              "exists": true
+            },
+            {
+              "href": "#arte",
+              "exists": true
+            },
+            {
+              "href": "#persistencia",
+              "exists": true
+            },
+            {
+              "href": "#decisoes",
+              "exists": true
+            },
+            {
+              "href": "#performance",
+              "exists": true
+            },
+            {
+              "href": "#demonstracao",
+              "exists": true
+            },
+            {
+              "href": "#validacao",
+              "exists": true
+            },
+            {
+              "href": "#fonte-publicacao",
+              "exists": true
+            },
+            {
+              "href": "#fonte-estado",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-hd2d",
+              "exists": true
+            },
+            {
+              "href": "#fonte-sistemas",
+              "exists": true
+            },
+            {
+              "href": "#fonte-sistemas",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arte",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-save",
+              "exists": true
+            },
+            {
+              "href": "#fonte-save-hd2d",
+              "exists": true
+            },
+            {
+              "href": "#fonte-perf",
+              "exists": true
+            },
+            {
+              "href": "#fonte-testes",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#conteudo",
+              "exists": true
+            }
+          ],
+          "keyboard": {
+            "links": 77,
+            "passed": 77
+          },
+          "embeds": 0
+        }
+      }
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "pages": {
+        "home": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "assets/no-toroidal.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "assets/engine.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "assets/fazendinha.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "assets/cerne.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "assets/material.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "assets/vendaguard.svg",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "assets/vendaguard-acoes.webp",
+              "loaded": true,
+              "declared": true
+            }
+          ]
+        },
+        "cerne": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "../../assets/cerne/aos-soa.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/cerne/cache.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/cerne/transformacoes.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/cerne/debugger.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/cerne/performance.webp",
+              "loaded": true,
+              "declared": true
+            }
+          ],
+          "chapters": 9,
+          "anchors": [
+            {
+              "href": "#conteudo",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#motivacao",
+              "exists": true
+            },
+            {
+              "href": "#arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#aprendizagem",
+              "exists": true
+            },
+            {
+              "href": "#workbenches",
+              "exists": true
+            },
+            {
+              "href": "#execucao",
+              "exists": true
+            },
+            {
+              "href": "#debugger",
+              "exists": true
+            },
+            {
+              "href": "#performance",
+              "exists": true
+            },
+            {
+              "href": "#decisoes",
+              "exists": true
+            },
+            {
+              "href": "#validacao",
+              "exists": true
+            },
+            {
+              "href": "#fonte-base",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-aprendizagem",
+              "exists": true
+            },
+            {
+              "href": "#fonte-aprendizagem",
+              "exists": true
+            },
+            {
+              "href": "#fonte-editorial",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-workbenches",
+              "exists": true
+            },
+            {
+              "href": "#fonte-runtime",
+              "exists": true
+            },
+            {
+              "href": "#fonte-runtime",
+              "exists": true
+            },
+            {
+              "href": "#fonte-debugger",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-debugger",
+              "exists": true
+            },
+            {
+              "href": "#fonte-performance",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-performance",
+              "exists": true
+            },
+            {
+              "href": "#fonte-base",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-runtime",
+              "exists": true
+            },
+            {
+              "href": "#fonte-performance",
+              "exists": true
+            },
+            {
+              "href": "#fonte-validacao",
+              "exists": true
+            },
+            {
+              "href": "#conteudo",
+              "exists": true
+            }
+          ],
+          "keyboard": {
+            "links": 87,
+            "passed": 87
+          },
+          "embeds": 0
+        },
+        "agi-engine": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "../../assets/agi-engine/village-1600.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/agi-engine/collision-1600.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/agi-engine/lab-960.webp",
+              "loaded": true,
+              "declared": true
+            }
+          ],
+          "chapters": 9,
+          "anchors": [
+            {
+              "href": "#conteudo",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#visao",
+              "exists": true
+            },
+            {
+              "href": "#arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#rendering",
+              "exists": true
+            },
+            {
+              "href": "#fisica",
+              "exists": true
+            },
+            {
+              "href": "#performance",
+              "exists": true
+            },
+            {
+              "href": "#decisoes",
+              "exists": true
+            },
+            {
+              "href": "#demonstracao",
+              "exists": true
+            },
+            {
+              "href": "#validacao",
+              "exists": true
+            },
+            {
+              "href": "#autoria",
+              "exists": true
+            },
+            {
+              "href": "#fonte-base",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-estado",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-fisica",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-trs",
+              "exists": true
+            },
+            {
+              "href": "#fonte-fisica",
+              "exists": true
+            },
+            {
+              "href": "#fonte-broadphase",
+              "exists": true
+            },
+            {
+              "href": "#fonte-profiler",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-benchmark",
+              "exists": true
+            },
+            {
+              "href": "#fonte-perf01",
+              "exists": true
+            },
+            {
+              "href": "#fonte-broadphase",
+              "exists": true
+            },
+            {
+              "href": "#fonte-trs",
+              "exists": true
+            },
+            {
+              "href": "#fonte-profiler",
+              "exists": true
+            },
+            {
+              "href": "#fonte-testes",
+              "exists": true
+            },
+            {
+              "href": "#fonte-perf01",
+              "exists": true
+            },
+            {
+              "href": "#fonte-estado",
+              "exists": true
+            },
+            {
+              "href": "#conteudo",
+              "exists": true
+            }
+          ],
+          "keyboard": {
+            "links": 65,
+            "passed": 65
+          },
+          "embeds": 0
+        },
+        "vale-verde": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "../../assets/vale-verde/farm.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/vale-verde/farm.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/vale-verde/hd2d-morning.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/vale-verde/hd2d-winter.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/vale-verde/house.png",
+              "loaded": true,
+              "declared": true
+            }
+          ],
+          "chapters": 9,
+          "anchors": [
+            {
+              "href": "#conteudo",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#mundo",
+              "exists": true
+            },
+            {
+              "href": "#arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#sistemas",
+              "exists": true
+            },
+            {
+              "href": "#arte",
+              "exists": true
+            },
+            {
+              "href": "#persistencia",
+              "exists": true
+            },
+            {
+              "href": "#decisoes",
+              "exists": true
+            },
+            {
+              "href": "#performance",
+              "exists": true
+            },
+            {
+              "href": "#demonstracao",
+              "exists": true
+            },
+            {
+              "href": "#validacao",
+              "exists": true
+            },
+            {
+              "href": "#fonte-publicacao",
+              "exists": true
+            },
+            {
+              "href": "#fonte-estado",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-hd2d",
+              "exists": true
+            },
+            {
+              "href": "#fonte-sistemas",
+              "exists": true
+            },
+            {
+              "href": "#fonte-sistemas",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arte",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-save",
+              "exists": true
+            },
+            {
+              "href": "#fonte-save-hd2d",
+              "exists": true
+            },
+            {
+              "href": "#fonte-perf",
+              "exists": true
+            },
+            {
+              "href": "#fonte-testes",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#conteudo",
+              "exists": true
+            }
+          ],
+          "keyboard": {
+            "links": 77,
+            "passed": 77
+          },
+          "embeds": 0
+        }
+      }
+    },
+    {
+      "w": 320,
+      "h": 568,
+      "pages": {
+        "home": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "assets/no-toroidal.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "assets/engine.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "assets/fazendinha.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "assets/cerne.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "assets/material.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "assets/vendaguard.svg",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "assets/vendaguard-acoes.webp",
+              "loaded": true,
+              "declared": true
+            }
+          ]
+        },
+        "cerne": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "../../assets/cerne/aos-soa.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/cerne/cache.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/cerne/transformacoes.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/cerne/debugger.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/cerne/performance.webp",
+              "loaded": true,
+              "declared": true
+            }
+          ],
+          "chapters": 9,
+          "anchors": [
+            {
+              "href": "#conteudo",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#motivacao",
+              "exists": true
+            },
+            {
+              "href": "#arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#aprendizagem",
+              "exists": true
+            },
+            {
+              "href": "#workbenches",
+              "exists": true
+            },
+            {
+              "href": "#execucao",
+              "exists": true
+            },
+            {
+              "href": "#debugger",
+              "exists": true
+            },
+            {
+              "href": "#performance",
+              "exists": true
+            },
+            {
+              "href": "#decisoes",
+              "exists": true
+            },
+            {
+              "href": "#validacao",
+              "exists": true
+            },
+            {
+              "href": "#fonte-base",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-aprendizagem",
+              "exists": true
+            },
+            {
+              "href": "#fonte-aprendizagem",
+              "exists": true
+            },
+            {
+              "href": "#fonte-editorial",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-workbenches",
+              "exists": true
+            },
+            {
+              "href": "#fonte-runtime",
+              "exists": true
+            },
+            {
+              "href": "#fonte-runtime",
+              "exists": true
+            },
+            {
+              "href": "#fonte-debugger",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-debugger",
+              "exists": true
+            },
+            {
+              "href": "#fonte-performance",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-performance",
+              "exists": true
+            },
+            {
+              "href": "#fonte-base",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-runtime",
+              "exists": true
+            },
+            {
+              "href": "#fonte-performance",
+              "exists": true
+            },
+            {
+              "href": "#fonte-validacao",
+              "exists": true
+            },
+            {
+              "href": "#conteudo",
+              "exists": true
+            }
+          ],
+          "keyboard": {
+            "links": 87,
+            "passed": 87
+          },
+          "embeds": 0
+        },
+        "agi-engine": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "../../assets/agi-engine/village-1600.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/agi-engine/collision-1600.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/agi-engine/lab-960.webp",
+              "loaded": true,
+              "declared": true
+            }
+          ],
+          "chapters": 9,
+          "anchors": [
+            {
+              "href": "#conteudo",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#visao",
+              "exists": true
+            },
+            {
+              "href": "#arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#rendering",
+              "exists": true
+            },
+            {
+              "href": "#fisica",
+              "exists": true
+            },
+            {
+              "href": "#performance",
+              "exists": true
+            },
+            {
+              "href": "#decisoes",
+              "exists": true
+            },
+            {
+              "href": "#demonstracao",
+              "exists": true
+            },
+            {
+              "href": "#validacao",
+              "exists": true
+            },
+            {
+              "href": "#autoria",
+              "exists": true
+            },
+            {
+              "href": "#fonte-base",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-estado",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-fisica",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-trs",
+              "exists": true
+            },
+            {
+              "href": "#fonte-fisica",
+              "exists": true
+            },
+            {
+              "href": "#fonte-broadphase",
+              "exists": true
+            },
+            {
+              "href": "#fonte-profiler",
+              "exists": true
+            },
+            {
+              "href": "#fonte-render",
+              "exists": true
+            },
+            {
+              "href": "#fonte-benchmark",
+              "exists": true
+            },
+            {
+              "href": "#fonte-perf01",
+              "exists": true
+            },
+            {
+              "href": "#fonte-broadphase",
+              "exists": true
+            },
+            {
+              "href": "#fonte-trs",
+              "exists": true
+            },
+            {
+              "href": "#fonte-profiler",
+              "exists": true
+            },
+            {
+              "href": "#fonte-testes",
+              "exists": true
+            },
+            {
+              "href": "#fonte-perf01",
+              "exists": true
+            },
+            {
+              "href": "#fonte-estado",
+              "exists": true
+            },
+            {
+              "href": "#conteudo",
+              "exists": true
+            }
+          ],
+          "keyboard": {
+            "links": 65,
+            "passed": 65
+          },
+          "embeds": 0
+        },
+        "vale-verde": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "../../assets/vale-verde/farm.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/vale-verde/farm.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/vale-verde/hd2d-morning.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/vale-verde/hd2d-winter.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/vale-verde/house.png",
+              "loaded": true,
+              "declared": true
+            }
+          ],
+          "chapters": 9,
+          "anchors": [
+            {
+              "href": "#conteudo",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#mundo",
+              "exists": true
+            },
+            {
+              "href": "#arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#sistemas",
+              "exists": true
+            },
+            {
+              "href": "#arte",
+              "exists": true
+            },
+            {
+              "href": "#persistencia",
+              "exists": true
+            },
+            {
+              "href": "#decisoes",
+              "exists": true
+            },
+            {
+              "href": "#performance",
+              "exists": true
+            },
+            {
+              "href": "#demonstracao",
+              "exists": true
+            },
+            {
+              "href": "#validacao",
+              "exists": true
+            },
+            {
+              "href": "#fonte-publicacao",
+              "exists": true
+            },
+            {
+              "href": "#fonte-estado",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-hd2d",
+              "exists": true
+            },
+            {
+              "href": "#fonte-sistemas",
+              "exists": true
+            },
+            {
+              "href": "#fonte-sistemas",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arte",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-save",
+              "exists": true
+            },
+            {
+              "href": "#fonte-save-hd2d",
+              "exists": true
+            },
+            {
+              "href": "#fonte-perf",
+              "exists": true
+            },
+            {
+              "href": "#fonte-testes",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#conteudo",
+              "exists": true
+            }
+          ],
+          "keyboard": {
+            "links": 77,
+            "passed": 77
+          },
+          "embeds": 0
+        }
+      }
+    }
+  ],
+  "noJS": [
+    {
+      "w": 1920,
+      "h": 1080,
+      "name": "home",
+      "overflow": false,
+      "words": 1254
+    },
+    {
+      "w": 1920,
+      "h": 1080,
+      "name": "cerne",
+      "overflow": false,
+      "words": 3649
+    },
+    {
+      "w": 1920,
+      "h": 1080,
+      "name": "agi-engine",
+      "overflow": false,
+      "words": 2846
+    },
+    {
+      "w": 1920,
+      "h": 1080,
+      "name": "vale-verde",
+      "overflow": false,
+      "words": 2440
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "name": "home",
+      "overflow": false,
+      "words": 1254
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "name": "cerne",
+      "overflow": false,
+      "words": 3649
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "name": "agi-engine",
+      "overflow": false,
+      "words": 2846
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "name": "vale-verde",
+      "overflow": false,
+      "words": 2440
+    },
+    {
+      "w": 768,
+      "h": 1024,
+      "name": "home",
+      "overflow": false,
+      "words": 1254
+    },
+    {
+      "w": 768,
+      "h": 1024,
+      "name": "cerne",
+      "overflow": false,
+      "words": 3649
+    },
+    {
+      "w": 768,
+      "h": 1024,
+      "name": "agi-engine",
+      "overflow": false,
+      "words": 2846
+    },
+    {
+      "w": 768,
+      "h": 1024,
+      "name": "vale-verde",
+      "overflow": false,
+      "words": 2440
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "name": "home",
+      "overflow": false,
+      "words": 1254
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "name": "cerne",
+      "overflow": false,
+      "words": 3649
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "name": "agi-engine",
+      "overflow": false,
+      "words": 2846
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "name": "vale-verde",
+      "overflow": false,
+      "words": 2440
+    },
+    {
+      "w": 320,
+      "h": 568,
+      "name": "home",
+      "overflow": false,
+      "words": 1254
+    },
+    {
+      "w": 320,
+      "h": 568,
+      "name": "cerne",
+      "overflow": false,
+      "words": 3649
+    },
+    {
+      "w": 320,
+      "h": 568,
+      "name": "agi-engine",
+      "overflow": false,
+      "words": 2846
+    },
+    {
+      "w": 320,
+      "h": 568,
+      "name": "vale-verde",
+      "overflow": false,
+      "words": 2440
+    }
+  ],
+  "preservation": [
+    {
+      "w": 1920,
+      "selectors": {
+        ".topbar": {
+          "identicalMarkup": true,
+          "identicalDimensions": true,
+          "identicalPixels": true
+        },
+        ".hero": {
+          "identicalMarkup": true,
+          "identicalDimensions": true,
+          "identicalPixels": true
+        },
+        "#agi-engine": {
+          "identicalMarkup": true,
+          "identicalDimensions": true
+        },
+        "#experiencia": {
+          "identicalMarkup": true,
+          "identicalDimensions": true
+        },
+        "#tecnologias": {
+          "identicalMarkup": true,
+          "identicalDimensions": true
+        },
+        "#contato": {
+          "identicalMarkup": true,
+          "identicalDimensions": true
+        },
+        "#fazendinha": {
+          "identicalMarkup": true,
+          "identicalDimensions": true
+        },
+        ".plate-pair": {
+          "identicalMarkup": true,
+          "identicalDimensions": true
+        }
+      }
+    },
+    {
+      "w": 1440,
+      "selectors": {
+        ".topbar": {
+          "identicalMarkup": true,
+          "identicalDimensions": true,
+          "identicalPixels": true
+        },
+        ".hero": {
+          "identicalMarkup": true,
+          "identicalDimensions": true,
+          "identicalPixels": true
+        },
+        "#agi-engine": {
+          "identicalMarkup": true,
+          "identicalDimensions": true
+        },
+        "#experiencia": {
+          "identicalMarkup": true,
+          "identicalDimensions": true
+        },
+        "#tecnologias": {
+          "identicalMarkup": true,
+          "identicalDimensions": true
+        },
+        "#contato": {
+          "identicalMarkup": true,
+          "identicalDimensions": true
+        },
+        "#fazendinha": {
+          "identicalMarkup": true,
+          "identicalDimensions": true
+        },
+        ".plate-pair": {
+          "identicalMarkup": true,
+          "identicalDimensions": true
+        }
+      }
+    },
+    {
+      "w": 768,
+      "selectors": {
+        ".topbar": {
+          "identicalMarkup": true,
+          "identicalDimensions": true,
+          "identicalPixels": true
+        },
+        ".hero": {
+          "identicalMarkup": true,
+          "identicalDimensions": true,
+          "identicalPixels": true
+        },
+        "#agi-engine": {
+          "identicalMarkup": true,
+          "identicalDimensions": true
+        },
+        "#experiencia": {
+          "identicalMarkup": true,
+          "identicalDimensions": true
+        },
+        "#tecnologias": {
+          "identicalMarkup": true,
+          "identicalDimensions": true
+        },
+        "#contato": {
+          "identicalMarkup": true,
+          "identicalDimensions": true
+        },
+        "#fazendinha": {
+          "identicalMarkup": true,
+          "identicalDimensions": true
+        },
+        ".plate-pair": {
+          "identicalMarkup": true,
+          "identicalDimensions": true
+        }
+      }
+    },
+    {
+      "w": 390,
+      "selectors": {
+        ".topbar": {
+          "identicalMarkup": true,
+          "identicalDimensions": true,
+          "identicalPixels": true
+        },
+        ".hero": {
+          "identicalMarkup": true,
+          "identicalDimensions": true,
+          "identicalPixels": true
+        },
+        "#agi-engine": {
+          "identicalMarkup": true,
+          "identicalDimensions": true
+        },
+        "#experiencia": {
+          "identicalMarkup": true,
+          "identicalDimensions": true
+        },
+        "#tecnologias": {
+          "identicalMarkup": true,
+          "identicalDimensions": true
+        },
+        "#contato": {
+          "identicalMarkup": true,
+          "identicalDimensions": true
+        },
+        "#fazendinha": {
+          "identicalMarkup": true,
+          "identicalDimensions": true
+        },
+        ".plate-pair": {
+          "identicalMarkup": true,
+          "identicalDimensions": true
+        }
+      }
+    },
+    {
+      "w": 320,
+      "selectors": {
+        ".topbar": {
+          "identicalMarkup": true,
+          "identicalDimensions": true,
+          "identicalPixels": true
+        },
+        ".hero": {
+          "identicalMarkup": true,
+          "identicalDimensions": true,
+          "identicalPixels": true
+        },
+        "#agi-engine": {
+          "identicalMarkup": true,
+          "identicalDimensions": true
+        },
+        "#experiencia": {
+          "identicalMarkup": true,
+          "identicalDimensions": true
+        },
+        "#tecnologias": {
+          "identicalMarkup": true,
+          "identicalDimensions": true
+        },
+        "#contato": {
+          "identicalMarkup": true,
+          "identicalDimensions": true
+        },
+        "#fazendinha": {
+          "identicalMarkup": true,
+          "identicalDimensions": true
+        },
+        ".plate-pair": {
+          "identicalMarkup": true,
+          "identicalDimensions": true
+        }
+      }
+    }
+  ],
+  "reducedMotion": {
+    "scroll": "auto",
+    "animated": 0
+  },
+  "internalLinks": [
+    {
+      "url": "http://localhost:5136/portfolio/projects/cerne/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5136/portfolio/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5136/portfolio/assets/cerne/aos-soa.webp",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5136/portfolio/assets/cerne/cache.webp",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5136/portfolio/assets/cerne/transformacoes.webp",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5136/portfolio/assets/cerne/debugger.webp",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5136/portfolio/assets/cerne/debugger-detail.webp",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5136/portfolio/assets/cerne/performance.webp",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5136/portfolio/docs/evidence/etapa-07/CERNE_SOURCES.md",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5136/portfolio/docs/evidence/etapa-07/README.md",
+      "status": 200
+    }
+  ]
+}

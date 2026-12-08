@@ -1,0 +1,76 @@
+[
+  {
+    "name": "aos-soa",
+    "path": "docs/fase-2/experimento-aos-soa.webp",
+    "sourceCommit": "e56db49a975b6abef84792e0a403c4dfabc54999",
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/docs/fase-2/experimento-aos-soa.webp",
+    "context": "Fase 2; fb3d0a8; 2026-12-03; Apple M5",
+    "width": 1440,
+    "height": 1000,
+    "bytes": 88334,
+    "sha256": "441876a54016c9d14569fb00bfaa736013b40f2c845f8f358fb7744dddfd03ea",
+    "transformation": "Original WebP byte a byte; sem corte ou reencodificação"
+  },
+  {
+    "name": "cache",
+    "path": "docs/fase-2/experimento-cache.webp",
+    "sourceCommit": "e56db49a975b6abef84792e0a403c4dfabc54999",
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/docs/fase-2/experimento-cache.webp",
+    "context": "Fase 2; fb3d0a8; 2026-12-03; Apple M5",
+    "width": 1440,
+    "height": 1000,
+    "bytes": 69714,
+    "sha256": "6b9c3a70a39fb76aa7d663bf320c2c4a91287d676df233f747894ec556674bb4",
+    "transformation": "Original WebP byte a byte; sem corte ou reencodificação"
+  },
+  {
+    "name": "transformacoes",
+    "path": "docs/fase-2/experimento-transformacoes.webp",
+    "sourceCommit": "e56db49a975b6abef84792e0a403c4dfabc54999",
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/docs/fase-2/experimento-transformacoes.webp",
+    "context": "Fase 2; fb3d0a8; 2026-12-03; Apple M5",
+    "width": 1440,
+    "height": 1000,
+    "bytes": 72162,
+    "sha256": "1bb3ec33695dea7a00f5f80ab2e25f424f55b5d275dfad4da2b0bdae85db0a3f",
+    "transformation": "Original WebP byte a byte; sem corte ou reencodificação"
+  },
+  {
+    "name": "debugger",
+    "path": "docs/fase-1c/05-cpu-assembly.webp",
+    "sourceCommit": "e56db49a975b6abef84792e0a403c4dfabc54999",
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/docs/fase-1c/05-cpu-assembly.webp",
+    "context": "Fase 1C; e132a38; 2026-12-03; Apple M5 / Linux AArch64",
+    "width": 1680,
+    "height": 1050,
+    "bytes": 125096,
+    "sha256": "f66fe72bbb0d5fe80627a5c91e138a54c34693e3cd6c054b9db64bc9748b56c4",
+    "transformation": "Original WebP byte a byte; sem corte ou reencodificação"
+  },
+  {
+    "name": "performance",
+    "path": "docs/fase-3/capturas/03-comparacao.webp",
+    "sourceCommit": "e56db49a975b6abef84792e0a403c4dfabc54999",
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/docs/fase-3/capturas/03-comparacao.webp",
+    "context": "Fase 3; roteiro curto no Apple M5; tela registra 2026-12-04; commit exato da captura não comprovado; não é medição Windows",
+    "width": 1440,
+    "height": 1000,
+    "bytes": 81262,
+    "sha256": "cadd84ab7aefbd36b1f4fae2937afc69833e4ca870f504bfcbf6369d9ee5dd75",
+    "transformation": "Original WebP byte a byte; sem corte ou reencodificação"
+  },
+  {
+    "name": "debugger-detail",
+    "derivedFrom": "debugger.webp",
+    "crop": {
+      "x": 1046,
+      "y": 119,
+      "width": 634,
+      "height": 931
+    },
+    "quality": 0.92,
+    "bytes": 50296,
+    "sha256": "195be07ab5e91c19130f0c0c2531181b1eb16d74704d4e21fdc493f314e0f9d9",
+    "context": "Detalhe real da coluna de variáveis, stack e Assembly; mesma captura histórica"
+  }
+]

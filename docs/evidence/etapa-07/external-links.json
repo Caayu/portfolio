@@ -1,0 +1,166 @@
+[
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/package.json",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/CLAUDE.md",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/README.md",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/tree/e56db49a975b6abef84792e0a403c4dfabc54999",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/src/storage/db.ts",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/src/learning/mastery.ts",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/src/content/schema.ts",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/src/features/performance/history.ts",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/src/learning/srs.ts",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/src/learning/recommend.ts",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/src/content/projects.ts",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/src/content/curriculum.ts",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/src/workbenches/provenance.ts",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/src/content/lessons/index.ts",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/src/workbenches/catalog.ts",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/docs/editorial/lote-10/RELATORIO.md",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/src/workbenches/memory/aos-soa/model.ts",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/src/workbenches/rendering/transforms/model.ts",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/src/workbenches/cpu/cache/model.ts",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/src/features/editor/compilerExplorer.ts",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/cli/toolchains.ts",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/cli/localExecutor.ts",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/src/runtime/report.ts",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/cli/sandbox/profile.ts",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/src/features/debugger/connection.ts",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/cli/debugger/server.ts",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/src/debug/contract.ts",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/cli/debugger/session.ts",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/src/performance/stats.ts",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/cli/bench/engine.ts",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/docs/fase-3/RELATORIO.md",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/docs/fase-3/resultados/investigacao-1-inicial-win32-x64.cerne-benchmark.json",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/docs/fase-3/VALIDACAO-WINDOWS.md",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/docs/release/v1.0/evidencias/validacao-win32-x64-ad1e865.json",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/docs/release/v1.0/VALIDACAO-WINDOWS.md",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/cli/sandbox/container.ts",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/tree/e56db49a975b6abef84792e0a403c4dfabc54999/docs/fase-3/capturas",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/tree/e56db49a975b6abef84792e0a403c4dfabc54999/docs/fase-1c",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/blob/e56db49a975b6abef84792e0a403c4dfabc54999/docs/fase-3/validacao-win32-x64.json",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev/tree/e56db49a975b6abef84792e0a403c4dfabc54999/docs/fase-2",
+    "status": 200
+  },
+  {
+    "url": "https://github.com/Caayu/cerne-dev",
+    "status": 200
+  }
+]

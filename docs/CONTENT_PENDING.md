@@ -1,6 +1,6 @@
 # Conteúdo pendente — confirmação do proprietário
 
-Nada nesta lista foi inferido como fato profissional novo. Texto atual é referência editorial a confirmar. Até a Etapa 04.1, não foram auditados outros repositórios; as Etapas 05 e 06 inspecionaram AGI Engine e Fazendinha somente em leitura, sem modificá-las.
+Nada nesta lista foi inferido como fato profissional novo. Texto atual é referência editorial a confirmar. Até a Etapa 04.1, não foram auditados outros repositórios; as Etapas 05, 06 e 07 inspecionaram AGI Engine, Fazendinha e Cerne somente em leitura, sem modificá-los.
 
 | Etapa | Material necessário | Situação e cuidado |
 | --- | --- | --- |
@@ -8,7 +8,7 @@ Nada nesta lista foi inferido como fato profissional novo. Texto atual é refer�
 | 04 / 04.1 | 12 experiências conhecidas, de abril de 2019 a novembro de 2026, incluindo Nkey e dois vínculos distintos com a Cadmus. Cargos de Fidúcia, Caixa e RD confirmados na Etapa 04.1. | Aplicados cinco destaques e sete registros compactos. **Pendente:** confirmar existência e dados de possíveis experiências anteriores a abril de 2019. Não declarar histórico completo nem inferir justificativas para sobreposição de períodos. Validação de conteúdo ainda parcial. |
 | 05 — AGI Engine | Estudo fundamentado em `main@76d22e1`, entrega documentada v0.6.7D, CMake 0.6.6. Arquitetura, rendering, física, observabilidade, três ADRs e capturas reais com proveniência. | Implementado em `projects/agi-engine/`. Benchmarks v0.4 e relatório PERF-01 v0.6.4 identificados como históricos. Pendente no projeto: playtest D; gravidade lateral reprovada/congelada; nova baseline no commit atual. Não impede a conclusão da publicação técnica sobre o recorte existente. |
 | 06 — Vale Verde | Estudo em projects/vale-verde, com main 1e7dbc9, HD-2D 84a439e e experimento 619b008 distinguidos. | Publicação 2D confirmada por hash, capturas reais e smoke curto. Testes locais HD históricos e CI atual com falha identificados. Persistem aprovação manual da branch, regras de cultivo/economia, hardware modesto e licenciamento geral não confirmado. Ver evidence/etapa-06/VALE_VERDE_SOURCES.md. |
-| 07 — Cerne | Público, fluxo dos laboratórios, modelo didático versus execução real, serviço local/GDB, requisitos e limitações. | Distinguir ensino/simulação de medição nativa. |
+| 07 — Cerne | Estudo em projects/cerne, main e56db49, com validação histórica Windows ad1e865 e Apple f6eae90 separadas. Arquitetura, aprendizagem, modelos, execução real, GDB e benchmark documentados. | Implementado com fontes e capturas históricas rotuladas. Windows 11 x64 é alvo principal; outros sistemas sem manutenção atual. Mérito pedagógico, residuais editoriais, release e revalidação integrada no Mac permanecem pendentes no Cerne. Não são impedimentos para o estudo do recorte existente. |
 | 08 — Material Studio | Estado do protótipo, arquitetura Rust/Tauri/React/Three.js, geração/exportação real, formatos e evidências. | Não apresentar protótipo como produto final. |
 | 08 — VendaGuard | Limite do trabalho atual, papel autoral, componentes existentes, telas, objetivos e maturidade. | Texto atual descreve identidade e design system; não alegar monitoramento implementado ou uso em produção. A landing usa uma captura real da galeria de componentes (v0.3.0). |
 | 09 | Explicação autoral do toro, intenção estética e limites conhecidos. | Implementação Canvas 2D está disponível para futura documentação; não é WebGL. |
@@ -48,4 +48,14 @@ Pendências não bloqueiam a conclusão da auditoria. Na Etapa 02, bastará prim
 - Capturas HD-2D são históricas, anteriores a upgrades posteriores. Pixels públicos foram capturados nesta sessão. Nenhuma imagem artificial foi usada.
 - Fira Sans tem licença OFL; os demais assets são procedurais e descritos como “licença do projeto”, sem LICENSE geral encontrado. Não inferir licença aberta.
 - Nenhuma atribuição de trabalho exclusivamente manual/humano foi criada. Desenvolvimento independente assistido por IA explicitado.
-- Etapa 07 não iniciada; experiências profissionais e demais pendências continuam preservadas.
+- Etapa 07 concluída no recorte abaixo; experiências profissionais e demais pendências continuam preservadas.
+
+## Etapa 07 — limites editoriais preservados
+
+- 14 áreas são o plano curricular; 38 aulas produzidas/revisadas são o estado relatado. Revisão assistida por IA, validação estrutural/compilação e revisão independente do mérito pedagógico são condições distintas. Não se declarou currículo completo, eficácia educacional ou quantidade de alunos.
+- Cerne não foi apresentado como release v1.0: package.json 0.2.0, sem tags e sem releases encontradas, critérios editoriais e de mérito abertos. Conteúdo no repositório não implica publicação pública da plataforma.
+- Validação recente Windows ad1e865 é histórica. JSON da Fase 3 c901be6 e Apple f6eae90 são anteriores; não certificam todas as plataformas atuais. Nenhum dos oito portões foi reexecutado nesta sessão.
+- Corrida de Container.remove() medida e corrigida, mas a asserção original não foi reproduzida: vínculo causal com as seis falhas originais permanece inferido. Um PASS não elimina a possibilidade de intermitência.
+- Compiler Explorer e preparo das dependências podem precisar de rede. Nativo não isola; Docker não garante segurança absoluta; relatórios coerentes continuam forjáveis. Unreal usa instalação externa.
+- Capturas reais de fases anteriores, sem alegar visual atual. Gráfico Ryzen é extraído do JSON histórico; screenshot Performance é Apple M5, separado. Nenhum speedup novo ou comparação entre arquiteturas foi inventado.
+- Desenvolvimento independente assistido por IA explicitado. Fontes, hashes e proveniência em evidence/etapa-07/CERNE_SOURCES.md. Sem publicação ou início da Etapa 08.
