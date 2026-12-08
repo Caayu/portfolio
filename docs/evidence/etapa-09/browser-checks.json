@@ -1,0 +1,617 @@
+{
+  "date": "2026-12-08T02:42:26.378Z",
+  "browser": "158.0.8127.108",
+  "cases": [
+    {
+      "w": 1920,
+      "h": 1080,
+      "name": "home",
+      "errors": [],
+      "overflow": {
+        "page": false,
+        "offenders": []
+      },
+      "modes": {
+        "wire": 229370,
+        "print": 124698
+      },
+      "keyboard": true,
+      "mouse": true,
+      "touch": false,
+      "reducedMotion": true,
+      "cancellation": true,
+      "idle": true
+    },
+    {
+      "w": 1920,
+      "h": 1080,
+      "name": "lab",
+      "errors": [],
+      "overflow": {
+        "page": false,
+        "offenders": []
+      },
+      "modes": {
+        "curve": 95530,
+        "sections": 117474,
+        "wire": 229370,
+        "lit": 158862,
+        "print": 124698
+      },
+      "keyboard": true,
+      "mouse": true,
+      "touch": false,
+      "reducedMotion": true,
+      "cancellation": true,
+      "idle": true
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "name": "home",
+      "errors": [],
+      "overflow": {
+        "page": false,
+        "offenders": []
+      },
+      "modes": {
+        "wire": 229370,
+        "print": 124698
+      },
+      "keyboard": true,
+      "mouse": true,
+      "touch": false,
+      "reducedMotion": true,
+      "cancellation": true,
+      "idle": true
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "name": "lab",
+      "errors": [],
+      "overflow": {
+        "page": false,
+        "offenders": []
+      },
+      "modes": {
+        "curve": 95530,
+        "sections": 117474,
+        "wire": 229370,
+        "lit": 158862,
+        "print": 124698
+      },
+      "keyboard": true,
+      "mouse": true,
+      "touch": false,
+      "reducedMotion": true,
+      "cancellation": true,
+      "idle": true
+    },
+    {
+      "w": 768,
+      "h": 1024,
+      "name": "home",
+      "errors": [],
+      "overflow": {
+        "page": false,
+        "offenders": []
+      },
+      "modes": {
+        "wire": 229370,
+        "print": 124698
+      },
+      "keyboard": true,
+      "mouse": true,
+      "touch": false,
+      "reducedMotion": true,
+      "cancellation": true,
+      "idle": true
+    },
+    {
+      "w": 768,
+      "h": 1024,
+      "name": "lab",
+      "errors": [],
+      "overflow": {
+        "page": false,
+        "offenders": []
+      },
+      "modes": {
+        "curve": 95530,
+        "sections": 117474,
+        "wire": 229370,
+        "lit": 158862,
+        "print": 124698
+      },
+      "keyboard": true,
+      "mouse": true,
+      "touch": false,
+      "reducedMotion": true,
+      "cancellation": true,
+      "idle": true
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "name": "home",
+      "errors": [],
+      "overflow": {
+        "page": false,
+        "offenders": []
+      },
+      "modes": {
+        "wire": 232694,
+        "print": 125454
+      },
+      "keyboard": true,
+      "mouse": true,
+      "touch": true,
+      "reducedMotion": true,
+      "cancellation": true,
+      "idle": true
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "name": "lab",
+      "errors": [],
+      "overflow": {
+        "page": false,
+        "offenders": []
+      },
+      "modes": {
+        "curve": 96438,
+        "sections": 117782,
+        "wire": 232694,
+        "lit": 159414,
+        "print": 125454
+      },
+      "keyboard": true,
+      "mouse": true,
+      "touch": true,
+      "reducedMotion": true,
+      "cancellation": true,
+      "idle": true
+    },
+    {
+      "w": 320,
+      "h": 568,
+      "name": "home",
+      "errors": [],
+      "overflow": {
+        "page": false,
+        "offenders": []
+      },
+      "modes": {
+        "wire": 232694,
+        "print": 125454
+      },
+      "keyboard": true,
+      "mouse": true,
+      "touch": true,
+      "reducedMotion": true,
+      "cancellation": true,
+      "idle": true
+    },
+    {
+      "w": 320,
+      "h": 568,
+      "name": "lab",
+      "errors": [],
+      "overflow": {
+        "page": false,
+        "offenders": []
+      },
+      "modes": {
+        "curve": 96438,
+        "sections": 117782,
+        "wire": 232694,
+        "lit": 159414,
+        "print": 125454
+      },
+      "keyboard": true,
+      "mouse": true,
+      "touch": true,
+      "reducedMotion": true,
+      "cancellation": true,
+      "idle": true
+    }
+  ],
+  "noJS": [
+    {
+      "w": 1920,
+      "name": "home",
+      "staticContent": true,
+      "fallback": true,
+      "overflow": false
+    },
+    {
+      "w": 1920,
+      "name": "lab",
+      "staticContent": true,
+      "fallback": true,
+      "overflow": false
+    },
+    {
+      "w": 1440,
+      "name": "home",
+      "staticContent": true,
+      "fallback": true,
+      "overflow": false
+    },
+    {
+      "w": 1440,
+      "name": "lab",
+      "staticContent": true,
+      "fallback": true,
+      "overflow": false
+    },
+    {
+      "w": 768,
+      "name": "home",
+      "staticContent": true,
+      "fallback": true,
+      "overflow": false
+    },
+    {
+      "w": 768,
+      "name": "lab",
+      "staticContent": true,
+      "fallback": true,
+      "overflow": false
+    },
+    {
+      "w": 390,
+      "name": "home",
+      "staticContent": true,
+      "fallback": true,
+      "overflow": false
+    },
+    {
+      "w": 390,
+      "name": "lab",
+      "staticContent": true,
+      "fallback": true,
+      "overflow": false
+    },
+    {
+      "w": 320,
+      "name": "home",
+      "staticContent": true,
+      "fallback": true,
+      "overflow": false
+    },
+    {
+      "w": 320,
+      "name": "lab",
+      "staticContent": true,
+      "fallback": true,
+      "overflow": false
+    }
+  ],
+  "fallback": [
+    {
+      "slug": "",
+      "failure": "module",
+      "visible": true
+    },
+    {
+      "slug": "",
+      "failure": "context",
+      "visible": true
+    },
+    {
+      "slug": "lab/toroidal-knot/",
+      "failure": "module",
+      "visible": true
+    },
+    {
+      "slug": "lab/toroidal-knot/",
+      "failure": "context",
+      "visible": true
+    }
+  ],
+  "dpr": [
+    {
+      "width": 620,
+      "height": 430,
+      "css": 689.625,
+      "dpr": 1,
+      "displayWidth": 1440,
+      "pixelHash": "a76b903ebb98220a7344498caba4ca12ca94c7cfa6a8e126c815d0bd0732faeb"
+    },
+    {
+      "width": 620,
+      "height": 430,
+      "css": 351,
+      "dpr": 1,
+      "displayWidth": 390,
+      "pixelHash": "a76b903ebb98220a7344498caba4ca12ca94c7cfa6a8e126c815d0bd0732faeb"
+    },
+    {
+      "width": 620,
+      "height": 430,
+      "css": 689.625,
+      "dpr": 2,
+      "displayWidth": 1440,
+      "pixelHash": "a76b903ebb98220a7344498caba4ca12ca94c7cfa6a8e126c815d0bd0732faeb"
+    },
+    {
+      "width": 620,
+      "height": 430,
+      "css": 351,
+      "dpr": 2,
+      "displayWidth": 390,
+      "pixelHash": "a76b903ebb98220a7344498caba4ca12ca94c7cfa6a8e126c815d0bd0732faeb"
+    },
+    {
+      "width": 620,
+      "height": 430,
+      "css": 689.625,
+      "dpr": 3,
+      "displayWidth": 1440,
+      "pixelHash": "a76b903ebb98220a7344498caba4ca12ca94c7cfa6a8e126c815d0bd0732faeb"
+    },
+    {
+      "width": 620,
+      "height": 430,
+      "css": 351,
+      "dpr": 3,
+      "displayWidth": 390,
+      "pixelHash": "a76b903ebb98220a7344498caba4ca12ca94c7cfa6a8e126c815d0bd0732faeb"
+    }
+  ],
+  "preservation": [
+    {
+      "w": 1920,
+      "equalCanvasPixels": [
+        {
+          "mode": "print",
+          "pose": 0
+        },
+        {
+          "mode": "print",
+          "pose": 1
+        },
+        {
+          "mode": "print",
+          "pose": 2
+        },
+        {
+          "mode": "print",
+          "pose": 3
+        },
+        {
+          "mode": "wire",
+          "pose": 0
+        },
+        {
+          "mode": "wire",
+          "pose": 1
+        },
+        {
+          "mode": "wire",
+          "pose": 2
+        },
+        {
+          "mode": "wire",
+          "pose": 3
+        }
+      ],
+      "heroGeometryEqual": true,
+      "canvasGeometryEqual": true
+    },
+    {
+      "w": 1440,
+      "equalCanvasPixels": [
+        {
+          "mode": "print",
+          "pose": 0
+        },
+        {
+          "mode": "print",
+          "pose": 1
+        },
+        {
+          "mode": "print",
+          "pose": 2
+        },
+        {
+          "mode": "print",
+          "pose": 3
+        },
+        {
+          "mode": "wire",
+          "pose": 0
+        },
+        {
+          "mode": "wire",
+          "pose": 1
+        },
+        {
+          "mode": "wire",
+          "pose": 2
+        },
+        {
+          "mode": "wire",
+          "pose": 3
+        }
+      ],
+      "heroGeometryEqual": true,
+      "canvasGeometryEqual": true
+    },
+    {
+      "w": 768,
+      "equalCanvasPixels": [
+        {
+          "mode": "print",
+          "pose": 0
+        },
+        {
+          "mode": "print",
+          "pose": 1
+        },
+        {
+          "mode": "print",
+          "pose": 2
+        },
+        {
+          "mode": "print",
+          "pose": 3
+        },
+        {
+          "mode": "wire",
+          "pose": 0
+        },
+        {
+          "mode": "wire",
+          "pose": 1
+        },
+        {
+          "mode": "wire",
+          "pose": 2
+        },
+        {
+          "mode": "wire",
+          "pose": 3
+        }
+      ],
+      "heroGeometryEqual": true,
+      "canvasGeometryEqual": true
+    },
+    {
+      "w": 390,
+      "equalCanvasPixels": [
+        {
+          "mode": "print",
+          "pose": 0
+        },
+        {
+          "mode": "print",
+          "pose": 1
+        },
+        {
+          "mode": "print",
+          "pose": 2
+        },
+        {
+          "mode": "print",
+          "pose": 3
+        },
+        {
+          "mode": "wire",
+          "pose": 0
+        },
+        {
+          "mode": "wire",
+          "pose": 1
+        },
+        {
+          "mode": "wire",
+          "pose": 2
+        },
+        {
+          "mode": "wire",
+          "pose": 3
+        }
+      ],
+      "heroGeometryEqual": true,
+      "canvasGeometryEqual": true
+    },
+    {
+      "w": 320,
+      "equalCanvasPixels": [
+        {
+          "mode": "print",
+          "pose": 0
+        },
+        {
+          "mode": "print",
+          "pose": 1
+        },
+        {
+          "mode": "print",
+          "pose": 2
+        },
+        {
+          "mode": "print",
+          "pose": 3
+        },
+        {
+          "mode": "wire",
+          "pose": 0
+        },
+        {
+          "mode": "wire",
+          "pose": 1
+        },
+        {
+          "mode": "wire",
+          "pose": 2
+        },
+        {
+          "mode": "wire",
+          "pose": 3
+        }
+      ],
+      "heroGeometryEqual": true,
+      "canvasGeometryEqual": true
+    }
+  ],
+  "links": [
+    {
+      "url": "http://localhost:5278/portfolio/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5278/portfolio/lab/toroidal-knot/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5278/portfolio/projects/agi-engine/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5278/portfolio/projects/vale-verde/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5278/portfolio/assets/cerne.webp",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5278/portfolio/projects/cerne/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5278/portfolio/assets/material.webp",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5278/portfolio/projects/material-studio/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5278/portfolio/assets/vendaguard-componentes.jpg",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5278/portfolio/projects/vendaguard/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5278/portfolio/docs/evidence/etapa-09/MATHEMATICS.md",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5278/portfolio/docs/evidence/etapa-09/PERFORMANCE.md",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5278/portfolio/docs/evidence/etapa-09/RENDERER_ARCHITECTURE.md",
+      "status": 200
+    }
+  ],
+  "preservedStudies": true
+}

@@ -1,5 +1,14 @@
 # Direção de design — identidade preservada
 
+## Nó toroidal — laboratório de computação gráfica (Etapa 09)
+
+- Preservar a matriz visual do hero: canvas620×430, centro(325,209), orientação inicial, paleta, retícula5px, marcas e faixas fora de registro. Link discreto Como funciona e reset ficam sob a legenda, sem alterar a caixa do hero ou o canvas.
+- O estudo em lab/toroidal-knot reutiliza case-study.css intacto e as três fontes. Abertura preta/lima, bancada em preto, seis capítulos em papel e fechamento de arquitetura em preto. Texto de leitura e equações nativas, sem rasterizar conteúdo matemático.
+- Cinco estágios: curva, seções, malha, cinza iluminado e retícula. A mesma geometria/projeção do hero; callbacks e controles específicos só no laboratório. Normais amarelas selecionadas nos modos Malha/Superfície, com representação e limites explicados.
+- Diagramas SVG estáticos mostram sinais periódicos, referencial e costura, além da comparação cinza/máscara/magenta. Versões verticais para320–600px evitam reduzir rótulos desktop até ficarem ilegíveis. Conteúdo e diagramas permanecem sem JS; imagem original é o fallback.
+- Bitmap fixo nos DPR1/2/3: não aumentar a resolução nem a densidade da retícula automaticamente. Nitidez geométrica e escala de impressão têm objetivos diferentes. Rolagem vertical mobile preservada por pan-y; setas/Home e reset cobrem a rotação por teclado.
+- Equações, winding para dentro, iluminação de dois lados e arredondamento da rotação plana são documentados conforme a implementação. Não corrigir esses ajustes artísticos apenas para aproximar um modelo convencional.
+
 Este documento registra princípios para etapas futuras; nenhuma proposta foi implementada na etapa 01. Referência visual: [capturas atuais](AUDIT.md#auditoria-visual).
 
 ## Núcleo existente

@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-08T02:47:43.010Z",
+  "results": [
+    {
+      "w": 1920,
+      "h": 1080,
+      "idle": true,
+      "coalesced": 8,
+      "rafs": 1,
+      "noLabOnHome": true,
+      "homeFocus": [
+        {
+          "tag": "BUTTON",
+          "mode": "print",
+          "reset": false,
+          "href": null,
+          "focus": true
+        },
+        {
+          "tag": "BUTTON",
+          "mode": "wire",
+          "reset": false,
+          "href": null,
+          "focus": true
+        },
+        {
+          "tag": "A",
+          "reset": false,
+          "href": "lab/toroidal-knot/",
+          "focus": true
+        },
+        {
+          "tag": "BUTTON",
+          "reset": true,
+          "href": null,
+          "focus": true
+        }
+      ],
+      "labFocus": [
+        {
+          "id": "",
+          "value": "lit",
+          "focus": true
+        },
+        {
+          "id": "sections",
+          "value": "96",
+          "focus": true
+        },
+        {
+          "id": "sides",
+          "value": "18",
+          "focus": true
+        },
+        {
+          "id": "normals",
+          "value": "on",
+          "focus": true
+        },
+        {
+          "id": "lab-reset",
+          "value": "",
+          "focus": true
+        }
+      ]
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "idle": true,
+      "coalesced": 8,
+      "rafs": 1,
+      "noLabOnHome": true,
+      "homeFocus": [
+        {
+          "tag": "BUTTON",
+          "mode": "print",
+          "reset": false,
+          "href": null,
+          "focus": true
+        },
+        {
+          "tag": "BUTTON",
+          "mode": "wire",
+          "reset": false,
+          "href": null,
+          "focus": true
+        },
+        {
+          "tag": "A",
+          "reset": false,
+          "href": "lab/toroidal-knot/",
+          "focus": true
+        },
+        {
+          "tag": "BUTTON",
+          "reset": true,
+          "href": null,
+          "focus": true
+        }
+      ],
+      "labFocus": [
+        {
+          "id": "",
+          "value": "lit",
+          "focus": true
+        },
+        {
+          "id": "sections",
+          "value": "96",
+          "focus": true
+        },
+        {
+          "id": "sides",
+          "value": "18",
+          "focus": true
+        },
+        {
+          "id": "normals",
+          "value": "on",
+          "focus": true
+        },
+        {
+          "id": "lab-reset",
+          "value": "",
+          "focus": true
+        }
+      ]
+    },
+    {
+      "w": 768,
+      "h": 1024,
+      "idle": true,
+      "coalesced": 8,
+      "rafs": 1,
+      "noLabOnHome": true,
+      "homeFocus": [
+        {
+          "tag": "BUTTON",
+          "mode": "print",
+          "reset": false,
+          "href": null,
+          "focus": true
+        },
+        {
+          "tag": "BUTTON",
+          "mode": "wire",
+          "reset": false,
+          "href": null,
+          "focus": true
+        },
+        {
+          "tag": "A",
+          "reset": false,
+          "href": "lab/toroidal-knot/",
+          "focus": true
+        },
+        {
+          "tag": "BUTTON",
+          "reset": true,
+          "href": null,
+          "focus": true
+        }
+      ],
+      "labFocus": [
+        {
+          "id": "",
+          "value": "lit",
+          "focus": true
+        },
+        {
+          "id": "sections",
+          "value": "96",
+          "focus": true
+        },
+        {
+          "id": "sides",
+          "value": "18",
+          "focus": true
+        },
+        {
+          "id": "normals",
+          "value": "on",
+          "focus": true
+        },
+        {
+          "id": "lab-reset",
+          "value": "",
+          "focus": true
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "idle": true,
+      "coalesced": 8,
+      "rafs": 1,
+      "noLabOnHome": true,
+      "homeFocus": [
+        {
+          "tag": "BUTTON",
+          "mode": "print",
+          "reset": false,
+          "href": null,
+          "focus": true
+        },
+        {
+          "tag": "BUTTON",
+          "mode": "wire",
+          "reset": false,
+          "href": null,
+          "focus": true
+        },
+        {
+          "tag": "A",
+          "reset": false,
+          "href": "lab/toroidal-knot/",
+          "focus": true
+        },
+        {
+          "tag": "BUTTON",
+          "reset": true,
+          "href": null,
+          "focus": true
+        }
+      ],
+      "labFocus": [
+        {
+          "id": "",
+          "value": "lit",
+          "focus": true
+        },
+        {
+          "id": "sections",
+          "value": "96",
+          "focus": true
+        },
+        {
+          "id": "sides",
+          "value": "18",
+          "focus": true
+        },
+        {
+          "id": "normals",
+          "value": "on",
+          "focus": true
+        },
+        {
+          "id": "lab-reset",
+          "value": "",
+          "focus": true
+        }
+      ]
+    },
+    {
+      "w": 320,
+      "h": 568,
+      "idle": true,
+      "coalesced": 8,
+      "rafs": 1,
+      "noLabOnHome": true,
+      "homeFocus": [
+        {
+          "tag": "BUTTON",
+          "mode": "print",
+          "reset": false,
+          "href": null,
+          "focus": true
+        },
+        {
+          "tag": "BUTTON",
+          "mode": "wire",
+          "reset": false,
+          "href": null,
+          "focus": true
+        },
+        {
+          "tag": "A",
+          "reset": false,
+          "href": "lab/toroidal-knot/",
+          "focus": true
+        },
+        {
+          "tag": "BUTTON",
+          "reset": true,
+          "href": null,
+          "focus": true
+        }
+      ],
+      "labFocus": [
+        {
+          "id": "",
+          "value": "lit",
+          "focus": true
+        },
+        {
+          "id": "sections",
+          "value": "96",
+          "focus": true
+        },
+        {
+          "id": "sides",
+          "value": "18",
+          "focus": true
+        },
+        {
+          "id": "normals",
+          "value": "on",
+          "focus": true
+        },
+        {
+          "id": "lab-reset",
+          "value": "",
+          "focus": true
+        }
+      ]
+    }
+  ]
+}
