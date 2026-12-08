@@ -1,0 +1,30 @@
+import fs from 'node:fs/promises';
+import {execFileSync} from 'node:child_process';
+import crypto from 'node:crypto';
+import {chromium} from 'playwright';
+const root='github-pages',out=root+'/docs/evidence/etapa-08';
+await fs.mkdir(out+'/tools',{recursive:true});
+await fs.mkdir('.audit-tools/source08/images',{recursive:true});
+const refs={'agi-material-studio':'2f660aa0cb854f7aa6033aff4fd76f16db52cf25','venda-guard':'4cc8bb28ed4bb84ffbb38eee613f68bdab90d191'};
+const images=[['agi-material-studio','audit/S01-viewer-pbr.png','material-studio/viewer'],...['albedo','normal','roughness','metallic','ao','height'].map(n=>['agi-material-studio',`audit/S01/${n}.png`,`material-studio/${n}`]),...['galeria-topo','componentes','composicao','fundamentos'].map(n=>['venda-guard',`docs/quality/evidence/v0.3.1/depois/${n}-1440.jpg`,`vendaguard/${n}`])];
+const browser=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});
+const page=await browser.newPage();const manifest=[];
+const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
+for(const [repo,path,name] of images){
+ const url=`https://raw.githubusercontent.com/Caayu/${repo}/${refs[repo]}/${path}`;
+ const response=await fetch(url);if(!response.ok)throw Error(url+' '+response.status);const bytes=Buffer.from(await response.arrayBuffer());
+ await fs.writeFile('.audit-tools/source08/images/'+name.replaceAll('/','-')+path.slice(path.lastIndexOf('.')),bytes);
+ const data=await page.evaluate(async ({b,mime})=>{const i=new Image();i.src=`data:${mime};base64,${b}`;await i.decode();const c=document.createElement('canvas');c.width=i.naturalWidth;c.height=i.naturalHeight;c.getContext('2d').drawImage(i,0,0);return {w:c.width,h:c.height,b:c.toDataURL('image/webp',.9).split(',')[1]};},{b:bytes.toString('base64'),mime:path.endsWith('.png')?'image/png':'image/jpeg'});
+ const dest=root+'/assets/'+name+(repo==='agi-material-studio'&&!name.endsWith('viewer')?'.png':'.webp');
+ await fs.mkdir(dest.slice(0,dest.lastIndexOf('/')),{recursive:true});
+ const original=dest.endsWith('.png'),encoded=original?bytes:Buffer.from(data.b,'base64');await fs.writeFile(dest,encoded);
+ manifest.push({repo,commit:refs[repo],path,url:`https://github.com/Caayu/${repo}/blob/${refs[repo]}/${path}`,sourceSha256:hash(bytes),sourceBytes:bytes.length,destination:dest.slice(root.length+1),sha256:hash(encoded),bytes:encoded.length,width:data.w,height:data.h,transformation:original?'PNG original preservado, inclusive profundidade de bits':'Imagem integral, WebP qualidade 0.90 via canvas Chrome; sem recorte'});
+ console.log(name,data.w,data.h,encoded.length);
+}
+await browser.close();await fs.writeFile(out+'/images.json',JSON.stringify(manifest,null,2));
+const base='75c6ca39d69a095ef6ecc4c68ac772fc81b55fc3';
+await fs.mkdir('.audit-tools/etapa08-before',{recursive:true});
+execFileSync('git',['-C',root,'archive','--format=tar','--output=../.audit-tools/etapa08-before.tar',base]);
+execFileSync('tar',['-xf','.audit-tools/etapa08-before.tar','-C','.audit-tools/etapa08-before']);
+const tracked=execFileSync('git',['-C',root,'ls-tree','-r','--name-only',base],{encoding:'utf8'}).trim().split('\n');
+await fs.writeFile(out+'/preservation-before.json',JSON.stringify(await Promise.all(tracked.map(async p=>({path:p,sha256:hash(await fs.readFile('.audit-tools/etapa08-before/'+p))}))),null,2));

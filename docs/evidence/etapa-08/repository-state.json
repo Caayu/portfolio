@@ -1,0 +1,93 @@
+{
+  "checkedAt": "2026-12-07 America/Sao_Paulo",
+  "portfolioBase": "75c6ca39d69a095ef6ecc4c68ac772fc81b55fc3",
+  "branch": "feat/portfolio-v2",
+  "repositories": {
+    "agi-material-studio": {
+      "branch": "main",
+      "sha": "2f660aa0cb854f7aa6033aff4fd76f16db52cf25",
+      "commitDate": "2026-11-30T16:37:57Z",
+      "commitMessage": "initial"
+    },
+    "venda-guard": {
+      "branch": "main",
+      "sha": "4cc8bb28ed4bb84ffbb38eee613f68bdab90d191",
+      "commitDate": "2026-12-02T05:31:34Z",
+      "commitMessage": "docs(quality): CI aprovada no encerramento da v0.3.1; Etapas 02 e 03 em PASS\n\nExecução 46815410342 (52de353): 3 de 3 jobs aprovados. Firefox 40 de 40\ne WebKit 40 de 40 no Linux; o Firefox deixa de estar BLOCKED. Registra\ntambém a execução anterior, cancelada aos 15 min na instalação das\ndependências de sistema.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+    }
+  },
+  "material": {
+    "releases": [],
+    "actionsRuns": 0,
+    "tauriConfig": {
+      "$schema": "https://schema.tauri.app/config/2",
+      "productName": "AGI Material Studio",
+      "version": "0.1.0",
+      "identifier": "dev.agi.materialstudio",
+      "build": {
+        "beforeDevCommand": "npm run dev",
+        "devUrl": "http://127.0.0.1:1420",
+        "beforeBuildCommand": "npm run build",
+        "frontendDist": "../dist"
+      },
+      "app": {
+        "windows": [
+          {
+            "label": "main",
+            "title": "AGI Material Studio",
+            "width": 1440,
+            "height": 920,
+            "minWidth": 1000,
+            "minHeight": 650
+          }
+        ],
+        "security": {
+          "csp": "default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; connect-src ipc: http://ipc.localhost; script-src 'self'"
+        }
+      },
+      "bundle": {
+        "active": false,
+        "icon": [
+          "icons/icon.png",
+          "icons/icon.ico"
+        ]
+      }
+    },
+    "coreTestsWritten": 15,
+    "hostTestsWritten": 10,
+    "testsExecutedThisSession": false
+  },
+  "venda": {
+    "workflowRun": 46815410342,
+    "jobs": [
+      {
+        "id": 143235675587,
+        "name": "Engines (Firefox e WebKit, interações essenciais)",
+        "conclusion": "success"
+      },
+      {
+        "id": 143235675936,
+        "name": "Qualidade (format, lint, tipos, testes, build, E2E)",
+        "conclusion": "success"
+      },
+      {
+        "id": 143235675961,
+        "name": "Infraestrutura de referência (PostgreSQL 18 e Redis 8 reais)",
+        "conclusion": "success"
+      }
+    ],
+    "engineSummary": [
+      "2026-12-02T05:29:38.9042874Z   ✓  32 [firefox-gallery] › tests/e2e/design-system.spec.ts:408:3 › galeria: navegação › abas alternam com as setas e mostram o painel correspondente @engines (1.5s)",
+      "2026-12-02T05:30:31.1189741Z   ✓  72 [webkit-gallery] › tests/e2e/design-system.spec.ts:408:3 › galeria: navegação › abas alternam com as setas e mostram o painel correspondente @engines (2.1s)",
+      "2026-12-02T05:30:45.4861695Z   80 passed (1.6m)"
+    ],
+    "qualitySummary": [
+      "2026-12-02T05:13:24.5694673Z  Test Files  17 passed (17)",
+      "2026-12-02T05:13:24.5695961Z       Tests  210 passed (210)",
+      "2026-12-02T05:13:24.5775130Z All files          |   97.04 |    96.59 |   97.22 |   97.84 |                   ",
+      "2026-12-02T05:16:23.8897077Z   1 skipped",
+      "2026-12-02T05:16:23.8897552Z   248 passed (2.4m)"
+    ],
+    "testsExecutedThisSession": false
+  }
+}

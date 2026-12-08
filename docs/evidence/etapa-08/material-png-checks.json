@@ -1,0 +1,73 @@
+[
+  {
+    "channel": "albedo",
+    "width": 1024,
+    "height": 1024,
+    "depth": 8,
+    "color": 2,
+    "allPixelsEqual": [
+      230,
+      230,
+      230
+    ],
+    "assertion": "Original export constant, decoded independently with PNG unfilter and zlib; not a rerun of the Material Studio pipeline."
+  },
+  {
+    "channel": "normal",
+    "width": 1024,
+    "height": 1024,
+    "depth": 8,
+    "color": 2,
+    "allPixelsEqual": [
+      128,
+      128,
+      255
+    ],
+    "assertion": "Original export constant, decoded independently with PNG unfilter and zlib; not a rerun of the Material Studio pipeline."
+  },
+  {
+    "channel": "roughness",
+    "width": 1024,
+    "height": 1024,
+    "depth": 8,
+    "color": 0,
+    "allPixelsEqual": [
+      13
+    ],
+    "assertion": "Original export constant, decoded independently with PNG unfilter and zlib; not a rerun of the Material Studio pipeline."
+  },
+  {
+    "channel": "metallic",
+    "width": 1024,
+    "height": 1024,
+    "depth": 8,
+    "color": 0,
+    "allPixelsEqual": [
+      255
+    ],
+    "assertion": "Original export constant, decoded independently with PNG unfilter and zlib; not a rerun of the Material Studio pipeline."
+  },
+  {
+    "channel": "ao",
+    "width": 1024,
+    "height": 1024,
+    "depth": 8,
+    "color": 0,
+    "allPixelsEqual": [
+      255
+    ],
+    "assertion": "Original export constant, decoded independently with PNG unfilter and zlib; not a rerun of the Material Studio pipeline."
+  },
+  {
+    "channel": "height",
+    "width": 1024,
+    "height": 1024,
+    "depth": 16,
+    "color": 0,
+    "allPixelsEqual": [
+      128,
+      0
+    ],
+    "assertion": "Original export constant, decoded independently with PNG unfilter and zlib; not a rerun of the Material Studio pipeline."
+  }
+]

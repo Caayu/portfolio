@@ -1,0 +1,1636 @@
+{
+  "date": "2026-12-08T00:51:12.758Z",
+  "browser": "158.0.8127.108",
+  "viewports": [
+    {
+      "w": 1920,
+      "h": 1080,
+      "pages": {
+        "material-studio": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "../../assets/material-studio/viewer.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/material-studio/albedo.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/material-studio/normal.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/material-studio/roughness.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/material-studio/metallic.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/material-studio/ao.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/material-studio/height.png",
+              "loaded": true,
+              "declared": true
+            }
+          ],
+          "anchors": [
+            {
+              "href": "#conteudo",
+              "exists": true
+            },
+            {
+              "href": "#imagem",
+              "exists": true
+            },
+            {
+              "href": "#arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#pipeline",
+              "exists": true
+            },
+            {
+              "href": "#inspecao",
+              "exists": true
+            },
+            {
+              "href": "#decisoes",
+              "exists": true
+            },
+            {
+              "href": "#validacao",
+              "exists": true
+            },
+            {
+              "href": "#fonte-base",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-pipeline",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-validacao",
+              "exists": true
+            },
+            {
+              "href": "#conteudo",
+              "exists": true
+            }
+          ],
+          "metadata": {
+            "title": "AGI Material Studio — Da imagem ao material · Caayu",
+            "description": "Um estudo do protótipo AGI Material Studio v0.1.0: núcleo Rust, Tauri, mapas PBR, matemática, inspeção, decisões e limites de validação.",
+            "canonical": "https://caayu.github.io/portfolio/projects/material-studio/",
+            "og": "https://caayu.github.io/portfolio/projects/material-studio/"
+          },
+          "keyboard": {
+            "links": 40,
+            "passed": 40
+          },
+          "reducedMotion": {
+            "scroll": "auto",
+            "animated": 0
+          }
+        },
+        "vendaguard": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "../../assets/vendaguard/galeria-topo.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/vendaguard/acoes-detail.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/vendaguard/composicao.webp",
+              "loaded": true,
+              "declared": true
+            }
+          ],
+          "anchors": [
+            {
+              "href": "#conteudo",
+              "exists": true
+            },
+            {
+              "href": "#fundacao",
+              "exists": true
+            },
+            {
+              "href": "#arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#design",
+              "exists": true
+            },
+            {
+              "href": "#desempenho",
+              "exists": true
+            },
+            {
+              "href": "#qualidade",
+              "exists": true
+            },
+            {
+              "href": "#decisoes",
+              "exists": true
+            },
+            {
+              "href": "#fonte-estado",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-design",
+              "exists": true
+            },
+            {
+              "href": "#fonte-desempenho",
+              "exists": true
+            },
+            {
+              "href": "#fonte-qualidade",
+              "exists": true
+            },
+            {
+              "href": "#fonte-estado",
+              "exists": true
+            },
+            {
+              "href": "#conteudo",
+              "exists": true
+            }
+          ],
+          "metadata": {
+            "title": "VendaGuard — Antes de monitorar, fundamentar · Caayu",
+            "description": "Estudo do VendaGuard v0.3.1: fundação Next.js, monorepo, design system Fluxo protegido, server-first, desempenho histórico e gates de qualidade.",
+            "canonical": "https://caayu.github.io/portfolio/projects/vendaguard/",
+            "og": "https://caayu.github.io/portfolio/projects/vendaguard/"
+          },
+          "keyboard": {
+            "links": 39,
+            "passed": 39
+          },
+          "reducedMotion": {
+            "scroll": "auto",
+            "animated": 0
+          }
+        }
+      }
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "pages": {
+        "material-studio": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "../../assets/material-studio/viewer.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/material-studio/albedo.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/material-studio/normal.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/material-studio/roughness.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/material-studio/metallic.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/material-studio/ao.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/material-studio/height.png",
+              "loaded": true,
+              "declared": true
+            }
+          ],
+          "anchors": [
+            {
+              "href": "#conteudo",
+              "exists": true
+            },
+            {
+              "href": "#imagem",
+              "exists": true
+            },
+            {
+              "href": "#arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#pipeline",
+              "exists": true
+            },
+            {
+              "href": "#inspecao",
+              "exists": true
+            },
+            {
+              "href": "#decisoes",
+              "exists": true
+            },
+            {
+              "href": "#validacao",
+              "exists": true
+            },
+            {
+              "href": "#fonte-base",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-pipeline",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-validacao",
+              "exists": true
+            },
+            {
+              "href": "#conteudo",
+              "exists": true
+            }
+          ],
+          "metadata": {
+            "title": "AGI Material Studio — Da imagem ao material · Caayu",
+            "description": "Um estudo do protótipo AGI Material Studio v0.1.0: núcleo Rust, Tauri, mapas PBR, matemática, inspeção, decisões e limites de validação.",
+            "canonical": "https://caayu.github.io/portfolio/projects/material-studio/",
+            "og": "https://caayu.github.io/portfolio/projects/material-studio/"
+          },
+          "keyboard": {
+            "links": 40,
+            "passed": 40
+          },
+          "reducedMotion": {
+            "scroll": "auto",
+            "animated": 0
+          }
+        },
+        "vendaguard": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "../../assets/vendaguard/galeria-topo.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/vendaguard/acoes-detail.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/vendaguard/composicao.webp",
+              "loaded": true,
+              "declared": true
+            }
+          ],
+          "anchors": [
+            {
+              "href": "#conteudo",
+              "exists": true
+            },
+            {
+              "href": "#fundacao",
+              "exists": true
+            },
+            {
+              "href": "#arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#design",
+              "exists": true
+            },
+            {
+              "href": "#desempenho",
+              "exists": true
+            },
+            {
+              "href": "#qualidade",
+              "exists": true
+            },
+            {
+              "href": "#decisoes",
+              "exists": true
+            },
+            {
+              "href": "#fonte-estado",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-design",
+              "exists": true
+            },
+            {
+              "href": "#fonte-desempenho",
+              "exists": true
+            },
+            {
+              "href": "#fonte-qualidade",
+              "exists": true
+            },
+            {
+              "href": "#fonte-estado",
+              "exists": true
+            },
+            {
+              "href": "#conteudo",
+              "exists": true
+            }
+          ],
+          "metadata": {
+            "title": "VendaGuard — Antes de monitorar, fundamentar · Caayu",
+            "description": "Estudo do VendaGuard v0.3.1: fundação Next.js, monorepo, design system Fluxo protegido, server-first, desempenho histórico e gates de qualidade.",
+            "canonical": "https://caayu.github.io/portfolio/projects/vendaguard/",
+            "og": "https://caayu.github.io/portfolio/projects/vendaguard/"
+          },
+          "keyboard": {
+            "links": 39,
+            "passed": 39
+          },
+          "reducedMotion": {
+            "scroll": "auto",
+            "animated": 0
+          }
+        }
+      }
+    },
+    {
+      "w": 768,
+      "h": 1024,
+      "pages": {
+        "material-studio": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "../../assets/material-studio/viewer.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/material-studio/albedo.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/material-studio/normal.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/material-studio/roughness.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/material-studio/metallic.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/material-studio/ao.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/material-studio/height.png",
+              "loaded": true,
+              "declared": true
+            }
+          ],
+          "anchors": [
+            {
+              "href": "#conteudo",
+              "exists": true
+            },
+            {
+              "href": "#imagem",
+              "exists": true
+            },
+            {
+              "href": "#arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#pipeline",
+              "exists": true
+            },
+            {
+              "href": "#inspecao",
+              "exists": true
+            },
+            {
+              "href": "#decisoes",
+              "exists": true
+            },
+            {
+              "href": "#validacao",
+              "exists": true
+            },
+            {
+              "href": "#fonte-base",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-pipeline",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-validacao",
+              "exists": true
+            },
+            {
+              "href": "#conteudo",
+              "exists": true
+            }
+          ],
+          "metadata": {
+            "title": "AGI Material Studio — Da imagem ao material · Caayu",
+            "description": "Um estudo do protótipo AGI Material Studio v0.1.0: núcleo Rust, Tauri, mapas PBR, matemática, inspeção, decisões e limites de validação.",
+            "canonical": "https://caayu.github.io/portfolio/projects/material-studio/",
+            "og": "https://caayu.github.io/portfolio/projects/material-studio/"
+          },
+          "keyboard": {
+            "links": 40,
+            "passed": 40
+          },
+          "reducedMotion": {
+            "scroll": "auto",
+            "animated": 0
+          }
+        },
+        "vendaguard": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "../../assets/vendaguard/galeria-topo.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/vendaguard/acoes-detail.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/vendaguard/composicao.webp",
+              "loaded": true,
+              "declared": true
+            }
+          ],
+          "anchors": [
+            {
+              "href": "#conteudo",
+              "exists": true
+            },
+            {
+              "href": "#fundacao",
+              "exists": true
+            },
+            {
+              "href": "#arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#design",
+              "exists": true
+            },
+            {
+              "href": "#desempenho",
+              "exists": true
+            },
+            {
+              "href": "#qualidade",
+              "exists": true
+            },
+            {
+              "href": "#decisoes",
+              "exists": true
+            },
+            {
+              "href": "#fonte-estado",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-design",
+              "exists": true
+            },
+            {
+              "href": "#fonte-desempenho",
+              "exists": true
+            },
+            {
+              "href": "#fonte-qualidade",
+              "exists": true
+            },
+            {
+              "href": "#fonte-estado",
+              "exists": true
+            },
+            {
+              "href": "#conteudo",
+              "exists": true
+            }
+          ],
+          "metadata": {
+            "title": "VendaGuard — Antes de monitorar, fundamentar · Caayu",
+            "description": "Estudo do VendaGuard v0.3.1: fundação Next.js, monorepo, design system Fluxo protegido, server-first, desempenho histórico e gates de qualidade.",
+            "canonical": "https://caayu.github.io/portfolio/projects/vendaguard/",
+            "og": "https://caayu.github.io/portfolio/projects/vendaguard/"
+          },
+          "keyboard": {
+            "links": 39,
+            "passed": 39
+          },
+          "reducedMotion": {
+            "scroll": "auto",
+            "animated": 0
+          }
+        }
+      }
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "pages": {
+        "material-studio": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "../../assets/material-studio/viewer.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/material-studio/albedo.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/material-studio/normal.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/material-studio/roughness.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/material-studio/metallic.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/material-studio/ao.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/material-studio/height.png",
+              "loaded": true,
+              "declared": true
+            }
+          ],
+          "anchors": [
+            {
+              "href": "#conteudo",
+              "exists": true
+            },
+            {
+              "href": "#imagem",
+              "exists": true
+            },
+            {
+              "href": "#arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#pipeline",
+              "exists": true
+            },
+            {
+              "href": "#inspecao",
+              "exists": true
+            },
+            {
+              "href": "#decisoes",
+              "exists": true
+            },
+            {
+              "href": "#validacao",
+              "exists": true
+            },
+            {
+              "href": "#fonte-base",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-pipeline",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-validacao",
+              "exists": true
+            },
+            {
+              "href": "#conteudo",
+              "exists": true
+            }
+          ],
+          "metadata": {
+            "title": "AGI Material Studio — Da imagem ao material · Caayu",
+            "description": "Um estudo do protótipo AGI Material Studio v0.1.0: núcleo Rust, Tauri, mapas PBR, matemática, inspeção, decisões e limites de validação.",
+            "canonical": "https://caayu.github.io/portfolio/projects/material-studio/",
+            "og": "https://caayu.github.io/portfolio/projects/material-studio/"
+          },
+          "keyboard": {
+            "links": 40,
+            "passed": 40
+          },
+          "reducedMotion": {
+            "scroll": "auto",
+            "animated": 0
+          }
+        },
+        "vendaguard": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "../../assets/vendaguard/galeria-topo.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/vendaguard/acoes-detail.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/vendaguard/composicao.webp",
+              "loaded": true,
+              "declared": true
+            }
+          ],
+          "anchors": [
+            {
+              "href": "#conteudo",
+              "exists": true
+            },
+            {
+              "href": "#fundacao",
+              "exists": true
+            },
+            {
+              "href": "#arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#design",
+              "exists": true
+            },
+            {
+              "href": "#desempenho",
+              "exists": true
+            },
+            {
+              "href": "#qualidade",
+              "exists": true
+            },
+            {
+              "href": "#decisoes",
+              "exists": true
+            },
+            {
+              "href": "#fonte-estado",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-design",
+              "exists": true
+            },
+            {
+              "href": "#fonte-desempenho",
+              "exists": true
+            },
+            {
+              "href": "#fonte-qualidade",
+              "exists": true
+            },
+            {
+              "href": "#fonte-estado",
+              "exists": true
+            },
+            {
+              "href": "#conteudo",
+              "exists": true
+            }
+          ],
+          "metadata": {
+            "title": "VendaGuard — Antes de monitorar, fundamentar · Caayu",
+            "description": "Estudo do VendaGuard v0.3.1: fundação Next.js, monorepo, design system Fluxo protegido, server-first, desempenho histórico e gates de qualidade.",
+            "canonical": "https://caayu.github.io/portfolio/projects/vendaguard/",
+            "og": "https://caayu.github.io/portfolio/projects/vendaguard/"
+          },
+          "keyboard": {
+            "links": 39,
+            "passed": 39
+          },
+          "reducedMotion": {
+            "scroll": "auto",
+            "animated": 0
+          }
+        }
+      }
+    },
+    {
+      "w": 320,
+      "h": 568,
+      "pages": {
+        "material-studio": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "../../assets/material-studio/viewer.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/material-studio/albedo.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/material-studio/normal.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/material-studio/roughness.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/material-studio/metallic.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/material-studio/ao.png",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/material-studio/height.png",
+              "loaded": true,
+              "declared": true
+            }
+          ],
+          "anchors": [
+            {
+              "href": "#conteudo",
+              "exists": true
+            },
+            {
+              "href": "#imagem",
+              "exists": true
+            },
+            {
+              "href": "#arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#pipeline",
+              "exists": true
+            },
+            {
+              "href": "#inspecao",
+              "exists": true
+            },
+            {
+              "href": "#decisoes",
+              "exists": true
+            },
+            {
+              "href": "#validacao",
+              "exists": true
+            },
+            {
+              "href": "#fonte-base",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-pipeline",
+              "exists": true
+            },
+            {
+              "href": "#fonte-imagens",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-validacao",
+              "exists": true
+            },
+            {
+              "href": "#conteudo",
+              "exists": true
+            }
+          ],
+          "metadata": {
+            "title": "AGI Material Studio — Da imagem ao material · Caayu",
+            "description": "Um estudo do protótipo AGI Material Studio v0.1.0: núcleo Rust, Tauri, mapas PBR, matemática, inspeção, decisões e limites de validação.",
+            "canonical": "https://caayu.github.io/portfolio/projects/material-studio/",
+            "og": "https://caayu.github.io/portfolio/projects/material-studio/"
+          },
+          "keyboard": {
+            "links": 40,
+            "passed": 40
+          },
+          "reducedMotion": {
+            "scroll": "auto",
+            "animated": 0
+          }
+        },
+        "vendaguard": {
+          "errors": [],
+          "overflow": {
+            "page": false,
+            "offenders": []
+          },
+          "images": [
+            {
+              "src": "../../assets/vendaguard/galeria-topo.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/vendaguard/acoes-detail.webp",
+              "loaded": true,
+              "declared": true
+            },
+            {
+              "src": "../../assets/vendaguard/composicao.webp",
+              "loaded": true,
+              "declared": true
+            }
+          ],
+          "anchors": [
+            {
+              "href": "#conteudo",
+              "exists": true
+            },
+            {
+              "href": "#fundacao",
+              "exists": true
+            },
+            {
+              "href": "#arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#design",
+              "exists": true
+            },
+            {
+              "href": "#desempenho",
+              "exists": true
+            },
+            {
+              "href": "#qualidade",
+              "exists": true
+            },
+            {
+              "href": "#decisoes",
+              "exists": true
+            },
+            {
+              "href": "#fonte-estado",
+              "exists": true
+            },
+            {
+              "href": "#fonte-arquitetura",
+              "exists": true
+            },
+            {
+              "href": "#fonte-design",
+              "exists": true
+            },
+            {
+              "href": "#fonte-desempenho",
+              "exists": true
+            },
+            {
+              "href": "#fonte-qualidade",
+              "exists": true
+            },
+            {
+              "href": "#fonte-estado",
+              "exists": true
+            },
+            {
+              "href": "#conteudo",
+              "exists": true
+            }
+          ],
+          "metadata": {
+            "title": "VendaGuard — Antes de monitorar, fundamentar · Caayu",
+            "description": "Estudo do VendaGuard v0.3.1: fundação Next.js, monorepo, design system Fluxo protegido, server-first, desempenho histórico e gates de qualidade.",
+            "canonical": "https://caayu.github.io/portfolio/projects/vendaguard/",
+            "og": "https://caayu.github.io/portfolio/projects/vendaguard/"
+          },
+          "keyboard": {
+            "links": 39,
+            "passed": 39
+          },
+          "reducedMotion": {
+            "scroll": "auto",
+            "animated": 0
+          }
+        }
+      }
+    }
+  ],
+  "noJS": [
+    {
+      "name": "material-studio",
+      "w": 1920,
+      "h": 1080,
+      "overflow": false,
+      "words": 1784
+    },
+    {
+      "name": "vendaguard",
+      "w": 1920,
+      "h": 1080,
+      "overflow": false,
+      "words": 1828
+    },
+    {
+      "name": "material-studio",
+      "w": 1440,
+      "h": 900,
+      "overflow": false,
+      "words": 1784
+    },
+    {
+      "name": "vendaguard",
+      "w": 1440,
+      "h": 900,
+      "overflow": false,
+      "words": 1828
+    },
+    {
+      "name": "material-studio",
+      "w": 768,
+      "h": 1024,
+      "overflow": false,
+      "words": 1784
+    },
+    {
+      "name": "vendaguard",
+      "w": 768,
+      "h": 1024,
+      "overflow": false,
+      "words": 1828
+    },
+    {
+      "name": "material-studio",
+      "w": 390,
+      "h": 844,
+      "overflow": false,
+      "words": 1784
+    },
+    {
+      "name": "vendaguard",
+      "w": 390,
+      "h": 844,
+      "overflow": false,
+      "words": 1828
+    },
+    {
+      "name": "material-studio",
+      "w": 320,
+      "h": 568,
+      "overflow": false,
+      "words": 1784
+    },
+    {
+      "name": "vendaguard",
+      "w": 320,
+      "h": 568,
+      "overflow": false,
+      "words": 1828
+    }
+  ],
+  "preservation": [],
+  "internalLinks": [
+    {
+      "url": "http://localhost:5138/portfolio/projects/material-studio/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5138/portfolio/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5138/portfolio/assets/material-studio/viewer.webp",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5138/portfolio/assets/material-studio/albedo.png",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5138/portfolio/assets/material-studio/normal.png",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5138/portfolio/assets/material-studio/roughness.png",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5138/portfolio/assets/material-studio/metallic.png",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5138/portfolio/assets/material-studio/ao.png",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5138/portfolio/assets/material-studio/height.png",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5138/portfolio/docs/evidence/etapa-08/images.json",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5138/portfolio/docs/evidence/etapa-08/MATERIAL_STUDIO_SOURCES.md",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5138/portfolio/projects/vendaguard/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5138/portfolio/assets/vendaguard/galeria-topo.webp",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5138/portfolio/assets/vendaguard/componentes.webp",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5138/portfolio/assets/vendaguard/composicao.webp",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5138/portfolio/docs/evidence/etapa-08/VENDAGUARD_SOURCES.md",
+      "status": 200
+    }
+  ],
+  "contrast": [],
+  "files": {
+    "unchanged": [
+      ".nojekyll",
+      "app.js",
+      "assets/BarlowCondensed-OFL.txt",
+      "assets/IBMPlexMono-OFL.txt",
+      "assets/SpaceGrotesk-OFL.txt",
+      "assets/agi-engine/collision-1600.webp",
+      "assets/agi-engine/collision-800.webp",
+      "assets/agi-engine/lab-960.webp",
+      "assets/agi-engine/village-1600.webp",
+      "assets/agi-engine/village-800.webp",
+      "assets/caayu-cartaz.jpg",
+      "assets/cerne.webp",
+      "assets/cerne/aos-soa.webp",
+      "assets/cerne/cache.webp",
+      "assets/cerne/debugger-detail.webp",
+      "assets/cerne/debugger.webp",
+      "assets/cerne/performance.webp",
+      "assets/cerne/transformacoes.webp",
+      "assets/engine.webp",
+      "assets/fazendinha.png",
+      "assets/material.webp",
+      "assets/mono.ttf",
+      "assets/no-toroidal.png",
+      "assets/poster.ttf",
+      "assets/space.ttf",
+      "assets/vale-verde.webp",
+      "assets/vale-verde/farm.png",
+      "assets/vale-verde/hd2d-morning.webp",
+      "assets/vale-verde/hd2d-winter.webp",
+      "assets/vale-verde/house.png",
+      "assets/vendaguard-acoes.webp",
+      "assets/vendaguard-componentes.jpg",
+      "assets/vendaguard.svg",
+      "case-study.css",
+      "docs/AUDIT.md",
+      "docs/PERFORMANCE_BASELINE.md",
+      "docs/evidence/1440x900-full.png",
+      "docs/evidence/1440x900.png",
+      "docs/evidence/1920x1080-full.png",
+      "docs/evidence/1920x1080.png",
+      "docs/evidence/320x568-full.png",
+      "docs/evidence/320x568.png",
+      "docs/evidence/390x844-full.png",
+      "docs/evidence/390x844.png",
+      "docs/evidence/768x1024-full.png",
+      "docs/evidence/768x1024.png",
+      "docs/evidence/browser-audit.json",
+      "docs/evidence/etapa-02/README.md",
+      "docs/evidence/etapa-02/browser-checks.json",
+      "docs/evidence/etapa-02/fallback-geometry-antes.txt",
+      "docs/evidence/etapa-02/fallback-geometry.txt",
+      "docs/evidence/etapa-02/lighthouse-antes-desktop.json",
+      "docs/evidence/etapa-02/lighthouse-antes-mobile.json",
+      "docs/evidence/etapa-02/lighthouse-compare.json",
+      "docs/evidence/etapa-02/lighthouse-depois-desktop.json",
+      "docs/evidence/etapa-02/lighthouse-depois-mobile.json",
+      "docs/evidence/etapa-02/screens/1440x900-full.png",
+      "docs/evidence/etapa-02/screens/1440x900.png",
+      "docs/evidence/etapa-02/screens/1920x1080-full.png",
+      "docs/evidence/etapa-02/screens/1920x1080.png",
+      "docs/evidence/etapa-02/screens/320x568-full.png",
+      "docs/evidence/etapa-02/screens/320x568.png",
+      "docs/evidence/etapa-02/screens/390x844-full.png",
+      "docs/evidence/etapa-02/screens/390x844-sem-js.png",
+      "docs/evidence/etapa-02/screens/390x844.png",
+      "docs/evidence/etapa-02/screens/768x1024-full.png",
+      "docs/evidence/etapa-02/screens/768x1024.png",
+      "docs/evidence/etapa-02/tools/checks.mjs",
+      "docs/evidence/etapa-02/tools/diag.mjs",
+      "docs/evidence/etapa-02/tools/lh-compare-sim.mjs",
+      "docs/evidence/etapa-02/tools/lh-compare.mjs",
+      "docs/evidence/etapa-02/tools/serve2.mjs",
+      "docs/evidence/etapa-02/tools/shots.mjs",
+      "docs/evidence/etapa-03/README.md",
+      "docs/evidence/etapa-03/browser-checks.json",
+      "docs/evidence/etapa-03/lighthouse-compare.json",
+      "docs/evidence/etapa-03/lighthouse-depois-desktop.json",
+      "docs/evidence/etapa-03/lighthouse-depois-mobile.json",
+      "docs/evidence/etapa-03/refino-vendaguard/antes-1440x900.png",
+      "docs/evidence/etapa-03/refino-vendaguard/antes-390x844.png",
+      "docs/evidence/etapa-03/refino-vendaguard/depois-1440x900.png",
+      "docs/evidence/etapa-03/refino-vendaguard/depois-1920x1080.png",
+      "docs/evidence/etapa-03/refino-vendaguard/depois-320x568.png",
+      "docs/evidence/etapa-03/refino-vendaguard/depois-390x844.png",
+      "docs/evidence/etapa-03/refino-vendaguard/depois-768x1024.png",
+      "docs/evidence/etapa-03/refino-vendaguard/lighthouse-compare.json",
+      "docs/evidence/etapa-03/screens/1440x900-full.jpg",
+      "docs/evidence/etapa-03/screens/1440x900-sem-js.jpg",
+      "docs/evidence/etapa-03/screens/1440x900.png",
+      "docs/evidence/etapa-03/screens/1920x1080-full.jpg",
+      "docs/evidence/etapa-03/screens/1920x1080.png",
+      "docs/evidence/etapa-03/screens/320x568-full.jpg",
+      "docs/evidence/etapa-03/screens/320x568.png",
+      "docs/evidence/etapa-03/screens/390x844-full.jpg",
+      "docs/evidence/etapa-03/screens/390x844-sem-js.jpg",
+      "docs/evidence/etapa-03/screens/390x844.png",
+      "docs/evidence/etapa-03/screens/768x1024-full.jpg",
+      "docs/evidence/etapa-03/screens/768x1024.png",
+      "docs/evidence/etapa-03/screens/antes-1440x900-projetos.png",
+      "docs/evidence/etapa-03/screens/antes-1920x1080-projetos.png",
+      "docs/evidence/etapa-03/screens/antes-320x568-projetos.png",
+      "docs/evidence/etapa-03/screens/antes-390x844-projetos.png",
+      "docs/evidence/etapa-03/screens/antes-768x1024-projetos.png",
+      "docs/evidence/etapa-03/tools/checks3.mjs",
+      "docs/evidence/etapa-03/tools/crop.mjs",
+      "docs/evidence/etapa-03/tools/lh-compare-sim.mjs",
+      "docs/evidence/etapa-03/tools/mkimg.mjs",
+      "docs/evidence/etapa-03/tools/serve2.mjs",
+      "docs/evidence/etapa-03/tools/shot-el.mjs",
+      "docs/evidence/etapa-03/tools/shots3.mjs",
+      "docs/evidence/etapa-04/README.md",
+      "docs/evidence/etapa-04/browser-checks.json",
+      "docs/evidence/etapa-04/lighthouse-compare.json",
+      "docs/evidence/etapa-04/lighthouse-depois-desktop.json",
+      "docs/evidence/etapa-04/lighthouse-depois-mobile.json",
+      "docs/evidence/etapa-04/refino-conteudo/README.md",
+      "docs/evidence/etapa-04/refino-conteudo/browser-checks.json",
+      "docs/evidence/etapa-04/refino-conteudo/lighthouse-compare.json",
+      "docs/evidence/etapa-04/refino-conteudo/lighthouse-depois-desktop.json",
+      "docs/evidence/etapa-04/refino-conteudo/lighthouse-depois-mobile.json",
+      "docs/evidence/etapa-04/refino-conteudo/nkey/1440x900.png",
+      "docs/evidence/etapa-04/refino-conteudo/nkey/1920x1080.png",
+      "docs/evidence/etapa-04/refino-conteudo/nkey/320x568.png",
+      "docs/evidence/etapa-04/refino-conteudo/nkey/390x844.png",
+      "docs/evidence/etapa-04/refino-conteudo/nkey/768x1024.png",
+      "docs/evidence/etapa-04/refino-conteudo/nkey/checks.json",
+      "docs/evidence/etapa-04/refino-conteudo/no-js-technologies.json",
+      "docs/evidence/etapa-04/refino-conteudo/screens/1440x900-experiencia.png",
+      "docs/evidence/etapa-04/refino-conteudo/screens/1440x900-sem-js.png",
+      "docs/evidence/etapa-04/refino-conteudo/screens/1440x900-tecnologias.png",
+      "docs/evidence/etapa-04/refino-conteudo/screens/1920x1080-experiencia.png",
+      "docs/evidence/etapa-04/refino-conteudo/screens/1920x1080-tecnologias.png",
+      "docs/evidence/etapa-04/refino-conteudo/screens/320x568-experiencia.png",
+      "docs/evidence/etapa-04/refino-conteudo/screens/320x568-tecnologias.png",
+      "docs/evidence/etapa-04/refino-conteudo/screens/390x844-experiencia.png",
+      "docs/evidence/etapa-04/refino-conteudo/screens/390x844-sem-js.png",
+      "docs/evidence/etapa-04/refino-conteudo/screens/390x844-tecnologias.png",
+      "docs/evidence/etapa-04/refino-conteudo/screens/768x1024-experiencia.png",
+      "docs/evidence/etapa-04/refino-conteudo/screens/768x1024-tecnologias.png",
+      "docs/evidence/etapa-04/refino-conteudo/source-preservation.json",
+      "docs/evidence/etapa-04/refino-conteudo/tools/checks41.mjs",
+      "docs/evidence/etapa-04/screens/1440x900-experiencia.png",
+      "docs/evidence/etapa-04/screens/1440x900-sem-js.png",
+      "docs/evidence/etapa-04/screens/1920x1080-experiencia.png",
+      "docs/evidence/etapa-04/screens/320x568-experiencia.png",
+      "docs/evidence/etapa-04/screens/390x844-experiencia.png",
+      "docs/evidence/etapa-04/screens/390x844-sem-js.png",
+      "docs/evidence/etapa-04/screens/768x1024-experiencia.png",
+      "docs/evidence/etapa-04/source-preservation.json",
+      "docs/evidence/etapa-04/tools/checks4.mjs",
+      "docs/evidence/etapa-04/tools/lh-compare-sim.mjs",
+      "docs/evidence/etapa-04/tools/serve2.mjs",
+      "docs/evidence/etapa-05/AGI_ENGINE_SOURCES.md",
+      "docs/evidence/etapa-05/README.md",
+      "docs/evidence/etapa-05/SOURCE_EXCERPTS.md",
+      "docs/evidence/etapa-05/branches.json",
+      "docs/evidence/etapa-05/broadphase-v040-reference.csv",
+      "docs/evidence/etapa-05/browser-checks-case-final.json",
+      "docs/evidence/etapa-05/browser-checks.json",
+      "docs/evidence/etapa-05/external-links.json",
+      "docs/evidence/etapa-05/images.json",
+      "docs/evidence/etapa-05/initial-case-mobile-1.json",
+      "docs/evidence/etapa-05/lh-case-desktop-1.json",
+      "docs/evidence/etapa-05/lh-case-desktop-2.json",
+      "docs/evidence/etapa-05/lh-case-desktop-3.json",
+      "docs/evidence/etapa-05/lh-case-mobile-1.json",
+      "docs/evidence/etapa-05/lh-case-mobile-2.json",
+      "docs/evidence/etapa-05/lh-case-mobile-3.json",
+      "docs/evidence/etapa-05/lh-home-desktop-1.json",
+      "docs/evidence/etapa-05/lh-home-desktop-2.json",
+      "docs/evidence/etapa-05/lh-home-desktop-3.json",
+      "docs/evidence/etapa-05/lh-home-mobile-1.json",
+      "docs/evidence/etapa-05/lh-home-mobile-2.json",
+      "docs/evidence/etapa-05/lh-home-mobile-3.json",
+      "docs/evidence/etapa-05/lighthouse-compare.json",
+      "docs/evidence/etapa-05/lighthouse-initial.json",
+      "docs/evidence/etapa-05/recent-commits.json",
+      "docs/evidence/etapa-05/screens/case-1440x900-architecture.png",
+      "docs/evidence/etapa-05/screens/case-1440x900-demo.png",
+      "docs/evidence/etapa-05/screens/case-1440x900-full.jpg",
+      "docs/evidence/etapa-05/screens/case-1440x900-no-js.jpg",
+      "docs/evidence/etapa-05/screens/case-1440x900-performance.png",
+      "docs/evidence/etapa-05/screens/case-1440x900-pipeline.png",
+      "docs/evidence/etapa-05/screens/case-1440x900-validation.png",
+      "docs/evidence/etapa-05/screens/case-1440x900.png",
+      "docs/evidence/etapa-05/screens/case-1920x1080-architecture.png",
+      "docs/evidence/etapa-05/screens/case-1920x1080-demo.png",
+      "docs/evidence/etapa-05/screens/case-1920x1080-full.jpg",
+      "docs/evidence/etapa-05/screens/case-1920x1080-performance.png",
+      "docs/evidence/etapa-05/screens/case-1920x1080-pipeline.png",
+      "docs/evidence/etapa-05/screens/case-1920x1080.png",
+      "docs/evidence/etapa-05/screens/case-320x568-architecture.png",
+      "docs/evidence/etapa-05/screens/case-320x568-demo.png",
+      "docs/evidence/etapa-05/screens/case-320x568-full.jpg",
+      "docs/evidence/etapa-05/screens/case-320x568-performance.png",
+      "docs/evidence/etapa-05/screens/case-320x568-pipeline.png",
+      "docs/evidence/etapa-05/screens/case-320x568-validation.png",
+      "docs/evidence/etapa-05/screens/case-320x568.png",
+      "docs/evidence/etapa-05/screens/case-390x844-architecture.png",
+      "docs/evidence/etapa-05/screens/case-390x844-demo.png",
+      "docs/evidence/etapa-05/screens/case-390x844-full.jpg",
+      "docs/evidence/etapa-05/screens/case-390x844-no-js.jpg",
+      "docs/evidence/etapa-05/screens/case-390x844-performance.png",
+      "docs/evidence/etapa-05/screens/case-390x844-pipeline.png",
+      "docs/evidence/etapa-05/screens/case-390x844.png",
+      "docs/evidence/etapa-05/screens/case-768x1024-architecture.png",
+      "docs/evidence/etapa-05/screens/case-768x1024-demo.png",
+      "docs/evidence/etapa-05/screens/case-768x1024-full.jpg",
+      "docs/evidence/etapa-05/screens/case-768x1024-performance.png",
+      "docs/evidence/etapa-05/screens/case-768x1024-pipeline.png",
+      "docs/evidence/etapa-05/screens/case-768x1024.png",
+      "docs/evidence/etapa-05/screens/home-1440x900-agi.png",
+      "docs/evidence/etapa-05/screens/home-1440x900-full.jpg",
+      "docs/evidence/etapa-05/screens/home-1440x900.png",
+      "docs/evidence/etapa-05/screens/home-1920x1080-agi.png",
+      "docs/evidence/etapa-05/screens/home-1920x1080-full.jpg",
+      "docs/evidence/etapa-05/screens/home-1920x1080.png",
+      "docs/evidence/etapa-05/screens/home-320x568-agi.png",
+      "docs/evidence/etapa-05/screens/home-320x568-full.jpg",
+      "docs/evidence/etapa-05/screens/home-320x568.png",
+      "docs/evidence/etapa-05/screens/home-390x844-agi.png",
+      "docs/evidence/etapa-05/screens/home-390x844-full.jpg",
+      "docs/evidence/etapa-05/screens/home-390x844.png",
+      "docs/evidence/etapa-05/screens/home-768x1024-agi.png",
+      "docs/evidence/etapa-05/screens/home-768x1024-full.jpg",
+      "docs/evidence/etapa-05/screens/home-768x1024.png",
+      "docs/evidence/etapa-05/source-preservation.json",
+      "docs/evidence/etapa-05/tools/agi-images.mjs",
+      "docs/evidence/etapa-05/tools/checks5.mjs",
+      "docs/evidence/etapa-05/tools/lighthouse5.mjs",
+      "docs/evidence/etapa-05/tools/links5.mjs",
+      "docs/evidence/etapa-05/tools/preservation5.mjs",
+      "docs/evidence/etapa-05/tools/serve5.mjs",
+      "docs/evidence/etapa-05/tools/shots-final5.mjs",
+      "docs/evidence/etapa-06/README.md",
+      "docs/evidence/etapa-06/SOURCE_EXCERPTS.md",
+      "docs/evidence/etapa-06/VALE_VERDE_SOURCES.md",
+      "docs/evidence/etapa-06/branches.json",
+      "docs/evidence/etapa-06/browser-checks.json",
+      "docs/evidence/etapa-06/external-links.json",
+      "docs/evidence/etapa-06/game/publication.json",
+      "docs/evidence/etapa-06/hd2d-ci.json",
+      "docs/evidence/etapa-06/lh-home-desktop-1.json",
+      "docs/evidence/etapa-06/lh-home-desktop-2.json",
+      "docs/evidence/etapa-06/lh-home-desktop-3.json",
+      "docs/evidence/etapa-06/lh-home-mobile-1.json",
+      "docs/evidence/etapa-06/lh-home-mobile-2.json",
+      "docs/evidence/etapa-06/lh-home-mobile-3.json",
+      "docs/evidence/etapa-06/lh-vale-verde-desktop-1.json",
+      "docs/evidence/etapa-06/lh-vale-verde-desktop-2.json",
+      "docs/evidence/etapa-06/lh-vale-verde-desktop-3.json",
+      "docs/evidence/etapa-06/lh-vale-verde-mobile-1.json",
+      "docs/evidence/etapa-06/lh-vale-verde-mobile-2.json",
+      "docs/evidence/etapa-06/lh-vale-verde-mobile-3.json",
+      "docs/evidence/etapa-06/lighthouse-compare.json",
+      "docs/evidence/etapa-06/screens/agi-engine-1440x900.png",
+      "docs/evidence/etapa-06/screens/agi-engine-1920x1080.png",
+      "docs/evidence/etapa-06/screens/agi-engine-320x568.png",
+      "docs/evidence/etapa-06/screens/agi-engine-390x844.png",
+      "docs/evidence/etapa-06/screens/agi-engine-768x1024.png",
+      "docs/evidence/etapa-06/screens/chapter-arquitetura-1440.png",
+      "docs/evidence/etapa-06/screens/chapter-arquitetura-390.png",
+      "docs/evidence/etapa-06/screens/chapter-arte-1440.png",
+      "docs/evidence/etapa-06/screens/chapter-arte-390.png",
+      "docs/evidence/etapa-06/screens/chapter-demonstracao-1440.png",
+      "docs/evidence/etapa-06/screens/chapter-demonstracao-390.png",
+      "docs/evidence/etapa-06/screens/chapter-persistencia-1440.png",
+      "docs/evidence/etapa-06/screens/chapter-persistencia-390.png",
+      "docs/evidence/etapa-06/screens/chapter-sistemas-1440.png",
+      "docs/evidence/etapa-06/screens/chapter-sistemas-390.png",
+      "docs/evidence/etapa-06/screens/home-1440x900.png",
+      "docs/evidence/etapa-06/screens/home-1920x1080.png",
+      "docs/evidence/etapa-06/screens/home-320x568.png",
+      "docs/evidence/etapa-06/screens/home-390x844.png",
+      "docs/evidence/etapa-06/screens/home-768x1024.png",
+      "docs/evidence/etapa-06/screens/home-farm-1440x900.png",
+      "docs/evidence/etapa-06/screens/home-farm-1920x1080.png",
+      "docs/evidence/etapa-06/screens/home-farm-320x568.png",
+      "docs/evidence/etapa-06/screens/home-farm-390x844.png",
+      "docs/evidence/etapa-06/screens/home-farm-768x1024.png",
+      "docs/evidence/etapa-06/screens/vale-verde-1440x900-full.jpg",
+      "docs/evidence/etapa-06/screens/vale-verde-1440x900.png",
+      "docs/evidence/etapa-06/screens/vale-verde-1920x1080-full.jpg",
+      "docs/evidence/etapa-06/screens/vale-verde-1920x1080.png",
+      "docs/evidence/etapa-06/screens/vale-verde-320x568-full.jpg",
+      "docs/evidence/etapa-06/screens/vale-verde-320x568.png",
+      "docs/evidence/etapa-06/screens/vale-verde-390-no-js.jpg",
+      "docs/evidence/etapa-06/screens/vale-verde-390x844-full.jpg",
+      "docs/evidence/etapa-06/screens/vale-verde-390x844.png",
+      "docs/evidence/etapa-06/screens/vale-verde-768x1024-full.jpg",
+      "docs/evidence/etapa-06/screens/vale-verde-768x1024.png",
+      "docs/evidence/etapa-06/source-preservation.json",
+      "docs/evidence/etapa-06/tools/checks6.mjs",
+      "docs/evidence/etapa-06/tools/inspect-game6.mjs",
+      "docs/evidence/etapa-06/tools/lh6-run.mjs",
+      "docs/evidence/etapa-06/tools/lighthouse5.mjs",
+      "docs/evidence/etapa-06/tools/links6.mjs",
+      "docs/evidence/etapa-06/tools/preservation6.mjs",
+      "docs/evidence/etapa-06/tools/serve5.mjs",
+      "docs/evidence/etapa-06/workflow-runs.json",
+      "docs/evidence/etapa-07/CERNE_SOURCES.md",
+      "docs/evidence/etapa-07/README.md",
+      "docs/evidence/etapa-07/SOURCE_EXCERPTS.md",
+      "docs/evidence/etapa-07/benchmark-extract.json",
+      "docs/evidence/etapa-07/browser-checks.json",
+      "docs/evidence/etapa-07/external-links.json",
+      "docs/evidence/etapa-07/historical-validation.json",
+      "docs/evidence/etapa-07/images.json",
+      "docs/evidence/etapa-07/lh-cerne-desktop-1.json",
+      "docs/evidence/etapa-07/lh-cerne-desktop-2.json",
+      "docs/evidence/etapa-07/lh-cerne-desktop-3.json",
+      "docs/evidence/etapa-07/lh-cerne-mobile-1.json",
+      "docs/evidence/etapa-07/lh-cerne-mobile-2.json",
+      "docs/evidence/etapa-07/lh-cerne-mobile-3.json",
+      "docs/evidence/etapa-07/lh-home-desktop-1.json",
+      "docs/evidence/etapa-07/lh-home-desktop-2.json",
+      "docs/evidence/etapa-07/lh-home-desktop-3.json",
+      "docs/evidence/etapa-07/lh-home-mobile-1.json",
+      "docs/evidence/etapa-07/lh-home-mobile-2.json",
+      "docs/evidence/etapa-07/lh-home-mobile-3.json",
+      "docs/evidence/etapa-07/lighthouse-compare.json",
+      "docs/evidence/etapa-07/repository-state.json",
+      "docs/evidence/etapa-07/screens/agi-engine-1440x900.png",
+      "docs/evidence/etapa-07/screens/agi-engine-1920x1080.png",
+      "docs/evidence/etapa-07/screens/agi-engine-320x568.png",
+      "docs/evidence/etapa-07/screens/agi-engine-390x844.png",
+      "docs/evidence/etapa-07/screens/agi-engine-768x1024.png",
+      "docs/evidence/etapa-07/screens/cerne-1440x900-full.jpg",
+      "docs/evidence/etapa-07/screens/cerne-1440x900.png",
+      "docs/evidence/etapa-07/screens/cerne-1920x1080-full.jpg",
+      "docs/evidence/etapa-07/screens/cerne-1920x1080.png",
+      "docs/evidence/etapa-07/screens/cerne-320x568-full.jpg",
+      "docs/evidence/etapa-07/screens/cerne-320x568.png",
+      "docs/evidence/etapa-07/screens/cerne-390-no-js.jpg",
+      "docs/evidence/etapa-07/screens/cerne-390x844-full.jpg",
+      "docs/evidence/etapa-07/screens/cerne-390x844.png",
+      "docs/evidence/etapa-07/screens/cerne-768x1024-full.jpg",
+      "docs/evidence/etapa-07/screens/cerne-768x1024.png",
+      "docs/evidence/etapa-07/screens/chapter-aprendizagem-1440.png",
+      "docs/evidence/etapa-07/screens/chapter-aprendizagem-390.png",
+      "docs/evidence/etapa-07/screens/chapter-arquitetura-1440.png",
+      "docs/evidence/etapa-07/screens/chapter-arquitetura-390.png",
+      "docs/evidence/etapa-07/screens/chapter-debugger-1440.png",
+      "docs/evidence/etapa-07/screens/chapter-debugger-390.png",
+      "docs/evidence/etapa-07/screens/chapter-performance-1440.png",
+      "docs/evidence/etapa-07/screens/chapter-performance-390.png",
+      "docs/evidence/etapa-07/screens/chapter-validacao-1440.png",
+      "docs/evidence/etapa-07/screens/chapter-validacao-390.png",
+      "docs/evidence/etapa-07/screens/chapter-workbenches-1440.png",
+      "docs/evidence/etapa-07/screens/chapter-workbenches-390.png",
+      "docs/evidence/etapa-07/screens/home-1440x900.png",
+      "docs/evidence/etapa-07/screens/home-1920x1080.png",
+      "docs/evidence/etapa-07/screens/home-320x568.png",
+      "docs/evidence/etapa-07/screens/home-390x844.png",
+      "docs/evidence/etapa-07/screens/home-768x1024.png",
+      "docs/evidence/etapa-07/screens/home-cerne-1440x900.png",
+      "docs/evidence/etapa-07/screens/home-cerne-1920x1080.png",
+      "docs/evidence/etapa-07/screens/home-cerne-320x568.png",
+      "docs/evidence/etapa-07/screens/home-cerne-390x844.png",
+      "docs/evidence/etapa-07/screens/home-cerne-768x1024.png",
+      "docs/evidence/etapa-07/screens/vale-verde-1440x900.png",
+      "docs/evidence/etapa-07/screens/vale-verde-1920x1080.png",
+      "docs/evidence/etapa-07/screens/vale-verde-320x568.png",
+      "docs/evidence/etapa-07/screens/vale-verde-390x844.png",
+      "docs/evidence/etapa-07/screens/vale-verde-768x1024.png",
+      "docs/evidence/etapa-07/source-preservation.json",
+      "docs/evidence/etapa-07/tools/checks7.mjs",
+      "docs/evidence/etapa-07/tools/lh7-run.mjs",
+      "docs/evidence/etapa-07/tools/lighthouse7.mjs",
+      "docs/evidence/etapa-07/tools/links7.mjs",
+      "docs/evidence/etapa-07/tools/prepare7.mjs",
+      "docs/evidence/etapa-07/tools/preservation7.mjs",
+      "docs/evidence/etapa-07/tools/serve5.mjs",
+      "docs/evidence/lighthouse-desktop.html",
+      "docs/evidence/lighthouse-desktop.json",
+      "docs/evidence/lighthouse-mobile.html",
+      "docs/evidence/lighthouse-mobile.json",
+      "docs/evidence/lighthouse-summary.json",
+      "docs/evidence/publication.json",
+      "docs/evidence/tools/README.md",
+      "docs/evidence/tools/audit.mjs",
+      "docs/evidence/tools/lighthouse.mjs",
+      "favicon.svg",
+      "malha.js",
+      "projects/agi-engine/index.html",
+      "projects/cerne/cerne.css",
+      "projects/cerne/index.html",
+      "projects/vale-verde/index.html",
+      "projects/vale-verde/vale-verde.css",
+      "style.css"
+    ],
+    "changedAllowed": [
+      "docs/CONTENT_PENDING.md",
+      "docs/DESIGN_DIRECTION.md",
+      "docs/ROADMAP.md",
+      "index.html"
+    ]
+  }
+}

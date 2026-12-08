@@ -1,0 +1,670 @@
+{
+  "date": "2026-12-08T00:52:19.760Z",
+  "os": "Windows_NT 10.0.26300 x64",
+  "node": "v24.12.0",
+  "runsPerProfile": 3,
+  "results": [
+    {
+      "label": "home",
+      "url": "http://localhost:5138/portfolio/",
+      "mode": "mobile",
+      "median": {
+        "cls": 0.01838312850435062,
+        "lcp": 955.3409999999999,
+        "fcp": 955.3409999999999,
+        "tbt": 0,
+        "performance": 100,
+        "bytes": 269759
+      },
+      "runs": [
+        {
+          "i": 0,
+          "fetchTime": "2026-12-08T00:47:11.872Z",
+          "formFactor": "mobile",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.01838312850435062,
+          "lcp": 956.2613000000001,
+          "fcp": 956.2613000000001,
+          "tbt": 9,
+          "bytes": 269759,
+          "shifts": [
+            {
+              "score": 0.018383,
+              "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+            }
+          ],
+          "warnings": []
+        },
+        {
+          "i": 1,
+          "fetchTime": "2026-12-08T00:47:19.357Z",
+          "formFactor": "mobile",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.01838312850435062,
+          "lcp": 952.845,
+          "fcp": 952.845,
+          "tbt": 0,
+          "bytes": 269759,
+          "shifts": [
+            {
+              "score": 0.018383,
+              "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+            }
+          ],
+          "warnings": []
+        },
+        {
+          "i": 2,
+          "fetchTime": "2026-12-08T00:47:26.627Z",
+          "formFactor": "mobile",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.01838312850435062,
+          "lcp": 955.3409999999999,
+          "fcp": 955.3409999999999,
+          "tbt": 0,
+          "bytes": 269759,
+          "shifts": [
+            {
+              "score": 0.018383,
+              "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+            }
+          ],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "label": "home",
+      "url": "http://localhost:5138/portfolio/",
+      "mode": "desktop",
+      "median": {
+        "cls": 0.009747187299195395,
+        "lcp": 405.8116,
+        "fcp": 405.8116,
+        "tbt": 0,
+        "performance": 100,
+        "bytes": 355132
+      },
+      "runs": [
+        {
+          "i": 0,
+          "fetchTime": "2026-12-08T00:47:33.891Z",
+          "formFactor": "desktop",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.009747187299195395,
+          "lcp": 403.37980000000005,
+          "fcp": 403.37980000000005,
+          "tbt": 0,
+          "bytes": 355132,
+          "shifts": [
+            {
+              "score": 0.008032,
+              "node": "section.hero > div.wrap > div.intro > h1#nome"
+            },
+            {
+              "score": 0.001715,
+              "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+            }
+          ],
+          "warnings": []
+        },
+        {
+          "i": 1,
+          "fetchTime": "2026-12-08T00:47:41.547Z",
+          "formFactor": "desktop",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.009747187299195395,
+          "lcp": 405.8116,
+          "fcp": 405.8116,
+          "tbt": 0,
+          "bytes": 355132,
+          "shifts": [
+            {
+              "score": 0.008032,
+              "node": "section.hero > div.wrap > div.intro > h1#nome"
+            },
+            {
+              "score": 0.001715,
+              "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+            }
+          ],
+          "warnings": []
+        },
+        {
+          "i": 2,
+          "fetchTime": "2026-12-08T00:47:49.345Z",
+          "formFactor": "desktop",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.009747187299195395,
+          "lcp": 406.42689999999993,
+          "fcp": 406.42689999999993,
+          "tbt": 0,
+          "bytes": 355132,
+          "shifts": [
+            {
+              "score": 0.008032,
+              "node": "section.hero > div.wrap > div.intro > h1#nome"
+            },
+            {
+              "score": 0.001715,
+              "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+            }
+          ],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "label": "material-studio",
+      "url": "http://localhost:5138/portfolio/projects/material-studio/",
+      "mode": "mobile",
+      "median": {
+        "cls": 0.005887789942238422,
+        "lcp": 2155.7689,
+        "fcp": 1105.7689,
+        "tbt": 0,
+        "performance": 99,
+        "bytes": 359577
+      },
+      "runs": [
+        {
+          "i": 0,
+          "fetchTime": "2026-12-08T00:52:21.932Z",
+          "formFactor": "mobile",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 99,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.005887789942238422,
+          "lcp": 2158.0422,
+          "fcp": 1108.0421999999999,
+          "tbt": 0,
+          "bytes": 359577,
+          "shifts": [
+            {
+              "score": 0.005888,
+              "node": "main#conteudo > article > header.case-hero > h1"
+            }
+          ],
+          "warnings": []
+        },
+        {
+          "i": 1,
+          "fetchTime": "2026-12-08T00:52:29.619Z",
+          "formFactor": "mobile",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 99,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.005887789942238422,
+          "lcp": 2155.1432999999997,
+          "fcp": 1105.1433,
+          "tbt": 0,
+          "bytes": 359577,
+          "shifts": [
+            {
+              "score": 0.005888,
+              "node": "main#conteudo > article > header.case-hero > h1"
+            }
+          ],
+          "warnings": []
+        },
+        {
+          "i": 2,
+          "fetchTime": "2026-12-08T00:52:36.966Z",
+          "formFactor": "mobile",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 99,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.005887789942238422,
+          "lcp": 2155.7689,
+          "fcp": 1105.7689,
+          "tbt": 0,
+          "bytes": 359577,
+          "shifts": [
+            {
+              "score": 0.005888,
+              "node": "main#conteudo > article > header.case-hero > h1"
+            }
+          ],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "label": "material-studio",
+      "url": "http://localhost:5138/portfolio/projects/material-studio/",
+      "mode": "desktop",
+      "median": {
+        "cls": 0.016769648744711,
+        "lcp": 608.6391,
+        "fcp": 448.6391,
+        "tbt": 0,
+        "performance": 100,
+        "bytes": 359577
+      },
+      "runs": [
+        {
+          "i": 0,
+          "fetchTime": "2026-12-08T00:52:44.223Z",
+          "formFactor": "desktop",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.016769648744711,
+          "lcp": 608.9110000000001,
+          "fcp": 448.91100000000006,
+          "tbt": 0,
+          "bytes": 359577,
+          "shifts": [
+            {
+              "score": 0.01677,
+              "node": "main#conteudo > article > header.case-hero > h1"
+            }
+          ],
+          "warnings": []
+        },
+        {
+          "i": 1,
+          "fetchTime": "2026-12-08T00:52:51.710Z",
+          "formFactor": "desktop",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.016769648744711,
+          "lcp": 606.3077000000001,
+          "fcp": 446.30770000000007,
+          "tbt": 0,
+          "bytes": 359577,
+          "shifts": [
+            {
+              "score": 0.01677,
+              "node": "main#conteudo > article > header.case-hero > h1"
+            }
+          ],
+          "warnings": []
+        },
+        {
+          "i": 2,
+          "fetchTime": "2026-12-08T00:52:59.361Z",
+          "formFactor": "desktop",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.016769648744711,
+          "lcp": 608.6391,
+          "fcp": 448.6391,
+          "tbt": 0,
+          "bytes": 359577,
+          "shifts": [
+            {
+              "score": 0.01677,
+              "node": "main#conteudo > article > header.case-hero > h1"
+            }
+          ],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "label": "vendaguard",
+      "url": "http://localhost:5138/portfolio/projects/vendaguard/",
+      "mode": "mobile",
+      "median": {
+        "cls": 0.0272889054668719,
+        "lcp": 1856.9388,
+        "fcp": 1106.9388,
+        "tbt": 0,
+        "performance": 99,
+        "bytes": 295656
+      },
+      "runs": [
+        {
+          "i": 0,
+          "fetchTime": "2026-12-08T00:53:06.927Z",
+          "formFactor": "mobile",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 99,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.0272889054668719,
+          "lcp": 1856.9388,
+          "fcp": 1106.9388,
+          "tbt": 0,
+          "bytes": 295656,
+          "shifts": [
+            {
+              "score": 0.027289,
+              "node": "main#conteudo > article > header.case-hero > figure.case-cover"
+            }
+          ],
+          "warnings": []
+        },
+        {
+          "i": 1,
+          "fetchTime": "2026-12-08T00:53:14.321Z",
+          "formFactor": "mobile",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 99,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.0272889054668719,
+          "lcp": 1857.5003,
+          "fcp": 1107.5003,
+          "tbt": 0,
+          "bytes": 295656,
+          "shifts": [
+            {
+              "score": 0.027289,
+              "node": "main#conteudo > article > header.case-hero > figure.case-cover"
+            }
+          ],
+          "warnings": []
+        },
+        {
+          "i": 2,
+          "fetchTime": "2026-12-08T00:53:21.625Z",
+          "formFactor": "mobile",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 99,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.0272889054668719,
+          "lcp": 1855.3383,
+          "fcp": 1105.3383,
+          "tbt": 0,
+          "bytes": 295656,
+          "shifts": [
+            {
+              "score": 0.027289,
+              "node": "main#conteudo > article > header.case-hero > figure.case-cover"
+            }
+          ],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "label": "vendaguard",
+      "url": "http://localhost:5138/portfolio/projects/vendaguard/",
+      "mode": "desktop",
+      "median": {
+        "cls": 0.02992480431763666,
+        "lcp": 565.7411999999999,
+        "fcp": 445.74119999999994,
+        "tbt": 0,
+        "performance": 100,
+        "bytes": 344454
+      },
+      "runs": [
+        {
+          "i": 0,
+          "fetchTime": "2026-12-08T00:53:28.969Z",
+          "formFactor": "desktop",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.02992480431763666,
+          "lcp": 565.7411999999999,
+          "fcp": 445.74119999999994,
+          "tbt": 0,
+          "bytes": 344454,
+          "shifts": [
+            {
+              "score": 0.029925,
+              "node": "main#conteudo > article > header.case-hero > figure.case-cover"
+            }
+          ],
+          "warnings": []
+        },
+        {
+          "i": 1,
+          "fetchTime": "2026-12-08T00:53:36.610Z",
+          "formFactor": "desktop",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.02992480431763666,
+          "lcp": 565.1091,
+          "fcp": 445.1091,
+          "tbt": 0,
+          "bytes": 344454,
+          "shifts": [
+            {
+              "score": 0.029925,
+              "node": "main#conteudo > article > header.case-hero > figure.case-cover"
+            }
+          ],
+          "warnings": []
+        },
+        {
+          "i": 2,
+          "fetchTime": "2026-12-08T00:53:44.291Z",
+          "formFactor": "desktop",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.02992480431763666,
+          "lcp": 567.3820000000001,
+          "fcp": 447.38200000000006,
+          "tbt": 0,
+          "bytes": 344454,
+          "shifts": [
+            {
+              "score": 0.029925,
+              "node": "main#conteudo > article > header.case-hero > figure.case-cover"
+            }
+          ],
+          "warnings": []
+        }
+      ]
+    }
+  ],
+  "homeMeasuredAt": "2026-12-08T00:47:09.721Z",
+  "note": "Home unchanged after first round. New pages remeasured after explicit cover aspect-ratios; initial failing run kept in lighthouse-initial."
+}

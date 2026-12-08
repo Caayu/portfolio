@@ -1,0 +1,182 @@
+[
+  {
+    "slug": "material-studio",
+    "w": 1920,
+    "h": 1080,
+    "before": {
+      "width": 1280,
+      "height": 817.765625,
+      "top": 711.578125,
+      "loaded": false
+    },
+    "after": {
+      "width": 1280,
+      "height": 817.765625,
+      "top": 711.578125,
+      "loaded": true
+    },
+    "pass": true
+  },
+  {
+    "slug": "vendaguard",
+    "w": 1920,
+    "h": 1080,
+    "before": {
+      "width": 1280,
+      "height": 800,
+      "top": 550.3125,
+      "loaded": false
+    },
+    "after": {
+      "width": 1280,
+      "height": 800,
+      "top": 550.3125,
+      "loaded": true
+    },
+    "pass": true
+  },
+  {
+    "slug": "material-studio",
+    "w": 1440,
+    "h": 900,
+    "before": {
+      "width": 1280,
+      "height": 817.765625,
+      "top": 703.578125,
+      "loaded": false
+    },
+    "after": {
+      "width": 1280,
+      "height": 817.765625,
+      "top": 703.578125,
+      "loaded": true
+    },
+    "pass": true
+  },
+  {
+    "slug": "vendaguard",
+    "w": 1440,
+    "h": 900,
+    "before": {
+      "width": 1280,
+      "height": 800,
+      "top": 542.3125,
+      "loaded": false
+    },
+    "after": {
+      "width": 1280,
+      "height": 800,
+      "top": 542.3125,
+      "loaded": true
+    },
+    "pass": true
+  },
+  {
+    "slug": "material-studio",
+    "w": 768,
+    "h": 1024,
+    "before": {
+      "width": 683.515625,
+      "height": 436.6875,
+      "top": 589.53125,
+      "loaded": false
+    },
+    "after": {
+      "width": 683.515625,
+      "height": 436.6875,
+      "top": 589.53125,
+      "loaded": true
+    },
+    "pass": true
+  },
+  {
+    "slug": "vendaguard",
+    "w": 768,
+    "h": 1024,
+    "before": {
+      "width": 683.515625,
+      "height": 427.1875,
+      "top": 490.828125,
+      "loaded": false
+    },
+    "after": {
+      "width": 683.515625,
+      "height": 427.1875,
+      "top": 490.828125,
+      "loaded": true
+    },
+    "pass": true
+  },
+  {
+    "slug": "material-studio",
+    "w": 390,
+    "h": 844,
+    "before": {
+      "width": 347.09375,
+      "height": 221.75,
+      "top": 586.296875,
+      "loaded": false
+    },
+    "after": {
+      "width": 347.09375,
+      "height": 221.75,
+      "top": 586.296875,
+      "loaded": true
+    },
+    "pass": true
+  },
+  {
+    "slug": "vendaguard",
+    "w": 390,
+    "h": 844,
+    "before": {
+      "width": 347.09375,
+      "height": 216.921875,
+      "top": 588.984375,
+      "loaded": false
+    },
+    "after": {
+      "width": 347.09375,
+      "height": 216.921875,
+      "top": 588.984375,
+      "loaded": true
+    },
+    "pass": true
+  },
+  {
+    "slug": "material-studio",
+    "w": 320,
+    "h": 568,
+    "before": {
+      "width": 284.796875,
+      "height": 181.953125,
+      "top": 611.890625,
+      "loaded": false
+    },
+    "after": {
+      "width": 284.796875,
+      "height": 181.953125,
+      "top": 611.890625,
+      "loaded": true
+    },
+    "pass": true
+  },
+  {
+    "slug": "vendaguard",
+    "w": 320,
+    "h": 568,
+    "before": {
+      "width": 284.796875,
+      "height": 177.984375,
+      "top": 614.578125,
+      "loaded": false
+    },
+    "after": {
+      "width": 284.796875,
+      "height": 177.984375,
+      "top": 614.578125,
+      "loaded": true
+    },
+    "pass": true
+  }
+]

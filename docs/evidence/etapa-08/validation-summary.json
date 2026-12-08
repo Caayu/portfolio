@@ -1,0 +1,121 @@
+{
+  "portfolioBase": "75c6ca39d69a095ef6ecc4c68ac772fc81b55fc3",
+  "viewports": [
+    [
+      1920,
+      1080
+    ],
+    [
+      1440,
+      900
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      320,
+      568
+    ]
+  ],
+  "browser": "158.0.8127.108",
+  "browserCases": 30,
+  "noJSCases": 30,
+  "newPagesRecheckCases": 10,
+  "internalLinks": 34,
+  "externalLinks": 30,
+  "preservedFiles": 390,
+  "contentHashes": {
+    "index.html": "1674fb3528a3d682453622634225a34cc6d1e86f8086006c7b4a86052d7691a4",
+    "style.css": "35d09d702dbe7392d8db816dc7fb7d5f4d75034e594fe55cc889074a33763179",
+    "case-study.css": "46fd292d0b00b55ce2e26b7a70e058e1e8beb7cf308a755fa8c20affdfaa4cb0",
+    "projects/material-studio/index.html": "4d0db279b050c3734090133d85e0e9e18053082d6a984f8dadbbf9263c626806",
+    "projects/material-studio/material-studio.css": "414a7cfc601ac041fd7e4ba8a4fe525bb5ca083b32d2583d18db08c206b63532",
+    "projects/vendaguard/index.html": "c94a65758dfdd992efabeb7df48d483a8695c63038c214afa7164bbb9a7b47e2",
+    "projects/vendaguard/vendaguard.css": "630cb00b5e4d4413aa4d0fb520060734bbef38dcd1d59596f148de8626e8208e"
+  },
+  "lighthouse": [
+    {
+      "page": "home",
+      "profile": "mobile",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "cls": 0.01838312850435062,
+      "lcp": 955.3409999999999,
+      "tbt": 0,
+      "maxCLS": 0.01838312850435062,
+      "minPerformance": 100
+    },
+    {
+      "page": "home",
+      "profile": "desktop",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "cls": 0.009747187299195395,
+      "lcp": 405.8116,
+      "tbt": 0,
+      "maxCLS": 0.009747187299195395,
+      "minPerformance": 100
+    },
+    {
+      "page": "material-studio",
+      "profile": "mobile",
+      "performance": 99,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "cls": 0.005887789942238422,
+      "lcp": 2155.7689,
+      "tbt": 0,
+      "maxCLS": 0.005887789942238422,
+      "minPerformance": 99
+    },
+    {
+      "page": "material-studio",
+      "profile": "desktop",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "cls": 0.016769648744711,
+      "lcp": 608.6391,
+      "tbt": 0,
+      "maxCLS": 0.016769648744711,
+      "minPerformance": 100
+    },
+    {
+      "page": "vendaguard",
+      "profile": "mobile",
+      "performance": 99,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "cls": 0.0272889054668719,
+      "lcp": 1856.9388,
+      "tbt": 0,
+      "maxCLS": 0.0272889054668719,
+      "minPerformance": 99
+    },
+    {
+      "page": "vendaguard",
+      "profile": "desktop",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "cls": 0.02992480431763666,
+      "lcp": 565.7411999999999,
+      "tbt": 0,
+      "maxCLS": 0.02992480431763666,
+      "minPerformance": 100
+    }
+  ]
+}

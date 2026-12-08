@@ -1,0 +1,9 @@
+import fs from 'node:fs/promises';import {chromium} from 'playwright';import {spawn} from 'node:child_process';import assert from 'node:assert/strict';
+const server=spawn(process.execPath,['.audit-tools/serve5.mjs','github-pages','5138','100'],{stdio:'ignore',windowsHide:true});process.on('exit',()=>server.kill());await new Promise(r=>setTimeout(r,500));
+const browser=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});const results=[];
+for(const [w,h] of [[1920,1080],[1440,900],[768,1024],[390,844],[320,568]])for(const [slug,image,ratio] of [['material-studio','viewer',36/23],['vendaguard','galeria-topo',8/5]]){
+ const p=await browser.newPage({viewport:{width:w,height:h}});let release;const held=new Promise(r=>release=r);await p.route(`**/assets/${slug}/${image}.webp`,async r=>{await held;await r.continue()});
+ await p.goto(`http://localhost:5138/portfolio/projects/${slug}/`,{waitUntil:'domcontentloaded'});await p.waitForFunction(expected=>getComputedStyle(document.querySelector('.case-cover img')).aspectRatio===expected,slug==='material-studio'?'36 / 23':'8 / 5');await p.evaluate(()=>document.fonts.ready);
+ const read=()=>p.locator('.case-cover img').evaluate(e=>{const r=e.getBoundingClientRect();return {width:r.width,height:r.height,top:r.top,loaded:e.complete&&e.naturalWidth>0}});
+ const before=await read();assert(!before.loaded);assert(Math.abs(before.width/before.height-ratio)<.001);release();await p.locator('.case-cover img').evaluate(i=>i.decode());const after=await read();assert(after.loaded);for(const k of ['width','height','top'])assert.equal(before[k],after[k],slug+' '+w+' '+k);results.push({slug,w,h,before,after,pass:true});await p.close();
+}await browser.close();server.kill();await fs.writeFile('github-pages/docs/evidence/etapa-08/cover-reservation.json',JSON.stringify(results,null,2));console.log('10 delayed-image geometry checks passed');

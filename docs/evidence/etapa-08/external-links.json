@@ -1,0 +1,152 @@
+[
+  {
+    "url": "https://github.com/Caayu/agi-material-studio",
+    "status": 200,
+    "final": "https://github.com/Caayu/agi-material-studio"
+  },
+  {
+    "url": "https://github.com/Caayu/agi-material-studio/blob/2f660aa0cb854f7aa6033aff4fd76f16db52cf25/AGENTS.md",
+    "status": 200,
+    "final": "https://github.com/Caayu/agi-material-studio/blob/2f660aa0cb854f7aa6033aff4fd76f16db52cf25/AGENTS.md"
+  },
+  {
+    "url": "https://github.com/Caayu/agi-material-studio/blob/2f660aa0cb854f7aa6033aff4fd76f16db52cf25/audit/S01-viewer-pbr.png",
+    "status": 200,
+    "final": "https://github.com/Caayu/agi-material-studio/blob/2f660aa0cb854f7aa6033aff4fd76f16db52cf25/audit/S01-viewer-pbr.png"
+  },
+  {
+    "url": "https://github.com/Caayu/agi-material-studio/blob/2f660aa0cb854f7aa6033aff4fd76f16db52cf25/audit/S01/manifest.json",
+    "status": 200,
+    "final": "https://github.com/Caayu/agi-material-studio/blob/2f660aa0cb854f7aa6033aff4fd76f16db52cf25/audit/S01/manifest.json"
+  },
+  {
+    "url": "https://github.com/Caayu/agi-material-studio/blob/2f660aa0cb854f7aa6033aff4fd76f16db52cf25/crates/material-core/src/lib.rs",
+    "status": 200,
+    "final": "https://github.com/Caayu/agi-material-studio/blob/2f660aa0cb854f7aa6033aff4fd76f16db52cf25/crates/material-core/src/lib.rs"
+  },
+  {
+    "url": "https://github.com/Caayu/agi-material-studio/blob/2f660aa0cb854f7aa6033aff4fd76f16db52cf25/docs/ROADMAP.md",
+    "status": 200,
+    "final": "https://github.com/Caayu/agi-material-studio/blob/2f660aa0cb854f7aa6033aff4fd76f16db52cf25/docs/ROADMAP.md"
+  },
+  {
+    "url": "https://github.com/Caayu/agi-material-studio/blob/2f660aa0cb854f7aa6033aff4fd76f16db52cf25/docs/VALIDATION.md",
+    "status": 200,
+    "final": "https://github.com/Caayu/agi-material-studio/blob/2f660aa0cb854f7aa6033aff4fd76f16db52cf25/docs/VALIDATION.md"
+  },
+  {
+    "url": "https://github.com/Caayu/agi-material-studio/blob/2f660aa0cb854f7aa6033aff4fd76f16db52cf25/README.md",
+    "status": 200,
+    "final": "https://github.com/Caayu/agi-material-studio/blob/2f660aa0cb854f7aa6033aff4fd76f16db52cf25/README.md"
+  },
+  {
+    "url": "https://github.com/Caayu/agi-material-studio/blob/2f660aa0cb854f7aa6033aff4fd76f16db52cf25/src-tauri/src/main.rs",
+    "status": 200,
+    "final": "https://github.com/Caayu/agi-material-studio/blob/2f660aa0cb854f7aa6033aff4fd76f16db52cf25/src-tauri/src/main.rs"
+  },
+  {
+    "url": "https://github.com/Caayu/agi-material-studio/blob/2f660aa0cb854f7aa6033aff4fd76f16db52cf25/src-tauri/tauri.conf.json",
+    "status": 200,
+    "final": "https://github.com/Caayu/agi-material-studio/blob/2f660aa0cb854f7aa6033aff4fd76f16db52cf25/src-tauri/tauri.conf.json"
+  },
+  {
+    "url": "https://github.com/Caayu/agi-material-studio/blob/2f660aa0cb854f7aa6033aff4fd76f16db52cf25/src/main.tsx",
+    "status": 200,
+    "final": "https://github.com/Caayu/agi-material-studio/blob/2f660aa0cb854f7aa6033aff4fd76f16db52cf25/src/main.tsx"
+  },
+  {
+    "url": "https://github.com/Caayu/agi-material-studio/blob/2f660aa0cb854f7aa6033aff4fd76f16db52cf25/src/preset.mjs",
+    "status": 200,
+    "final": "https://github.com/Caayu/agi-material-studio/blob/2f660aa0cb854f7aa6033aff4fd76f16db52cf25/src/preset.mjs"
+  },
+  {
+    "url": "https://github.com/Caayu/agi-material-studio/blob/2f660aa0cb854f7aa6033aff4fd76f16db52cf25/src/Viewer.tsx",
+    "status": 200,
+    "final": "https://github.com/Caayu/agi-material-studio/blob/2f660aa0cb854f7aa6033aff4fd76f16db52cf25/src/Viewer.tsx"
+  },
+  {
+    "url": "https://github.com/Caayu/venda-guard",
+    "status": 200,
+    "final": "https://github.com/Caayu/venda-guard"
+  },
+  {
+    "url": "https://github.com/Caayu/venda-guard/actions/runs/46815410342",
+    "status": 200,
+    "final": "https://github.com/Caayu/venda-guard/actions/runs/46815410342"
+  },
+  {
+    "url": "https://github.com/Caayu/venda-guard/blob/4cc8bb28ed4bb84ffbb38eee613f68bdab90d191/.github/workflows/ci.yml",
+    "status": 200,
+    "final": "https://github.com/Caayu/venda-guard/blob/4cc8bb28ed4bb84ffbb38eee613f68bdab90d191/.github/workflows/ci.yml"
+  },
+  {
+    "url": "https://github.com/Caayu/venda-guard/blob/4cc8bb28ed4bb84ffbb38eee613f68bdab90d191/apps/web/src/app/design-system/layout.tsx",
+    "status": 200,
+    "final": "https://github.com/Caayu/venda-guard/blob/4cc8bb28ed4bb84ffbb38eee613f68bdab90d191/apps/web/src/app/design-system/layout.tsx"
+  },
+  {
+    "url": "https://github.com/Caayu/venda-guard/blob/4cc8bb28ed4bb84ffbb38eee613f68bdab90d191/apps/web/src/env/schema.ts",
+    "status": 200,
+    "final": "https://github.com/Caayu/venda-guard/blob/4cc8bb28ed4bb84ffbb38eee613f68bdab90d191/apps/web/src/env/schema.ts"
+  },
+  {
+    "url": "https://github.com/Caayu/venda-guard/blob/4cc8bb28ed4bb84ffbb38eee613f68bdab90d191/apps/worker/src/main.ts",
+    "status": 200,
+    "final": "https://github.com/Caayu/venda-guard/blob/4cc8bb28ed4bb84ffbb38eee613f68bdab90d191/apps/worker/src/main.ts"
+  },
+  {
+    "url": "https://github.com/Caayu/venda-guard/blob/4cc8bb28ed4bb84ffbb38eee613f68bdab90d191/DESIGN.md",
+    "status": 200,
+    "final": "https://github.com/Caayu/venda-guard/blob/4cc8bb28ed4bb84ffbb38eee613f68bdab90d191/DESIGN.md"
+  },
+  {
+    "url": "https://github.com/Caayu/venda-guard/blob/4cc8bb28ed4bb84ffbb38eee613f68bdab90d191/docs/architecture/ARCHITECTURE.md",
+    "status": 200,
+    "final": "https://github.com/Caayu/venda-guard/blob/4cc8bb28ed4bb84ffbb38eee613f68bdab90d191/docs/architecture/ARCHITECTURE.md"
+  },
+  {
+    "url": "https://github.com/Caayu/venda-guard/blob/4cc8bb28ed4bb84ffbb38eee613f68bdab90d191/docs/quality/baselines/v0.3.1.md",
+    "status": 200,
+    "final": "https://github.com/Caayu/venda-guard/blob/4cc8bb28ed4bb84ffbb38eee613f68bdab90d191/docs/quality/baselines/v0.3.1.md"
+  },
+  {
+    "url": "https://github.com/Caayu/venda-guard/blob/4cc8bb28ed4bb84ffbb38eee613f68bdab90d191/docs/quality/evidence/v0.3.1/depois/componentes-1440.jpg",
+    "status": 200,
+    "final": "https://github.com/Caayu/venda-guard/blob/4cc8bb28ed4bb84ffbb38eee613f68bdab90d191/docs/quality/evidence/v0.3.1/depois/componentes-1440.jpg"
+  },
+  {
+    "url": "https://github.com/Caayu/venda-guard/blob/4cc8bb28ed4bb84ffbb38eee613f68bdab90d191/docs/quality/evidence/v0.3.1/README.md",
+    "status": 200,
+    "final": "https://github.com/Caayu/venda-guard/blob/4cc8bb28ed4bb84ffbb38eee613f68bdab90d191/docs/quality/evidence/v0.3.1/README.md"
+  },
+  {
+    "url": "https://github.com/Caayu/venda-guard/blob/4cc8bb28ed4bb84ffbb38eee613f68bdab90d191/eslint.config.mjs",
+    "status": 200,
+    "final": "https://github.com/Caayu/venda-guard/blob/4cc8bb28ed4bb84ffbb38eee613f68bdab90d191/eslint.config.mjs"
+  },
+  {
+    "url": "https://github.com/Caayu/venda-guard/blob/4cc8bb28ed4bb84ffbb38eee613f68bdab90d191/IMPLEMENTATION_STATUS.md",
+    "status": 200,
+    "final": "https://github.com/Caayu/venda-guard/blob/4cc8bb28ed4bb84ffbb38eee613f68bdab90d191/IMPLEMENTATION_STATUS.md"
+  },
+  {
+    "url": "https://github.com/Caayu/venda-guard/blob/4cc8bb28ed4bb84ffbb38eee613f68bdab90d191/packages/config/src/index.ts",
+    "status": 200,
+    "final": "https://github.com/Caayu/venda-guard/blob/4cc8bb28ed4bb84ffbb38eee613f68bdab90d191/packages/config/src/index.ts"
+  },
+  {
+    "url": "https://github.com/Caayu/venda-guard/blob/4cc8bb28ed4bb84ffbb38eee613f68bdab90d191/ROADMAP.md",
+    "status": 200,
+    "final": "https://github.com/Caayu/venda-guard/blob/4cc8bb28ed4bb84ffbb38eee613f68bdab90d191/ROADMAP.md"
+  },
+  {
+    "url": "https://github.com/Caayu/venda-guard/blob/4cc8bb28ed4bb84ffbb38eee613f68bdab90d191/scripts/measure-baseline.ts",
+    "status": 200,
+    "final": "https://github.com/Caayu/venda-guard/blob/4cc8bb28ed4bb84ffbb38eee613f68bdab90d191/scripts/measure-baseline.ts"
+  },
+  {
+    "url": "https://github.com/Caayu/venda-guard/blob/4cc8bb28ed4bb84ffbb38eee613f68bdab90d191/tests/e2e/design-system.spec.ts",
+    "status": 200,
+    "final": "https://github.com/Caayu/venda-guard/blob/4cc8bb28ed4bb84ffbb38eee613f68bdab90d191/tests/e2e/design-system.spec.ts"
+  }
+]

@@ -1,0 +1,77 @@
+{
+  "method": "WCAG relative luminance/sRGB, no rounding before assertion; computed CSS pairs outside screenshots. Lighthouse checks the rendered page separately.",
+  "pairs": [
+    {
+      "role": "Texto no preto",
+      "fg": "#f4f1e7",
+      "bg": "#10110f",
+      "ratio": 16.754564444268485,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "role": "Apoio no preto",
+      "fg": "#c2c2b7",
+      "bg": "#10110f",
+      "ratio": 10.543921494916168,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "role": "Lima no preto",
+      "fg": "#c5fa36",
+      "bg": "#10110f",
+      "ratio": 15.419197453036956,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "role": "Magenta no preto",
+      "fg": "#ff338e",
+      "bg": "#10110f",
+      "ratio": 5.5144516937581365,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "role": "Texto no papel",
+      "fg": "#10110f",
+      "bg": "#eceadd",
+      "ratio": 15.670045497606822,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "role": "Acento compartilhado",
+      "fg": "#bd1756",
+      "bg": "#eceadd",
+      "ratio": 5.080772233583968,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "role": "Acento Material Studio",
+      "fg": "#8b3b26",
+      "bg": "#eee8da",
+      "ratio": 6.247971210952844,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "role": "Acento VendaGuard",
+      "fg": "#503b88",
+      "bg": "#eceadd",
+      "ratio": 7.484208071311287,
+      "min": 4.5,
+      "pass": true
+    },
+    {
+      "role": "Texto pequeno do CTA",
+      "fg": "#34392b",
+      "bg": "#c5fa36",
+      "ratio": 9.682982293681555,
+      "min": 4.5,
+      "pass": true
+    }
+  ]
+}

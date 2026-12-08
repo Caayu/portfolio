@@ -1,0 +1,16 @@
+{
+  "branch": "feat/portfolio-v2",
+  "base": "75c6ca39d69a095ef6ecc4c68ac772fc81b55fc3",
+  "studies": [
+    {
+      "project": "AGI Material Studio",
+      "sha": "80e6bce932e8eda34f1321f369166ac1450a970a"
+    },
+    {
+      "project": "VendaGuard",
+      "sha": "b3f813c54092fef058358d81385fd06d8289af1f"
+    }
+  ],
+  "validationCommit": "Commit que adiciona este arquivo e os demais registros finais; consultar git log.",
+  "publication": false
+}

@@ -1,0 +1,4 @@
+import fs from 'node:fs/promises';import assert from 'node:assert/strict';
+const urls=new Set();for(const path of ['projects/material-studio/index.html','projects/vendaguard/index.html']){const text=await fs.readFile('github-pages/'+path,'utf8');for(const [,u] of text.matchAll(/<a[^>]*href="(https?:[^"#]+)(?:#[^"]*)?"/g))urls.add(u);}
+const results=[];const queue=[...urls];async function worker(){while(queue.length){const url=queue.shift();try{const r=await fetch(url,{signal:AbortSignal.timeout(30000)});results.push({url,status:r.status,final:r.url});await r.body?.cancel();}catch(e){results.push({url,error:String(e)});}}}
+await Promise.all(Array.from({length:4},worker));results.sort((a,b)=>a.url.localeCompare(b.url));await fs.writeFile('github-pages/docs/evidence/etapa-08/external-links.json',JSON.stringify(results,null,2));assert(results.every(x=>x.status===200),JSON.stringify(results.filter(x=>x.status!==200)));console.log(results.length,'external links 200');
