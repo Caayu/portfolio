@@ -1,0 +1,331 @@
+{
+  "sourceCommit": "855e51c70fce67daea04c0d9e11c1b9f7a07c0b2",
+  "name": "Caio Henrique",
+  "email": "henrycay@outlook.com",
+  "github": "https://github.com/Caayu",
+  "portfolio": "https://caayu.github.io/portfolio/",
+  "locales": {
+    "pt-BR": {
+      "experiences": [
+        {
+          "company": "Nkey",
+          "role": "Desenvolvedor Full-Stack",
+          "start": "2026-04",
+          "end": "2026-11",
+          "period": "Abr 2026 - Nov 2026",
+          "paragraphs": [
+            "Desenvolvimento em Python com RAG, prospecção de leads e chatbots, incluindo integrações com WhatsApp. Atuação remota."
+          ]
+        },
+        {
+          "company": "Cadmus Soluções em TI",
+          "role": "Desenvolvedor Full-Stack · Remoto",
+          "start": "2026-05",
+          "end": "2026-08",
+          "period": "Mai 2026 - Ago 2026",
+          "paragraphs": [
+            "Desenvolvimento de uma plataforma de ingestão e processamento de dados com Java e Spring Boot: APIs para receber, validar e processar payloads JSON, com definição e gerenciamento de schemas e contratos de dados.",
+            "Fluxos assíncronos com Kafka e Outbox Pattern em arquitetura orientada a eventos. Transformação e mapeamento entre JSON e Parquet, em pipelines de processamento e armazenamento de dados."
+          ]
+        },
+        {
+          "company": "Fidúcia SCM",
+          "role": "Desenvolvedor Backend | Especialista em Core Banking",
+          "start": "2025-07",
+          "end": "2026-01",
+          "period": "Jul 2025 - Jan 2026",
+          "paragraphs": [
+            "APIs financeiras e integrações regulatórias com APIs do Banco Central (BACEN). Sistemas multi-tenant e multi-subcontas com Clean Architecture, autenticação, autorização e controle granular de permissões, considerando segurança de dados e requisitos de LGPD.",
+            "Conciliação bancária e jobs assíncronos no backend; integração REST com aplicações mobile em Flutter.",
+            "Node.js / NestJS · Prisma / MySQL · REST"
+          ]
+        },
+        {
+          "company": "Caixa Vida e Previdência",
+          "role": "Desenvolvedor Full-Stack",
+          "start": "2024-09",
+          "end": "2024-12",
+          "period": "Set 2024 - Dez 2024",
+          "paragraphs": [
+            "Desenvolvimento de APIs em .NET com Clean Architecture e interfaces em React e TypeScript, integrando as duas camadas em sistemas financeiros."
+          ]
+        },
+        {
+          "company": "RD",
+          "role": "Desenvolvedor Front-End",
+          "start": "2022-11",
+          "end": "2024-06",
+          "period": "Nov 2022 - Jun 2024",
+          "paragraphs": [
+            "Aplicações web e microsserviços para o setor de saúde com React, Node.js, TypeScript e NestJS. Implementação de BFFs GraphQL, integração com Apollo Client e design systems internos.",
+            "Testes unitários e de integração com Jest, Jasmine, Cypress e Karma; pipelines CI/CD no GitLab."
+          ]
+        },
+        {
+          "company": "act digital",
+          "role": "Desenvolvedor Front-End",
+          "start": "2022-04",
+          "end": "2022-11",
+          "period": "Abr 2022 - Nov 2022",
+          "paragraphs": [
+            "Formulários para saúde com React Hook Form, validação de dados e componentes reutilizáveis em React e Angular. Integração com backend e testes unitários com Jest e React Testing Library."
+          ]
+        },
+        {
+          "company": "Accenture Brasil",
+          "role": "Desenvolvedor Front-End",
+          "start": "2021-04",
+          "end": "2022-04",
+          "period": "Abr 2021 - Abr 2022",
+          "paragraphs": [
+            "Aplicações desktop com Electron e integração a recursos nativos do Windows. Em Smart TVs, interfaces adaptadas à navegação por controle remoto, no contexto de serviços de streaming.",
+            "Angular em aplicações bancárias, Vue em soluções de gestão de compras e Liferay em portais corporativos. Desenvolvimento de APIs com NestJS e Node.js, com testes e CI/CD.",
+            "Electron · Tizen / webOS / Android TV · Angular / React / Vue · NestJS / Node.js"
+          ]
+        },
+        {
+          "company": "Entelgy",
+          "role": "Desenvolvedor Front-End",
+          "start": "2020-10",
+          "end": "2021-01",
+          "period": "Out 2020 - Jan 2021",
+          "paragraphs": [
+            "Gestão de conteúdo com Liferay CMS; comunicação com BFFs via GraphQL e Apollo Client. Design systems internos, testes unitários e CI/CD com GitLab."
+          ]
+        },
+        {
+          "company": "IOUU",
+          "role": "Desenvolvedor Back-End",
+          "start": "2020-07",
+          "end": "2020-09",
+          "period": "Jul 2020 - Set 2020",
+          "paragraphs": [
+            "Serviços web em Go e Node.js e integração com aplicações web. Desenvolvimento frontend e mobile com React Native, incluindo publicação na App Store e Play Store."
+          ]
+        },
+        {
+          "company": "Cadmus Soluções em TI",
+          "role": "Desenvolvedor Front-End",
+          "start": "2019-12",
+          "end": "2020-03",
+          "period": "Dez 2019 - Mar 2020",
+          "paragraphs": [
+            "Gestão de documentos para o setor bancário: componentes React alinhados ao design system do cliente, integração com backend e persistência no MongoDB. CI/CD com Azure DevOps."
+          ]
+        },
+        {
+          "company": "Tegra",
+          "role": "Desenvolvedor Front-End",
+          "start": "2019-08",
+          "end": "2019-11",
+          "period": "Ago 2019 - Nov 2019",
+          "paragraphs": [
+            "Dashboards e visualização interativa de dados, integração com APIs externas e serviços web. Soluções serverless no Azure, testes unitários e CI/CD."
+          ]
+        },
+        {
+          "company": "Bonsai UX",
+          "role": "Desenvolvedor Front-End",
+          "start": "2019-04",
+          "end": "2019-08",
+          "period": "Abr 2019 - Ago 2019",
+          "paragraphs": [
+            "Aplicações web e landing pages, incluindo projetos ligados à sustentabilidade. Animações e interações em CSS com React, Angular, JavaScript, HTML e CSS."
+          ]
+        }
+      ],
+      "summary": "Engenheiro de software sênior com atuação em aplicações web e sistemas financeiros, da arquitetura frontend às APIs e integrações. Experiência com React e TypeScript, Node.js e NestJS, APIs REST e GraphQL, multi-tenancy e Clean Architecture. Trabalho em fluxos orientados a eventos, integração entre plataformas e qualidade de software com testes e CI/CD. Computação gráfica, C++ e Rust integram projetos independentes de aprofundamento técnico.",
+      "skillsTitle": "Competências profissionais",
+      "skills": [
+        "Foco: React, TypeScript, arquitetura frontend; Node.js, NestJS, REST e GraphQL.",
+        "Contextos: sistemas financeiros, multi-tenancy, Clean Architecture, integrações, testes e CI/CD.",
+        "Experiência complementar: Java, Spring Boot, Kafka, .NET, Python, RAG e pipelines de dados."
+      ],
+      "summaryTitle": "Resumo profissional",
+      "experienceTitle": "Experiência profissional selecionada",
+      "continuedTitle": "Experiência profissional (continuação)",
+      "projectsTitle": "Projetos independentes selecionados",
+      "projectNote": "Desenvolvimento independente assistido por IA; investigação técnica separada da experiência profissional.",
+      "projects": [
+        {
+          "name": "AGI Engine",
+          "path": "projects/agi-engine/",
+          "text": "Engine 3D em C++20 e Direct3D 12, com física computacional e profiling. Projeto de investigação em evolução; validações e limites documentados no estudo."
+        },
+        {
+          "name": "Vale Verde",
+          "path": "projects/vale-verde/",
+          "text": "Jogo independente em Rust e WebAssembly, com versão 2D jogável no navegador. Evolução HD-2D experimental em branch separada."
+        },
+        {
+          "name": "Cerne",
+          "path": "projects/cerne/",
+          "text": "Plataforma de formação em Gameplay Engineering em desenvolvimento, com execução C++ real, GDB, Docker e experimentos de performance. Mérito pedagógico e release ainda em validação."
+        }
+      ],
+      "caseLabel": "Estudo de caso",
+      "footer": "Página"
+    },
+    "en-US": {
+      "experiences": [
+        {
+          "company": "Nkey",
+          "role": "Full-Stack Developer",
+          "start": "2026-04",
+          "end": "2026-11",
+          "period": "Apr 2026 - Nov 2026",
+          "paragraphs": [
+            "Python development with RAG, lead prospecting, and chatbots, including WhatsApp integrations. Remote role."
+          ]
+        },
+        {
+          "company": "Cadmus Soluções em TI",
+          "role": "Full-Stack Developer · Remote",
+          "start": "2026-05",
+          "end": "2026-08",
+          "period": "May 2026 - Aug 2026",
+          "paragraphs": [
+            "Development of a data ingestion and processing platform using Java and Spring Boot: APIs to receive, validate, and process JSON payloads, including schema and data contract definition and management.",
+            "Asynchronous workflows with Kafka and the Outbox Pattern in an event-driven architecture. Transformation and mapping between JSON and Parquet in data processing and storage pipelines."
+          ]
+        },
+        {
+          "company": "Fidúcia SCM",
+          "role": "Backend Developer | Core Banking Specialist",
+          "start": "2025-07",
+          "end": "2026-01",
+          "period": "Jul 2025 - Jan 2026",
+          "paragraphs": [
+            "Financial APIs and regulatory integrations with Central Bank of Brazil (BACEN) APIs. Multi-tenant and multi-subaccount systems using Clean Architecture, authentication, authorization, and granular permission controls, with attention to data security and LGPD requirements.",
+            "Bank reconciliation and asynchronous backend jobs; REST integration with Flutter mobile applications.",
+            "Node.js / NestJS · Prisma / MySQL · REST"
+          ]
+        },
+        {
+          "company": "Caixa Vida e Previdência",
+          "role": "Full-Stack Developer",
+          "start": "2024-09",
+          "end": "2024-12",
+          "period": "Sep 2024 - Dec 2024",
+          "paragraphs": [
+            "Development of .NET APIs using Clean Architecture and React and TypeScript interfaces, integrating both layers in financial systems."
+          ]
+        },
+        {
+          "company": "RD",
+          "role": "Front-End Developer",
+          "start": "2022-11",
+          "end": "2024-06",
+          "period": "Nov 2022 - Jun 2024",
+          "paragraphs": [
+            "Web applications and microservices for healthcare using React, Node.js, TypeScript, and NestJS. Implementation of GraphQL BFFs, Apollo Client integration, and internal design systems.",
+            "Unit and integration tests with Jest, Jasmine, Cypress, and Karma; CI/CD pipelines in GitLab."
+          ]
+        },
+        {
+          "company": "act digital",
+          "role": "Front-End Developer",
+          "start": "2022-04",
+          "end": "2022-11",
+          "period": "Apr 2022 - Nov 2022",
+          "paragraphs": [
+            "Healthcare forms using React Hook Form, data validation, and reusable React and Angular components. Backend integration and unit tests with Jest and React Testing Library."
+          ]
+        },
+        {
+          "company": "Accenture Brasil",
+          "role": "Front-End Developer",
+          "start": "2021-04",
+          "end": "2022-04",
+          "period": "Apr 2021 - Apr 2022",
+          "paragraphs": [
+            "Desktop applications with Electron and integration with native Windows capabilities. Smart TV interfaces adapted for remote-control navigation in streaming services.",
+            "Angular in banking applications, Vue in purchasing management solutions, and Liferay in corporate portals. API development with NestJS and Node.js, with tests and CI/CD.",
+            "Electron · Tizen / webOS / Android TV · Angular / React / Vue · NestJS / Node.js"
+          ]
+        },
+        {
+          "company": "Entelgy",
+          "role": "Front-End Developer",
+          "start": "2020-10",
+          "end": "2021-01",
+          "period": "Oct 2020 - Jan 2021",
+          "paragraphs": [
+            "Content management with Liferay CMS; communication with BFFs through GraphQL and Apollo Client. Internal design systems, unit tests, and CI/CD with GitLab."
+          ]
+        },
+        {
+          "company": "IOUU",
+          "role": "Back-End Developer",
+          "start": "2020-07",
+          "end": "2020-09",
+          "period": "Jul 2020 - Sep 2020",
+          "paragraphs": [
+            "Web services in Go and Node.js and integration with web applications. Frontend and mobile development with React Native, including App Store and Play Store publishing."
+          ]
+        },
+        {
+          "company": "Cadmus Soluções em TI",
+          "role": "Front-End Developer",
+          "start": "2019-12",
+          "end": "2020-03",
+          "period": "Dec 2019 - Mar 2020",
+          "paragraphs": [
+            "Document management for banking: React components aligned with the client's design system, backend integration, and MongoDB persistence. CI/CD with Azure DevOps."
+          ]
+        },
+        {
+          "company": "Tegra",
+          "role": "Front-End Developer",
+          "start": "2019-08",
+          "end": "2019-11",
+          "period": "Aug 2019 - Nov 2019",
+          "paragraphs": [
+            "Dashboards and interactive data visualization, external API and web service integration. Serverless solutions on Azure, unit tests, and CI/CD."
+          ]
+        },
+        {
+          "company": "Bonsai UX",
+          "role": "Front-End Developer",
+          "start": "2019-04",
+          "end": "2019-08",
+          "period": "Apr 2019 - Aug 2019",
+          "paragraphs": [
+            "Web applications and landing pages, including sustainability-related projects. CSS animations and interactions using React, Angular, JavaScript, HTML, and CSS."
+          ]
+        }
+      ],
+      "summary": "Senior software engineer working on web applications and financial systems, from frontend architecture to APIs and integrations. Experience with React and TypeScript, Node.js and NestJS, REST and GraphQL APIs, multi-tenancy, and Clean Architecture. Work spans event-driven workflows, cross-platform integration, and software quality through testing and CI/CD. Computer graphics, C++, and Rust are areas of independent technical exploration.",
+      "skillsTitle": "Professional skills",
+      "skills": [
+        "Primary focus: React, TypeScript, frontend architecture; Node.js, NestJS, REST, and GraphQL.",
+        "Domains: financial systems, multi-tenancy, Clean Architecture, integrations, testing, and CI/CD.",
+        "Additional experience: Java, Spring Boot, Kafka, .NET, Python, RAG, and data pipelines."
+      ],
+      "summaryTitle": "Professional summary",
+      "experienceTitle": "Selected professional experience",
+      "continuedTitle": "Professional experience (continued)",
+      "projectsTitle": "Selected independent projects",
+      "projectNote": "Independent development assisted by AI; technical exploration separate from professional employment.",
+      "projects": [
+        {
+          "name": "AGI Engine",
+          "path": "projects/agi-engine/",
+          "text": "3D engine in C++20 and Direct3D 12, with computational physics and profiling. An evolving research project; validation status and limitations are documented in the case study."
+        },
+        {
+          "name": "Vale Verde",
+          "path": "projects/vale-verde/",
+          "text": "Independent game built with Rust and WebAssembly, with a playable browser-based 2D version. Experimental HD-2D development takes place on a separate branch."
+        },
+        {
+          "name": "Cerne",
+          "path": "projects/cerne/",
+          "text": "Gameplay Engineering learning platform in development, with real C++ execution, GDB, Docker, and performance experiments. Educational merit and release readiness remain under review."
+        }
+      ],
+      "caseLabel": "Case study",
+      "footer": "Page"
+    }
+  }
+}

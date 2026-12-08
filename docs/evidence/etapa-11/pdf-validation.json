@@ -1,0 +1,73 @@
+{
+  "pdfs": [
+    {
+      "language": "pt-BR",
+      "file": "assets\\cv\\caio-henrique-pt-br.pdf",
+      "pages": 2,
+      "size": "A4",
+      "sha256": "1e4787834d9c2d299d4b378e38910f1d962c9be5c56fc13645b504ee29df8c0c",
+      "bytes": 8029,
+      "textAndReadingOrder": "PASS (pypdf + pdfplumber)",
+      "facts": "12 employers/roles/periods and all confirmed paragraphs preserved",
+      "placeholders": "none",
+      "links": [
+        "mailto:henrycay@outlook.com",
+        "https://github.com/Caayu",
+        "https://caayu.github.io/portfolio/",
+        "https://caayu.github.io/portfolio/projects/agi-engine/",
+        "https://caayu.github.io/portfolio/projects/vale-verde/",
+        "https://caayu.github.io/portfolio/projects/cerne/"
+      ],
+      "geometry": [
+        {
+          "page": 1,
+          "chars": 2624,
+          "minBodyFont": 9.0
+        },
+        {
+          "page": 2,
+          "chars": 2510,
+          "minBodyFont": 9.299999999999983
+        }
+      ],
+      "reproducible": "byte-identical"
+    },
+    {
+      "language": "en-US",
+      "file": "assets\\cv\\caio-henrique-en-us.pdf",
+      "pages": 2,
+      "size": "A4",
+      "sha256": "24cb6a45eb16d6fe2f10279b3c75c1de3efa4e5c5d17450bdf44f4a48e3f1ef9",
+      "bytes": 7947,
+      "textAndReadingOrder": "PASS (pypdf + pdfplumber)",
+      "facts": "12 employers/roles/periods and all confirmed paragraphs preserved",
+      "placeholders": "none",
+      "links": [
+        "mailto:henrycay@outlook.com",
+        "https://github.com/Caayu",
+        "https://caayu.github.io/portfolio/en/",
+        "https://caayu.github.io/portfolio/en/projects/agi-engine/",
+        "https://caayu.github.io/portfolio/en/projects/vale-verde/",
+        "https://caayu.github.io/portfolio/en/projects/cerne/"
+      ],
+      "geometry": [
+        {
+          "page": 1,
+          "chars": 2573,
+          "minBodyFont": 9.0
+        },
+        {
+          "page": 2,
+          "chars": 2481,
+          "minBodyFont": 9.299999999999983
+        }
+      ],
+      "reproducible": "byte-identical"
+    }
+  ],
+  "dependencies": {
+    "reportlab": "4.4.9",
+    "pdfplumber": "0.11.9",
+    "pypdf": "6.21.4"
+  }
+}

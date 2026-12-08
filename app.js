@@ -33,11 +33,13 @@ document.addEventListener("keydown", (event) => {
     menuButton.focus();
   }
 });
-document.querySelector("#copy-email").addEventListener("click", async () => {
+const copyButton = document.querySelector("#copy-email");
+copyButton.hidden = false;
+copyButton.addEventListener("click", async () => {
   const address = document.querySelector(".email-line a");
   const status = document.querySelector("#copy-status");
   try {
-    await navigator.clipboard.writeText(address.textContent);
+    await navigator.clipboard.writeText(address.textContent.trim());
     status.textContent = copy.copied;
   } catch {
     const selection = getSelection();

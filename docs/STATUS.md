@@ -1,5 +1,16 @@
 # Status — Portfolio 2.0
 
+## Etapa 11 — concluída tecnicamente na branch; currículos candidatos aguardam aprovação editorial
+
+- Data: 2026-12-08 (America/Sao_Paulo). Base aprovada 855e51c70fce67daea04c0d9e11c1b9f7a07c0b2, feat/portfolio-v2. Entrega no commit que contém esta seção; push restrito à branch. Sem merge, publicação ou Etapa 12.
+- Dois PDFs candidatos PT-BR/EN-US, duas páginas A4 cada, texto selecionável, uma coluna e seis links por idioma. Fonte editável docs/cv/content.json e gerador ReportLab reproduzível. 12 experiências em ordem decrescente por término, cargos/períodos/responsabilidades preservados, Cadmus distintas e sobreposições sem justificativas inferidas. Três projetos independentes assistidos por IA; sem experiência fictícia em estúdios, métricas ou liderança inventadas.
+- Formação/certificados/idiomas omitidos por falta de confirmação. Sem quantidade exata de anos no currículo. Aprovação editorial do proprietário e harmonização de mais de oito anos nas homes/metadados antes da publicação permanecem pendentes, junto de histórico anterior a abril de 2019 e dados profissionais opcionais.
+- Contato nas duas homes: downloads identificados por idioma/PDF, GitHub, mailto e cópia consistentes com henrycay@outlook.com. LinkedIn omitido sem URL confirmada. Sem JS, downloads/mailto continuam ativos e cópia fica oculta. Nenhuma mensagem enviada ou entrega/recebimento alegado.
+- PDFs renderizados e quatro páginas inspecionadas; pypdf/pdfplumber confirmam conteúdo e ordem de leitura, sem placeholders/cortes, links anotados e geração byte a byte idêntica. Não há certificação ATS universal, PDF/UA ou teste em serviço ATS.
+- 20 casos nas homes (cinco viewports, com/sem JS), oito downloads por teclado, quatro cenários de Clipboard API simulada e 41 links locais HTTP200; sem overflow, sobreposição dos controles, erros/avisos ou falhas de recursos/imagens. Tab/Enter/foco aprovados. Outras 12 páginas, renderer e 917 arquivos existentes fora do escopo preservados; hero e conteúdo anterior ao contato intactos.
+- Lighthouse somente nas duas homes: 12 execuções finais, três por idioma/perfil mobile/desktop; 100 nas quatro categorias em todas, CLS máximo0,020028 e zero run warnings. Medianas LCP: PT mobile1346ms/desktop501ms, EN mobile1408ms/desktop502ms. Método anterior reutilizado; sem repetir 84 execuções da Etapa10. Resultados locais, sem alegação de campo.
+- [Evidências e screenshots](evidence/etapa-11/README.md), [revisão de conteúdo](evidence/etapa-11/CV_CONTENT_REVIEW.md) e [fontes/reprodução](cv/README.md). Chrome/Windows com mobile emulado; aparelho físico/outros motores/leitor de tela não avaliados. Publicação depende de autorização futura.
+
 ## Etapa 10 — concluída tecnicamente na branch; editorial final pendente
 
 - Data: 2026-12-08 (America/Sao_Paulo), base dc88123d45faba1409248fd7029e432071c65381, feat/portfolio-v2. 14 páginas: sete PT-BR preservadas e sete EN-US estáticas sob en/. Sem merge, publicação ou início da Etapa 11.

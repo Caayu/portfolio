@@ -1,0 +1,564 @@
+{
+  "date": "2026-12-08T04:20:10.317Z",
+  "browser": "158.0.8127.108",
+  "cases": [
+    {
+      "language": "pt-BR",
+      "js": true,
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "errors": [],
+      "keyboard": "PASS",
+      "focus": "PASS",
+      "contactControls": "no overlaps",
+      "email": "consistent",
+      "noJs": "not applicable"
+    },
+    {
+      "language": "pt-BR",
+      "js": true,
+      "width": 1440,
+      "height": 900,
+      "overflow": false,
+      "errors": [],
+      "keyboard": "PASS",
+      "focus": "PASS",
+      "contactControls": "no overlaps",
+      "email": "consistent",
+      "noJs": "not applicable"
+    },
+    {
+      "language": "pt-BR",
+      "js": true,
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "errors": [],
+      "keyboard": "PASS",
+      "focus": "PASS",
+      "contactControls": "no overlaps",
+      "email": "consistent",
+      "noJs": "not applicable"
+    },
+    {
+      "language": "pt-BR",
+      "js": true,
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "errors": [],
+      "keyboard": "PASS",
+      "focus": "PASS",
+      "contactControls": "no overlaps",
+      "email": "consistent",
+      "noJs": "not applicable"
+    },
+    {
+      "language": "pt-BR",
+      "js": true,
+      "width": 320,
+      "height": 568,
+      "overflow": false,
+      "errors": [],
+      "keyboard": "PASS",
+      "focus": "PASS",
+      "contactControls": "no overlaps",
+      "email": "consistent",
+      "noJs": "not applicable"
+    },
+    {
+      "language": "pt-BR",
+      "js": false,
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "errors": [],
+      "keyboard": "PASS",
+      "focus": "PASS",
+      "contactControls": "no overlaps",
+      "email": "consistent",
+      "noJs": "downloads and mailto available; copy hidden"
+    },
+    {
+      "language": "pt-BR",
+      "js": false,
+      "width": 1440,
+      "height": 900,
+      "overflow": false,
+      "errors": [],
+      "keyboard": "PASS",
+      "focus": "PASS",
+      "contactControls": "no overlaps",
+      "email": "consistent",
+      "noJs": "downloads and mailto available; copy hidden"
+    },
+    {
+      "language": "pt-BR",
+      "js": false,
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "errors": [],
+      "keyboard": "PASS",
+      "focus": "PASS",
+      "contactControls": "no overlaps",
+      "email": "consistent",
+      "noJs": "downloads and mailto available; copy hidden"
+    },
+    {
+      "language": "pt-BR",
+      "js": false,
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "errors": [],
+      "keyboard": "PASS",
+      "focus": "PASS",
+      "contactControls": "no overlaps",
+      "email": "consistent",
+      "noJs": "downloads and mailto available; copy hidden"
+    },
+    {
+      "language": "pt-BR",
+      "js": false,
+      "width": 320,
+      "height": 568,
+      "overflow": false,
+      "errors": [],
+      "keyboard": "PASS",
+      "focus": "PASS",
+      "contactControls": "no overlaps",
+      "email": "consistent",
+      "noJs": "downloads and mailto available; copy hidden"
+    },
+    {
+      "language": "en-US",
+      "js": true,
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "errors": [],
+      "keyboard": "PASS",
+      "focus": "PASS",
+      "contactControls": "no overlaps",
+      "email": "consistent",
+      "noJs": "not applicable"
+    },
+    {
+      "language": "en-US",
+      "js": true,
+      "width": 1440,
+      "height": 900,
+      "overflow": false,
+      "errors": [],
+      "keyboard": "PASS",
+      "focus": "PASS",
+      "contactControls": "no overlaps",
+      "email": "consistent",
+      "noJs": "not applicable"
+    },
+    {
+      "language": "en-US",
+      "js": true,
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "errors": [],
+      "keyboard": "PASS",
+      "focus": "PASS",
+      "contactControls": "no overlaps",
+      "email": "consistent",
+      "noJs": "not applicable"
+    },
+    {
+      "language": "en-US",
+      "js": true,
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "errors": [],
+      "keyboard": "PASS",
+      "focus": "PASS",
+      "contactControls": "no overlaps",
+      "email": "consistent",
+      "noJs": "not applicable"
+    },
+    {
+      "language": "en-US",
+      "js": true,
+      "width": 320,
+      "height": 568,
+      "overflow": false,
+      "errors": [],
+      "keyboard": "PASS",
+      "focus": "PASS",
+      "contactControls": "no overlaps",
+      "email": "consistent",
+      "noJs": "not applicable"
+    },
+    {
+      "language": "en-US",
+      "js": false,
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "errors": [],
+      "keyboard": "PASS",
+      "focus": "PASS",
+      "contactControls": "no overlaps",
+      "email": "consistent",
+      "noJs": "downloads and mailto available; copy hidden"
+    },
+    {
+      "language": "en-US",
+      "js": false,
+      "width": 1440,
+      "height": 900,
+      "overflow": false,
+      "errors": [],
+      "keyboard": "PASS",
+      "focus": "PASS",
+      "contactControls": "no overlaps",
+      "email": "consistent",
+      "noJs": "downloads and mailto available; copy hidden"
+    },
+    {
+      "language": "en-US",
+      "js": false,
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "errors": [],
+      "keyboard": "PASS",
+      "focus": "PASS",
+      "contactControls": "no overlaps",
+      "email": "consistent",
+      "noJs": "downloads and mailto available; copy hidden"
+    },
+    {
+      "language": "en-US",
+      "js": false,
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "errors": [],
+      "keyboard": "PASS",
+      "focus": "PASS",
+      "contactControls": "no overlaps",
+      "email": "consistent",
+      "noJs": "downloads and mailto available; copy hidden"
+    },
+    {
+      "language": "en-US",
+      "js": false,
+      "width": 320,
+      "height": 568,
+      "overflow": false,
+      "errors": [],
+      "keyboard": "PASS",
+      "focus": "PASS",
+      "contactControls": "no overlaps",
+      "email": "consistent",
+      "noJs": "downloads and mailto available; copy hidden"
+    }
+  ],
+  "links": [
+    {
+      "url": "http://localhost:5368/portfolio/#conteudo",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/#inicio",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/index.html",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/en/index.html",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/#projetos",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/#experiencia",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/#tecnologias",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/#contato",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/lab/toroidal-knot/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/#agi-engine",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/#fazendinha",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/#cerne",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/#material-studio",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/#vendaguard",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/projects/agi-engine/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/projects/vale-verde/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/assets/cerne.webp",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/projects/cerne/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/assets/material.webp",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/projects/material-studio/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/assets/vendaguard-componentes.jpg",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/projects/vendaguard/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/assets/cv/caio-henrique-pt-br.pdf",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/assets/cv/caio-henrique-en-us.pdf",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/en/#conteudo",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/en/#inicio",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/en/#projetos",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/en/#experiencia",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/en/#tecnologias",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/en/#contato",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/en/lab/toroidal-knot/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/en/#agi-engine",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/en/#fazendinha",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/en/#cerne",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/en/#material-studio",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/en/#vendaguard",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/en/projects/agi-engine/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/en/projects/vale-verde/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/en/projects/cerne/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/en/projects/material-studio/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5368/portfolio/en/projects/vendaguard/",
+      "status": 200
+    }
+  ],
+  "downloads": [
+    {
+      "language": "pt-BR",
+      "js": true,
+      "file": "caio-henrique-pt-br.pdf",
+      "sha256": "1e4787834d9c2d299d4b378e38910f1d962c9be5c56fc13645b504ee29df8c0c",
+      "keyboard": "PASS"
+    },
+    {
+      "language": "pt-BR",
+      "js": true,
+      "file": "caio-henrique-en-us.pdf",
+      "sha256": "24cb6a45eb16d6fe2f10279b3c75c1de3efa4e5c5d17450bdf44f4a48e3f1ef9",
+      "keyboard": "PASS"
+    },
+    {
+      "language": "pt-BR",
+      "js": false,
+      "file": "caio-henrique-pt-br.pdf",
+      "sha256": "1e4787834d9c2d299d4b378e38910f1d962c9be5c56fc13645b504ee29df8c0c",
+      "keyboard": "PASS"
+    },
+    {
+      "language": "pt-BR",
+      "js": false,
+      "file": "caio-henrique-en-us.pdf",
+      "sha256": "24cb6a45eb16d6fe2f10279b3c75c1de3efa4e5c5d17450bdf44f4a48e3f1ef9",
+      "keyboard": "PASS"
+    },
+    {
+      "language": "en-US",
+      "js": true,
+      "file": "caio-henrique-pt-br.pdf",
+      "sha256": "1e4787834d9c2d299d4b378e38910f1d962c9be5c56fc13645b504ee29df8c0c",
+      "keyboard": "PASS"
+    },
+    {
+      "language": "en-US",
+      "js": true,
+      "file": "caio-henrique-en-us.pdf",
+      "sha256": "24cb6a45eb16d6fe2f10279b3c75c1de3efa4e5c5d17450bdf44f4a48e3f1ef9",
+      "keyboard": "PASS"
+    },
+    {
+      "language": "en-US",
+      "js": false,
+      "file": "caio-henrique-pt-br.pdf",
+      "sha256": "1e4787834d9c2d299d4b378e38910f1d962c9be5c56fc13645b504ee29df8c0c",
+      "keyboard": "PASS"
+    },
+    {
+      "language": "en-US",
+      "js": false,
+      "file": "caio-henrique-en-us.pdf",
+      "sha256": "24cb6a45eb16d6fe2f10279b3c75c1de3efa4e5c5d17450bdf44f4a48e3f1ef9",
+      "keyboard": "PASS"
+    }
+  ],
+  "copy": [
+    {
+      "language": "pt-BR",
+      "clipboard": "available",
+      "copied": "henrycay@outlook.com",
+      "selected": "",
+      "status": "E-mail copiado."
+    },
+    {
+      "language": "pt-BR",
+      "clipboard": "denied",
+      "copied": null,
+      "selected": "henrycay@outlook.com",
+      "status": "Endereço selecionado para copiar."
+    },
+    {
+      "language": "en-US",
+      "clipboard": "available",
+      "copied": "henrycay@outlook.com",
+      "selected": "",
+      "status": "Email copied."
+    },
+    {
+      "language": "en-US",
+      "clipboard": "denied",
+      "copied": null,
+      "selected": "henrycay@outlook.com",
+      "status": "Address selected for copying."
+    }
+  ],
+  "sourceFacts": [
+    {
+      "language": "pt-BR",
+      "count": 12,
+      "rolesDatesResponsibilities": "identical to approved home",
+      "order": "descending end date; overlaps unchanged"
+    },
+    {
+      "language": "en-US",
+      "count": 12,
+      "rolesDatesResponsibilities": "identical to approved home",
+      "order": "descending end date; overlaps unchanged"
+    }
+  ],
+  "preservation": {
+    "base": "855e51c70fce67daea04c0d9e11c1b9f7a07c0b2",
+    "unchangedFiles": 917,
+    "comparison": "git diff with repository LF/CRLF normalization; binary assets byte-identical",
+    "unchangedOtherPages": [
+      "en/lab/toroidal-knot/index.html",
+      "en/projects/agi-engine/index.html",
+      "en/projects/cerne/index.html",
+      "en/projects/material-studio/index.html",
+      "en/projects/vale-verde/index.html",
+      "en/projects/vendaguard/index.html",
+      "lab/toroidal-knot/index.html",
+      "projects/agi-engine/index.html",
+      "projects/cerne/index.html",
+      "projects/material-studio/index.html",
+      "projects/vale-verde/index.html",
+      "projects/vendaguard/index.html"
+    ],
+    "heroAndPreviousHomeSections": "byte-identical HTML; app query version excluded",
+    "renderer": "unchanged",
+    "allowedExistingFiles": [
+      "index.html",
+      "en/index.html",
+      "style.css",
+      "app.js",
+      "docs/STATUS.md",
+      "docs/ROADMAP.md",
+      "docs/CONTENT_PENDING.md"
+    ]
+  }
+}

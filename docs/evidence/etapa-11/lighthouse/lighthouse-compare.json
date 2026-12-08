@@ -1,0 +1,449 @@
+{
+  "date": "2026-12-08T04:20:44.832Z",
+  "os": "Windows_NT 10.0.26300 x64",
+  "node": "v24.12.0",
+  "runsPerProfile": 3,
+  "results": [
+    {
+      "label": "pt-home",
+      "url": "http://localhost:5358/portfolio/",
+      "mode": "mobile",
+      "median": {
+        "cls": 0.01838312850435062,
+        "lcp": 1346.0728,
+        "fcp": 971.0727999999999,
+        "tbt": 14,
+        "performance": 100,
+        "bytes": 273040
+      },
+      "runs": [
+        {
+          "i": 0,
+          "fetchTime": "2026-12-08T04:20:46.958Z",
+          "formFactor": "mobile",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.01838312850435062,
+          "lcp": 1346.0728,
+          "fcp": 971.0727999999999,
+          "tbt": 18.463600000000042,
+          "bytes": 273040,
+          "shifts": [
+            {
+              "score": 0.018383,
+              "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+            }
+          ],
+          "warnings": []
+        },
+        {
+          "i": 1,
+          "fetchTime": "2026-12-08T04:20:55.086Z",
+          "formFactor": "mobile",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0,
+          "lcp": 1352.0415,
+          "fcp": 977.0415,
+          "tbt": 10,
+          "bytes": 273040,
+          "shifts": [],
+          "warnings": []
+        },
+        {
+          "i": 2,
+          "fetchTime": "2026-12-08T04:21:02.889Z",
+          "formFactor": "mobile",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.01838312850435062,
+          "lcp": 1342.4932,
+          "fcp": 967.4931999999999,
+          "tbt": 14,
+          "bytes": 273040,
+          "shifts": [
+            {
+              "score": 0.018383,
+              "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+            }
+          ],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "label": "pt-home",
+      "url": "http://localhost:5358/portfolio/",
+      "mode": "desktop",
+      "median": {
+        "cls": 0.020027889978400777,
+        "lcp": 501.35480000000007,
+        "fcp": 421.35480000000007,
+        "tbt": 0,
+        "performance": 100,
+        "bytes": 358413
+      },
+      "runs": [
+        {
+          "i": 0,
+          "fetchTime": "2026-12-08T04:21:10.593Z",
+          "formFactor": "desktop",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.020027889978400777,
+          "lcp": 501.35480000000007,
+          "fcp": 421.35480000000007,
+          "tbt": 0,
+          "bytes": 358413,
+          "shifts": [
+            {
+              "score": 0.020003,
+              "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+            },
+            {
+              "score": 0.000025,
+              "node": "body > header#inicio > div.wrap > nav#site-nav"
+            }
+          ],
+          "warnings": []
+        },
+        {
+          "i": 1,
+          "fetchTime": "2026-12-08T04:21:18.818Z",
+          "formFactor": "desktop",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.00995641521565053,
+          "lcp": 506.38660000000004,
+          "fcp": 426.38660000000004,
+          "tbt": 0,
+          "bytes": 358413,
+          "shifts": [
+            {
+              "score": 0.008146,
+              "node": "section.hero > div.wrap > div.intro > h1#nome"
+            },
+            {
+              "score": 0.001811,
+              "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+            }
+          ],
+          "warnings": []
+        },
+        {
+          "i": 2,
+          "fetchTime": "2026-12-08T04:21:26.898Z",
+          "formFactor": "desktop",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.020027889978400777,
+          "lcp": 495.25199999999995,
+          "fcp": 415.25199999999995,
+          "tbt": 0,
+          "bytes": 358413,
+          "shifts": [
+            {
+              "score": 0.020003,
+              "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+            },
+            {
+              "score": 0.000025,
+              "node": "body > header#inicio > div.wrap > nav#site-nav"
+            }
+          ],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "label": "en-home",
+      "url": "http://localhost:5358/portfolio/en/",
+      "mode": "mobile",
+      "median": {
+        "cls": 0,
+        "lcp": 1408.232625,
+        "fcp": 976.5861,
+        "tbt": 14,
+        "performance": 100,
+        "bytes": 272623
+      },
+      "runs": [
+        {
+          "i": 0,
+          "fetchTime": "2026-12-08T04:21:35.045Z",
+          "formFactor": "mobile",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0,
+          "lcp": 1399.0500000000002,
+          "fcp": 969.24,
+          "tbt": 23.999999999999886,
+          "bytes": 272623,
+          "shifts": [],
+          "warnings": []
+        },
+        {
+          "i": 1,
+          "fetchTime": "2026-12-08T04:21:42.910Z",
+          "formFactor": "mobile",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.005749645367805154,
+          "lcp": 1414.7065000000002,
+          "fcp": 981.7652,
+          "tbt": 14,
+          "bytes": 272623,
+          "shifts": [
+            {
+              "score": 0.00575,
+              "node": "section.hero > div.wrap > div.intro > h1#nome"
+            }
+          ],
+          "warnings": []
+        },
+        {
+          "i": 2,
+          "fetchTime": "2026-12-08T04:21:50.405Z",
+          "formFactor": "mobile",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": true,
+            "width": 412,
+            "height": 823,
+            "deviceScaleFactor": 1.75,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0,
+          "lcp": 1408.232625,
+          "fcp": 976.5861,
+          "tbt": 13.5,
+          "bytes": 272623,
+          "shifts": [],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "label": "en-home",
+      "url": "http://localhost:5358/portfolio/en/",
+      "mode": "desktop",
+      "median": {
+        "cls": 0.01817031481909268,
+        "lcp": 502.10310000000004,
+        "fcp": 422.10310000000004,
+        "tbt": 0,
+        "performance": 100,
+        "bytes": 357996
+      },
+      "runs": [
+        {
+          "i": 0,
+          "fetchTime": "2026-12-08T04:21:58.300Z",
+          "formFactor": "desktop",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.01817031481909268,
+          "lcp": 498.44900000000007,
+          "fcp": 418.44900000000007,
+          "tbt": 0,
+          "bytes": 357996,
+          "shifts": [
+            {
+              "score": 0.018143,
+              "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+            },
+            {
+              "score": 0.000028,
+              "node": "body > header#inicio > div.wrap > nav#site-nav"
+            }
+          ],
+          "warnings": []
+        },
+        {
+          "i": 1,
+          "fetchTime": "2026-12-08T04:22:06.452Z",
+          "formFactor": "desktop",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.01817031481909268,
+          "lcp": 502.96770000000004,
+          "fcp": 422.96770000000004,
+          "tbt": 0,
+          "bytes": 357996,
+          "shifts": [
+            {
+              "score": 0.018143,
+              "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+            },
+            {
+              "score": 0.000028,
+              "node": "body > header#inicio > div.wrap > nav#site-nav"
+            }
+          ],
+          "warnings": []
+        },
+        {
+          "i": 2,
+          "fetchTime": "2026-12-08T04:22:14.604Z",
+          "formFactor": "desktop",
+          "throttlingMethod": "simulate",
+          "screen": {
+            "mobile": false,
+            "width": 1350,
+            "height": 940,
+            "deviceScaleFactor": 1,
+            "disabled": false
+          },
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.01817031481909268,
+          "lcp": 502.10310000000004,
+          "fcp": 422.10310000000004,
+          "tbt": 0,
+          "bytes": 357996,
+          "shifts": [
+            {
+              "score": 0.018143,
+              "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+            },
+            {
+              "score": 0.000028,
+              "node": "body > header#inicio > div.wrap > nav#site-nav"
+            }
+          ],
+          "warnings": []
+        }
+      ]
+    }
+  ]
+}

@@ -1477,6 +1477,30 @@ h3 {
   display: block;
   min-height: 1.35rem;
 }
+.email-line button[hidden] {
+  display: none;
+}
+.contact-resources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .65rem 1.25rem;
+  margin-top: .75rem;
+  padding-top: 1rem;
+  border-top: 1px solid #536920;
+}
+.contact-resources a {
+  background: var(--lime);
+  font-size: .9rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.contact-resources a:hover {
+  text-decoration-thickness: 2px;
+}
+.contact-resources span {
+  font-size: .8rem;
+}
 .footer-inner {
   min-height: 4.65rem;
   display: flex;
