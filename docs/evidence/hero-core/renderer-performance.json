@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-08T14:17:24.424Z",
+  "browser": "158.0.8127.108",
+  "method": "same headless Chrome, intrinsic 620x430, 5 warmups + 60 samples per mode; draw plus synchronous 1px canvas readback; no CPU throttle; excludes display presentation",
+  "rows": [
+    {
+      "object": "toroidal-baseline",
+      "mode": "print",
+      "samples": 60,
+      "medianMs": 10,
+      "p95Ms": 11.5,
+      "maxMs": 11.900000005960464
+    },
+    {
+      "object": "toroidal-baseline",
+      "mode": "wire",
+      "samples": 60,
+      "medianMs": 7.799999997019768,
+      "p95Ms": 8.899999991059303,
+      "maxMs": 9.100000008940697
+    },
+    {
+      "object": "computational-core",
+      "mode": "print",
+      "samples": 60,
+      "medianMs": 3.8999999910593033,
+      "p95Ms": 4.299999997019768,
+      "maxMs": 6.100000008940697
+    },
+    {
+      "object": "computational-core",
+      "mode": "exploded",
+      "samples": 60,
+      "medianMs": 3,
+      "p95Ms": 3.4000000059604645,
+      "maxMs": 3.699999988079071
+    },
+    {
+      "object": "computational-core",
+      "mode": "compact",
+      "samples": 60,
+      "medianMs": 3.4000000059604645,
+      "p95Ms": 5.0999999940395355,
+      "maxMs": 5.5999999940395355
+    },
+    {
+      "object": "computational-core",
+      "mode": "wire",
+      "samples": 60,
+      "medianMs": 2.9000000059604645,
+      "p95Ms": 3.1000000089406967,
+      "maxMs": 3.2000000029802322
+    }
+  ]
+}

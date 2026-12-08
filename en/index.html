@@ -31,9 +31,9 @@
     <link rel="canonical" href="https://caayu.github.io/portfolio/en/" />
     <title>Caio Henrique — Software Engineering</title>
     <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="../style.css?v=i18n-10" />
+    <link rel="stylesheet" href="../style.css?v=hero-core" />
     <script type="module" src="../app.js?v=cv-11"></script>
-    <script type="module" src="../malha.js"></script>
+    <script type="module" src="../nucleo.js"></script>
   
     <link rel="alternate" hreflang="pt-BR" href="https://caayu.github.io/portfolio/" />
     <link rel="alternate" hreflang="en-US" href="https://caayu.github.io/portfolio/en/" />
@@ -151,14 +151,14 @@
               >
             </div>
           </div>
-          <figure class="mesh-study">
+          <figure class="mesh-study core-study">
             <div class="mesh-stage">
               <img
                 class="mesh-still"
-                src="../assets/no-toroidal.png"
+                src="../assets/nucleo-computacional.webp"
                 width="620"
                 height="430"
-                alt="A magenta halftone torus knot surrounded by segmented lime rings."
+                alt="An exploded computational core: four layers of magenta halftone plates, traces and blocks within lime rings."
               />
               <canvas
                 id="mesh-canvas"
@@ -166,15 +166,15 @@
                 height="430"
                 tabindex="0"
                 hidden
-                aria-label="3D torus knot"
-                aria-describedby="mesh-help"
+                aria-label="3D computational core"
+                aria-describedby="mesh-layers mesh-help"
               ></canvas>
             </div>
             <figcaption>
               <div class="mesh-label">
                 <span class="registration-mark" aria-hidden="true"></span
                 ><span
-                  >Torus knot <b>2:3</b
+                  >Computational <b>core</b
                   ><small class="mesh-hint" hidden
                     >Drag to rotate</small
                   ></span
@@ -188,13 +188,18 @@
               >
                 <button type="button" data-mode="print" aria-pressed="true">
                   Halftone</button
+                ><button type="button" data-mode="exploded" aria-pressed="false">
+                  Exploded</button
+                ><button type="button" data-mode="compact" aria-pressed="false">
+                  Compact</button
                 ><button type="button" data-mode="wire" aria-pressed="false">
                   Wireframe
                 </button>
               </div>
             </figcaption>
+            <p id="mesh-layers" class="core-layers">Interface → services → data → computation.</p>
             <div class="mesh-details">
-              <a href="lab/toroidal-knot/">How it works <span aria-hidden="true">↗</span></a>
+              <a href="lab/toroidal-knot/">Torus knot study <span aria-hidden="true">↗</span></a>
               <button type="button" data-mesh-reset hidden>Reset orientation</button>
             </div>
             <p id="mesh-help" class="sr-only">

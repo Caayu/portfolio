@@ -481,6 +481,42 @@ img {
   outline-color: var(--pink);
   outline-offset: -3px;
 }
+/* Hero-only exploration: the technical lab keeps its approved layout. */
+.mesh-study.core-study figcaption {
+  flex-wrap: wrap;
+}
+.core-study .mesh-modes {
+  flex-wrap: wrap;
+}
+.core-study .mesh-modes button {
+  min-height: 2.75rem;
+}
+.core-layers {
+  margin: 0.65rem 5% 0 9%;
+  color: var(--sub);
+  font: 0.69rem/1.6 var(--mono);
+}
+.core-study .mesh-details {
+  position: static;
+  margin: 0.2rem 5% 0 9%;
+  flex-wrap: wrap;
+}
+@media (max-width: 620px) {
+  .mesh-study.core-study figcaption {
+    flex-wrap: wrap;
+  }
+  .core-layers,
+  .core-study .mesh-details {
+    margin-inline: 4%;
+  }
+}
+@media (max-width: 380px) {
+  .core-study .mesh-modes {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+  }
+}
 .section-space {
   padding-block: clamp(3.15rem, 4.8vw, 5.2rem);
 }

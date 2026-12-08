@@ -1,0 +1,760 @@
+{
+  "date": "2026-12-08T14:15:06.868Z",
+  "browser": "158.0.8127.108",
+  "baseline": "9be044cc5999868320df16de64c52951bde781bb",
+  "cases": [
+    {
+      "language": "pt",
+      "js": true,
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "errors": [],
+      "controls": "no overlaps",
+      "focus": "visible; keyboard tab order and Enter verified"
+    },
+    {
+      "language": "pt",
+      "js": true,
+      "width": 1440,
+      "height": 900,
+      "overflow": false,
+      "errors": [],
+      "controls": "no overlaps",
+      "focus": "visible; keyboard tab order and Enter verified"
+    },
+    {
+      "language": "pt",
+      "js": true,
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "errors": [],
+      "controls": "no overlaps",
+      "focus": "visible; keyboard tab order and Enter verified"
+    },
+    {
+      "language": "pt",
+      "js": true,
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "errors": [],
+      "controls": "no overlaps",
+      "focus": "visible; keyboard tab order and Enter verified"
+    },
+    {
+      "language": "pt",
+      "js": true,
+      "width": 320,
+      "height": 568,
+      "overflow": false,
+      "errors": [],
+      "controls": "no overlaps",
+      "focus": "visible; keyboard tab order and Enter verified"
+    },
+    {
+      "language": "pt",
+      "js": false,
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "errors": [],
+      "controls": "no overlaps",
+      "focus": "static fallback; interactive controls hidden"
+    },
+    {
+      "language": "pt",
+      "js": false,
+      "width": 1440,
+      "height": 900,
+      "overflow": false,
+      "errors": [],
+      "controls": "no overlaps",
+      "focus": "static fallback; interactive controls hidden"
+    },
+    {
+      "language": "pt",
+      "js": false,
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "errors": [],
+      "controls": "no overlaps",
+      "focus": "static fallback; interactive controls hidden"
+    },
+    {
+      "language": "pt",
+      "js": false,
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "errors": [],
+      "controls": "no overlaps",
+      "focus": "static fallback; interactive controls hidden"
+    },
+    {
+      "language": "pt",
+      "js": false,
+      "width": 320,
+      "height": 568,
+      "overflow": false,
+      "errors": [],
+      "controls": "no overlaps",
+      "focus": "static fallback; interactive controls hidden"
+    },
+    {
+      "language": "en",
+      "js": true,
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "errors": [],
+      "controls": "no overlaps",
+      "focus": "visible; keyboard tab order and Enter verified"
+    },
+    {
+      "language": "en",
+      "js": true,
+      "width": 1440,
+      "height": 900,
+      "overflow": false,
+      "errors": [],
+      "controls": "no overlaps",
+      "focus": "visible; keyboard tab order and Enter verified"
+    },
+    {
+      "language": "en",
+      "js": true,
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "errors": [],
+      "controls": "no overlaps",
+      "focus": "visible; keyboard tab order and Enter verified"
+    },
+    {
+      "language": "en",
+      "js": true,
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "errors": [],
+      "controls": "no overlaps",
+      "focus": "visible; keyboard tab order and Enter verified"
+    },
+    {
+      "language": "en",
+      "js": true,
+      "width": 320,
+      "height": 568,
+      "overflow": false,
+      "errors": [],
+      "controls": "no overlaps",
+      "focus": "visible; keyboard tab order and Enter verified"
+    },
+    {
+      "language": "en",
+      "js": false,
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "errors": [],
+      "controls": "no overlaps",
+      "focus": "static fallback; interactive controls hidden"
+    },
+    {
+      "language": "en",
+      "js": false,
+      "width": 1440,
+      "height": 900,
+      "overflow": false,
+      "errors": [],
+      "controls": "no overlaps",
+      "focus": "static fallback; interactive controls hidden"
+    },
+    {
+      "language": "en",
+      "js": false,
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "errors": [],
+      "controls": "no overlaps",
+      "focus": "static fallback; interactive controls hidden"
+    },
+    {
+      "language": "en",
+      "js": false,
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "errors": [],
+      "controls": "no overlaps",
+      "focus": "static fallback; interactive controls hidden"
+    },
+    {
+      "language": "en",
+      "js": false,
+      "width": 320,
+      "height": 568,
+      "overflow": false,
+      "errors": [],
+      "controls": "no overlaps",
+      "focus": "static fallback; interactive controls hidden"
+    }
+  ],
+  "interaction": [
+    {
+      "reducedMotion": false,
+      "keyboard": "arrows/Home",
+      "mouse": "drag/reset",
+      "modes": "four distinct images; aria-pressed",
+      "idle": "no scheduled RAF or pixel changes over 400ms",
+      "contexts": "2d only"
+    },
+    {
+      "reducedMotion": true,
+      "keyboard": "arrows/Home",
+      "mouse": "drag/reset",
+      "modes": "four distinct images; aria-pressed",
+      "idle": "no scheduled RAF or pixel changes over 400ms",
+      "contexts": "2d only"
+    },
+    {
+      "touch": "CDP native touch horizontal drag changes canvas; vertical gesture scrolls page; pointercancel releases drag",
+      "policy": "pan-y"
+    },
+    {
+      "failure": "module-blocked",
+      "fallback": "visible, controls hidden"
+    },
+    {
+      "failure": "no-context",
+      "fallback": "visible, controls hidden"
+    }
+  ],
+  "preservation": [
+    {
+      "language": "pt",
+      "width": 1920,
+      "selector": "#projetos",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "pt",
+      "width": 1920,
+      "selector": "#experiencia",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "pt",
+      "width": 1920,
+      "selector": "#tecnologias",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "pt",
+      "width": 1920,
+      "selector": "#contato",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "pt",
+      "width": 1920,
+      "selector": "footer",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "pt",
+      "width": 1440,
+      "selector": "#projetos",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "pt",
+      "width": 1440,
+      "selector": "#experiencia",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "pt",
+      "width": 1440,
+      "selector": "#tecnologias",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "pt",
+      "width": 1440,
+      "selector": "#contato",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "pt",
+      "width": 1440,
+      "selector": "footer",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "pt",
+      "width": 768,
+      "selector": "#projetos",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0.000022163120567375888,
+      "meanChannelError": 0.000007807462927143779
+    },
+    {
+      "language": "pt",
+      "width": 768,
+      "selector": "#experiencia",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "pt",
+      "width": 768,
+      "selector": "#tecnologias",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "pt",
+      "width": 768,
+      "selector": "#contato",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "pt",
+      "width": 768,
+      "selector": "footer",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "pt",
+      "width": 390,
+      "selector": "#projetos",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "pt",
+      "width": 390,
+      "selector": "#experiencia",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "pt",
+      "width": 390,
+      "selector": "#tecnologias",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "pt",
+      "width": 390,
+      "selector": "#contato",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "pt",
+      "width": 390,
+      "selector": "footer",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "pt",
+      "width": 320,
+      "selector": "#projetos",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "pt",
+      "width": 320,
+      "selector": "#experiencia",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "pt",
+      "width": 320,
+      "selector": "#tecnologias",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "pt",
+      "width": 320,
+      "selector": "#contato",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "pt",
+      "width": 320,
+      "selector": "footer",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "en",
+      "width": 1920,
+      "selector": "#projetos",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "en",
+      "width": 1920,
+      "selector": "#experiencia",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "en",
+      "width": 1920,
+      "selector": "#tecnologias",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "en",
+      "width": 1920,
+      "selector": "#contato",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "en",
+      "width": 1920,
+      "selector": "footer",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "selector": "#projetos",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "selector": "#experiencia",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "selector": "#tecnologias",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "selector": "#contato",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "selector": "footer",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "en",
+      "width": 768,
+      "selector": "#projetos",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0.00002210326646090535,
+      "meanChannelError": 0.00000778637795781893
+    },
+    {
+      "language": "en",
+      "width": 768,
+      "selector": "#experiencia",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "en",
+      "width": 768,
+      "selector": "#tecnologias",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "en",
+      "width": 768,
+      "selector": "#contato",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "en",
+      "width": 768,
+      "selector": "footer",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "selector": "#projetos",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "selector": "#experiencia",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "selector": "#tecnologias",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "selector": "#contato",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "selector": "footer",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "en",
+      "width": 320,
+      "selector": "#projetos",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "en",
+      "width": 320,
+      "selector": "#experiencia",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "en",
+      "width": 320,
+      "selector": "#tecnologias",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "en",
+      "width": 320,
+      "selector": "#contato",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    },
+    {
+      "language": "en",
+      "width": 320,
+      "selector": "footer",
+      "dom": "identical",
+      "dimensions": true,
+      "changedFraction": 0,
+      "meanChannelError": 0
+    }
+  ],
+  "performance": [
+    {
+      "reducedMotion": false,
+      "viewport": "intrinsic 620x430; headless Chrome CPU",
+      "modes": [
+        {
+          "mode": "print",
+          "samples": 60,
+          "medianMs": 2.7999999970197678,
+          "p95Ms": 3.6000000089406967,
+          "maxMs": 4.100000008940697
+        },
+        {
+          "mode": "exploded",
+          "samples": 60,
+          "medianMs": 2,
+          "p95Ms": 2.2999999970197678,
+          "maxMs": 2.2999999970197678
+        },
+        {
+          "mode": "compact",
+          "samples": 60,
+          "medianMs": 2.5,
+          "p95Ms": 4.700000002980232,
+          "maxMs": 6.299999997019768
+        },
+        {
+          "mode": "wire",
+          "samples": 60,
+          "medianMs": 1.8999999910593033,
+          "p95Ms": 2.1000000089406967,
+          "maxMs": 2.1000000089406967
+        }
+      ]
+    },
+    {
+      "reducedMotion": true,
+      "viewport": "intrinsic 620x430; headless Chrome CPU",
+      "modes": [
+        {
+          "mode": "print",
+          "samples": 60,
+          "medianMs": 2.7000000029802322,
+          "p95Ms": 3.5999999940395355,
+          "maxMs": 3.6000000089406967
+        },
+        {
+          "mode": "exploded",
+          "samples": 60,
+          "medianMs": 2,
+          "p95Ms": 2.2000000029802322,
+          "maxMs": 2.3999999910593033
+        },
+        {
+          "mode": "compact",
+          "samples": 60,
+          "medianMs": 2.5,
+          "p95Ms": 4.0999999940395355,
+          "maxMs": 6.9000000059604645
+        },
+        {
+          "mode": "wire",
+          "samples": 60,
+          "medianMs": 1.800000011920929,
+          "p95Ms": 2,
+          "maxMs": 2.2000000029802322
+        }
+      ]
+    }
+  ],
+  "lab": "PT/EN canvas identical to baseline; lab, shared torus files and all case studies unchanged"
+}

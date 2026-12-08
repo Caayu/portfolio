@@ -31,9 +31,9 @@
     <link rel="canonical" href="https://caayu.github.io/portfolio/" />
     <title>Caio Henrique — Engenharia de software</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="style.css?v=i18n-10" />
+    <link rel="stylesheet" href="style.css?v=hero-core" />
     <script type="module" src="app.js?v=cv-11"></script>
-    <script type="module" src="malha.js"></script>
+    <script type="module" src="nucleo.js"></script>
   
     <link rel="alternate" hreflang="pt-BR" href="https://caayu.github.io/portfolio/" />
     <link rel="alternate" hreflang="en-US" href="https://caayu.github.io/portfolio/en/" />
@@ -155,14 +155,14 @@
               >
             </div>
           </div>
-          <figure class="mesh-study">
+          <figure class="mesh-study core-study">
             <div class="mesh-stage">
               <img
                 class="mesh-still"
-                src="assets/no-toroidal.png"
+                src="assets/nucleo-computacional.webp"
                 width="620"
                 height="430"
-                alt="Um nó toroidal magenta impresso em retícula, cercado por anéis segmentados em verde-lima."
+                alt="Núcleo computacional em vista explodida: quatro camadas de placas, trilhas e blocos magenta em retícula, entre anéis verde-lima."
               />
               <canvas
                 id="mesh-canvas"
@@ -170,15 +170,15 @@
                 height="430"
                 tabindex="0"
                 hidden
-                aria-label="Nó toroidal em 3D"
-                aria-describedby="mesh-help"
+                aria-label="Núcleo computacional em 3D"
+                aria-describedby="mesh-layers mesh-help"
               ></canvas>
             </div>
             <figcaption>
               <div class="mesh-label">
                 <span class="registration-mark" aria-hidden="true"></span
                 ><span
-                  >Nó toroidal <b>2:3</b
+                  >Núcleo <b>computacional</b
                   ><small class="mesh-hint" hidden
                     >Arraste para girar</small
                   ></span
@@ -192,13 +192,18 @@
               >
                 <button type="button" data-mode="print" aria-pressed="true">
                   Retícula</button
+                ><button type="button" data-mode="exploded" aria-pressed="false">
+                  Explodido</button
+                ><button type="button" data-mode="compact" aria-pressed="false">
+                  Compacto</button
                 ><button type="button" data-mode="wire" aria-pressed="false">
                   Malha
                 </button>
               </div>
             </figcaption>
+            <p id="mesh-layers" class="core-layers">Interface → serviços → dados → computação.</p>
             <div class="mesh-details">
-              <a href="lab/toroidal-knot/">Como funciona <span aria-hidden="true">↗</span></a>
+              <a href="lab/toroidal-knot/">Estudo do nó toroidal <span aria-hidden="true">↗</span></a>
               <button type="button" data-mesh-reset hidden>Restaurar posição</button>
             </div>
             <p id="mesh-help" class="sr-only">
