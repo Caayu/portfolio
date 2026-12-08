@@ -1,0 +1,18 @@
+.venda-study .case-hero h1 { font-size: clamp(4.8rem, 14.7vw, 12rem); }
+.venda-study .case-cover img { aspect-ratio: 8 / 5; }
+.venda-study .case-paper { --case-accent: #503b88; }
+.venda-study .case-diagram figcaption, .venda-study .case-chart figcaption { padding-top: 0; }
+.venda-study .vg-specimen { margin-top: 2.5rem; display: grid; grid-template-columns: minmax(0,1.4fr) minmax(0,1fr); gap: 2rem; align-items: start; }
+.venda-study .vg-specimen figure { min-width: 0; }
+.venda-study .vg-specimen img { width: 100%; height: auto; }
+.venda-study .case-gallery { grid-template-columns: minmax(0,1.1fr) minmax(0,1fr); }
+.venda-study .case-chart > p { margin-top: 1rem; max-width: 70ch; }
+.venda-study .route-reference { margin-block: 1.5rem; font: .8rem/1.6 var(--mono); }
+.venda-study .route-reference span { display: block; height: 12px; width: 100%; background: var(--pink); margin-top: .5rem; }
+.venda-study .quality-register { margin-top: 2.5rem; border-top: 4px solid var(--case-accent); display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 2rem; padding-top: 1.2rem; }
+.venda-study .quality-register dl { margin: 0; }
+.venda-study .quality-register dl > div { border-bottom: 1px solid #99998a; padding-block: .9rem; }
+.venda-study .quality-register dt { font: .75rem/1.6 var(--mono); }
+.venda-study .quality-register dd { margin: .5rem 0 0; }
+.venda-study .quality-register dd strong { font: 900 italic 2.8rem/1 var(--display); }
+@media (max-width: 800px) { .venda-study .vg-specimen, .venda-study .case-gallery, .venda-study .quality-register { grid-template-columns: minmax(0,1fr); } }
