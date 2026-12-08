@@ -6,7 +6,13 @@ for(const file of process.argv.slice(2).length?process.argv.slice(2):pages) {
  const slug=file.replace(/index.html$/,'');
  for(const en of [false,true]) {
   const f=(en?'en/':'')+file;let html=await fs.readFile(`${root}/${f}`,'utf8');
-  if(html.includes('class="language-switch"'))continue;
+  if(html.includes('class="language-switch"')){
+   if(!html.includes('property="og:image:alt"')){
+    html=html.replace('</head>',`<meta property="og:image:alt" content="${html.match(/<img\b[^>]*\balt="([^"]+)"/)?.[1]||'Caayu'}" />\n</head>`);
+    await fs.writeFile(`${root}/${f}`,html);
+   }
+   continue;
+  }
   const dir=path.posix.dirname(f),rel=t=>path.posix.relative(dir,t)||'./';
   const link=(lang,current)=>`<a href="${rel((lang==='en'?'en/':'')+file)}" lang="${lang==='en'?'en-US':'pt-BR'}" hreflang="${lang==='en'?'en-US':'pt-BR'}"${current?' aria-current="page"':''} aria-label="${lang==='en'?'English':'Português'}${current?(en?' (current language)':' (idioma atual)'):''}">${lang.toUpperCase()}</a>`;
   const selector=`<nav class="language-switch" aria-label="${en?'Language':'Idioma'}">${link('pt',!en)}<span aria-hidden="true">/</span>${link('en',en)}</nav>`;
@@ -16,6 +22,7 @@ for(const file of process.argv.slice(2).length?process.argv.slice(2):pages) {
   html=html.replace('</head>',alternates+'</head>');
   if(!html.includes('property="og:locale"'))html=html.replace('</head>',`<meta property="og:locale" content="${en?'en_US':'pt_BR'}" />\n</head>`);
   html=html.replace('</head>',`<meta property="og:locale:alternate" content="${en?'pt_BR':'en_US'}" />\n</head>`);
+  if(!html.includes('property="og:image:alt"'))html=html.replace('</head>',`<meta property="og:image:alt" content="${html.match(/<img\b[^>]*\balt="([^"]+)"/)?.[1]||'Caayu'}" />\n</head>`);
   html=html.replace(/<script src="([^\"]*app.js[^\"]*)" defer><\/script>/,'<script type="module" src="$1"></script>');
   await fs.writeFile(`${root}/${f}`,html);
  }

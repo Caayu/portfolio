@@ -1,0 +1,2447 @@
+{
+  "date": "2026-12-08T03:49:35.238Z",
+  "canvas": [
+    {
+      "w": 1920,
+      "en": false,
+      "lab": false,
+      "mode": "wire",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": false,
+      "lab": false,
+      "mode": "wire",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": false,
+      "lab": false,
+      "mode": "wire",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": false,
+      "lab": false,
+      "mode": "wire",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": false,
+      "lab": false,
+      "mode": "print",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": false,
+      "lab": false,
+      "mode": "print",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": false,
+      "lab": false,
+      "mode": "print",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": false,
+      "lab": false,
+      "mode": "print",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": true,
+      "lab": false,
+      "mode": "wire",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": true,
+      "lab": false,
+      "mode": "wire",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": true,
+      "lab": false,
+      "mode": "wire",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": true,
+      "lab": false,
+      "mode": "wire",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": true,
+      "lab": false,
+      "mode": "print",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": true,
+      "lab": false,
+      "mode": "print",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": true,
+      "lab": false,
+      "mode": "print",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": true,
+      "lab": false,
+      "mode": "print",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": false,
+      "lab": true,
+      "mode": "curve",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": false,
+      "lab": true,
+      "mode": "curve",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": false,
+      "lab": true,
+      "mode": "curve",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": false,
+      "lab": true,
+      "mode": "curve",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": false,
+      "lab": true,
+      "mode": "sections",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": false,
+      "lab": true,
+      "mode": "sections",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": false,
+      "lab": true,
+      "mode": "sections",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": false,
+      "lab": true,
+      "mode": "sections",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": false,
+      "lab": true,
+      "mode": "wire",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": false,
+      "lab": true,
+      "mode": "wire",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": false,
+      "lab": true,
+      "mode": "wire",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": false,
+      "lab": true,
+      "mode": "wire",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": false,
+      "lab": true,
+      "mode": "lit",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": false,
+      "lab": true,
+      "mode": "lit",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": false,
+      "lab": true,
+      "mode": "lit",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": false,
+      "lab": true,
+      "mode": "lit",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": false,
+      "lab": true,
+      "mode": "print",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": false,
+      "lab": true,
+      "mode": "print",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": false,
+      "lab": true,
+      "mode": "print",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": false,
+      "lab": true,
+      "mode": "print",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": true,
+      "lab": true,
+      "mode": "curve",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": true,
+      "lab": true,
+      "mode": "curve",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": true,
+      "lab": true,
+      "mode": "curve",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": true,
+      "lab": true,
+      "mode": "curve",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": true,
+      "lab": true,
+      "mode": "sections",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": true,
+      "lab": true,
+      "mode": "sections",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": true,
+      "lab": true,
+      "mode": "sections",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": true,
+      "lab": true,
+      "mode": "sections",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": true,
+      "lab": true,
+      "mode": "wire",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": true,
+      "lab": true,
+      "mode": "wire",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": true,
+      "lab": true,
+      "mode": "wire",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": true,
+      "lab": true,
+      "mode": "wire",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": true,
+      "lab": true,
+      "mode": "lit",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": true,
+      "lab": true,
+      "mode": "lit",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": true,
+      "lab": true,
+      "mode": "lit",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": true,
+      "lab": true,
+      "mode": "lit",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": true,
+      "lab": true,
+      "mode": "print",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": true,
+      "lab": true,
+      "mode": "print",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": true,
+      "lab": true,
+      "mode": "print",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 1920,
+      "en": true,
+      "lab": true,
+      "mode": "print",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": false,
+      "lab": false,
+      "mode": "wire",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": false,
+      "lab": false,
+      "mode": "wire",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": false,
+      "lab": false,
+      "mode": "wire",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": false,
+      "lab": false,
+      "mode": "wire",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": false,
+      "lab": false,
+      "mode": "print",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": false,
+      "lab": false,
+      "mode": "print",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": false,
+      "lab": false,
+      "mode": "print",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": false,
+      "lab": false,
+      "mode": "print",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": true,
+      "lab": false,
+      "mode": "wire",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": true,
+      "lab": false,
+      "mode": "wire",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": true,
+      "lab": false,
+      "mode": "wire",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": true,
+      "lab": false,
+      "mode": "wire",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": true,
+      "lab": false,
+      "mode": "print",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": true,
+      "lab": false,
+      "mode": "print",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": true,
+      "lab": false,
+      "mode": "print",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": true,
+      "lab": false,
+      "mode": "print",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": false,
+      "lab": true,
+      "mode": "curve",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": false,
+      "lab": true,
+      "mode": "curve",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": false,
+      "lab": true,
+      "mode": "curve",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": false,
+      "lab": true,
+      "mode": "curve",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": false,
+      "lab": true,
+      "mode": "sections",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": false,
+      "lab": true,
+      "mode": "sections",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": false,
+      "lab": true,
+      "mode": "sections",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": false,
+      "lab": true,
+      "mode": "sections",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": false,
+      "lab": true,
+      "mode": "wire",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": false,
+      "lab": true,
+      "mode": "wire",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": false,
+      "lab": true,
+      "mode": "wire",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": false,
+      "lab": true,
+      "mode": "wire",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": false,
+      "lab": true,
+      "mode": "lit",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": false,
+      "lab": true,
+      "mode": "lit",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": false,
+      "lab": true,
+      "mode": "lit",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": false,
+      "lab": true,
+      "mode": "lit",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": false,
+      "lab": true,
+      "mode": "print",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": false,
+      "lab": true,
+      "mode": "print",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": false,
+      "lab": true,
+      "mode": "print",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": false,
+      "lab": true,
+      "mode": "print",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": true,
+      "lab": true,
+      "mode": "curve",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": true,
+      "lab": true,
+      "mode": "curve",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": true,
+      "lab": true,
+      "mode": "curve",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": true,
+      "lab": true,
+      "mode": "curve",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": true,
+      "lab": true,
+      "mode": "sections",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": true,
+      "lab": true,
+      "mode": "sections",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": true,
+      "lab": true,
+      "mode": "sections",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": true,
+      "lab": true,
+      "mode": "sections",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": true,
+      "lab": true,
+      "mode": "wire",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": true,
+      "lab": true,
+      "mode": "wire",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": true,
+      "lab": true,
+      "mode": "wire",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": true,
+      "lab": true,
+      "mode": "wire",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": true,
+      "lab": true,
+      "mode": "lit",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": true,
+      "lab": true,
+      "mode": "lit",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": true,
+      "lab": true,
+      "mode": "lit",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": true,
+      "lab": true,
+      "mode": "lit",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": true,
+      "lab": true,
+      "mode": "print",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": true,
+      "lab": true,
+      "mode": "print",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": true,
+      "lab": true,
+      "mode": "print",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 1440,
+      "en": true,
+      "lab": true,
+      "mode": "print",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": false,
+      "lab": false,
+      "mode": "wire",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": false,
+      "lab": false,
+      "mode": "wire",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": false,
+      "lab": false,
+      "mode": "wire",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": false,
+      "lab": false,
+      "mode": "wire",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": false,
+      "lab": false,
+      "mode": "print",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": false,
+      "lab": false,
+      "mode": "print",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": false,
+      "lab": false,
+      "mode": "print",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": false,
+      "lab": false,
+      "mode": "print",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": true,
+      "lab": false,
+      "mode": "wire",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": true,
+      "lab": false,
+      "mode": "wire",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": true,
+      "lab": false,
+      "mode": "wire",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": true,
+      "lab": false,
+      "mode": "wire",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": true,
+      "lab": false,
+      "mode": "print",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": true,
+      "lab": false,
+      "mode": "print",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": true,
+      "lab": false,
+      "mode": "print",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": true,
+      "lab": false,
+      "mode": "print",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": false,
+      "lab": true,
+      "mode": "curve",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": false,
+      "lab": true,
+      "mode": "curve",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": false,
+      "lab": true,
+      "mode": "curve",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": false,
+      "lab": true,
+      "mode": "curve",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": false,
+      "lab": true,
+      "mode": "sections",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": false,
+      "lab": true,
+      "mode": "sections",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": false,
+      "lab": true,
+      "mode": "sections",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": false,
+      "lab": true,
+      "mode": "sections",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": false,
+      "lab": true,
+      "mode": "wire",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": false,
+      "lab": true,
+      "mode": "wire",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": false,
+      "lab": true,
+      "mode": "wire",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": false,
+      "lab": true,
+      "mode": "wire",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": false,
+      "lab": true,
+      "mode": "lit",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": false,
+      "lab": true,
+      "mode": "lit",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": false,
+      "lab": true,
+      "mode": "lit",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": false,
+      "lab": true,
+      "mode": "lit",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": false,
+      "lab": true,
+      "mode": "print",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": false,
+      "lab": true,
+      "mode": "print",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": false,
+      "lab": true,
+      "mode": "print",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": false,
+      "lab": true,
+      "mode": "print",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": true,
+      "lab": true,
+      "mode": "curve",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": true,
+      "lab": true,
+      "mode": "curve",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": true,
+      "lab": true,
+      "mode": "curve",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": true,
+      "lab": true,
+      "mode": "curve",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": true,
+      "lab": true,
+      "mode": "sections",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": true,
+      "lab": true,
+      "mode": "sections",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": true,
+      "lab": true,
+      "mode": "sections",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": true,
+      "lab": true,
+      "mode": "sections",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": true,
+      "lab": true,
+      "mode": "wire",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": true,
+      "lab": true,
+      "mode": "wire",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": true,
+      "lab": true,
+      "mode": "wire",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": true,
+      "lab": true,
+      "mode": "wire",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": true,
+      "lab": true,
+      "mode": "lit",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": true,
+      "lab": true,
+      "mode": "lit",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": true,
+      "lab": true,
+      "mode": "lit",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": true,
+      "lab": true,
+      "mode": "lit",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": true,
+      "lab": true,
+      "mode": "print",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": true,
+      "lab": true,
+      "mode": "print",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": true,
+      "lab": true,
+      "mode": "print",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 768,
+      "en": true,
+      "lab": true,
+      "mode": "print",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": false,
+      "lab": false,
+      "mode": "wire",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": false,
+      "lab": false,
+      "mode": "wire",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": false,
+      "lab": false,
+      "mode": "wire",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": false,
+      "lab": false,
+      "mode": "wire",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": false,
+      "lab": false,
+      "mode": "print",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": false,
+      "lab": false,
+      "mode": "print",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": false,
+      "lab": false,
+      "mode": "print",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": false,
+      "lab": false,
+      "mode": "print",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": true,
+      "lab": false,
+      "mode": "wire",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": true,
+      "lab": false,
+      "mode": "wire",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": true,
+      "lab": false,
+      "mode": "wire",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": true,
+      "lab": false,
+      "mode": "wire",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": true,
+      "lab": false,
+      "mode": "print",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": true,
+      "lab": false,
+      "mode": "print",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": true,
+      "lab": false,
+      "mode": "print",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": true,
+      "lab": false,
+      "mode": "print",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": false,
+      "lab": true,
+      "mode": "curve",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": false,
+      "lab": true,
+      "mode": "curve",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": false,
+      "lab": true,
+      "mode": "curve",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": false,
+      "lab": true,
+      "mode": "curve",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": false,
+      "lab": true,
+      "mode": "sections",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": false,
+      "lab": true,
+      "mode": "sections",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": false,
+      "lab": true,
+      "mode": "sections",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": false,
+      "lab": true,
+      "mode": "sections",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": false,
+      "lab": true,
+      "mode": "wire",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": false,
+      "lab": true,
+      "mode": "wire",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": false,
+      "lab": true,
+      "mode": "wire",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": false,
+      "lab": true,
+      "mode": "wire",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": false,
+      "lab": true,
+      "mode": "lit",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": false,
+      "lab": true,
+      "mode": "lit",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": false,
+      "lab": true,
+      "mode": "lit",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": false,
+      "lab": true,
+      "mode": "lit",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": false,
+      "lab": true,
+      "mode": "print",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": false,
+      "lab": true,
+      "mode": "print",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": false,
+      "lab": true,
+      "mode": "print",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": false,
+      "lab": true,
+      "mode": "print",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": true,
+      "lab": true,
+      "mode": "curve",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": true,
+      "lab": true,
+      "mode": "curve",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": true,
+      "lab": true,
+      "mode": "curve",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": true,
+      "lab": true,
+      "mode": "curve",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": true,
+      "lab": true,
+      "mode": "sections",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": true,
+      "lab": true,
+      "mode": "sections",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": true,
+      "lab": true,
+      "mode": "sections",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": true,
+      "lab": true,
+      "mode": "sections",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": true,
+      "lab": true,
+      "mode": "wire",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": true,
+      "lab": true,
+      "mode": "wire",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": true,
+      "lab": true,
+      "mode": "wire",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": true,
+      "lab": true,
+      "mode": "wire",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": true,
+      "lab": true,
+      "mode": "lit",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": true,
+      "lab": true,
+      "mode": "lit",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": true,
+      "lab": true,
+      "mode": "lit",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": true,
+      "lab": true,
+      "mode": "lit",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": true,
+      "lab": true,
+      "mode": "print",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": true,
+      "lab": true,
+      "mode": "print",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": true,
+      "lab": true,
+      "mode": "print",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 390,
+      "en": true,
+      "lab": true,
+      "mode": "print",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": false,
+      "lab": false,
+      "mode": "wire",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": false,
+      "lab": false,
+      "mode": "wire",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": false,
+      "lab": false,
+      "mode": "wire",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": false,
+      "lab": false,
+      "mode": "wire",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": false,
+      "lab": false,
+      "mode": "print",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": false,
+      "lab": false,
+      "mode": "print",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": false,
+      "lab": false,
+      "mode": "print",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": false,
+      "lab": false,
+      "mode": "print",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": true,
+      "lab": false,
+      "mode": "wire",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": true,
+      "lab": false,
+      "mode": "wire",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": true,
+      "lab": false,
+      "mode": "wire",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": true,
+      "lab": false,
+      "mode": "wire",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": true,
+      "lab": false,
+      "mode": "print",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": true,
+      "lab": false,
+      "mode": "print",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": true,
+      "lab": false,
+      "mode": "print",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": true,
+      "lab": false,
+      "mode": "print",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": false,
+      "lab": true,
+      "mode": "curve",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": false,
+      "lab": true,
+      "mode": "curve",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": false,
+      "lab": true,
+      "mode": "curve",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": false,
+      "lab": true,
+      "mode": "curve",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": false,
+      "lab": true,
+      "mode": "sections",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": false,
+      "lab": true,
+      "mode": "sections",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": false,
+      "lab": true,
+      "mode": "sections",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": false,
+      "lab": true,
+      "mode": "sections",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": false,
+      "lab": true,
+      "mode": "wire",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": false,
+      "lab": true,
+      "mode": "wire",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": false,
+      "lab": true,
+      "mode": "wire",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": false,
+      "lab": true,
+      "mode": "wire",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": false,
+      "lab": true,
+      "mode": "lit",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": false,
+      "lab": true,
+      "mode": "lit",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": false,
+      "lab": true,
+      "mode": "lit",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": false,
+      "lab": true,
+      "mode": "lit",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": false,
+      "lab": true,
+      "mode": "print",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": false,
+      "lab": true,
+      "mode": "print",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": false,
+      "lab": true,
+      "mode": "print",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": false,
+      "lab": true,
+      "mode": "print",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": true,
+      "lab": true,
+      "mode": "curve",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": true,
+      "lab": true,
+      "mode": "curve",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": true,
+      "lab": true,
+      "mode": "curve",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": true,
+      "lab": true,
+      "mode": "curve",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": true,
+      "lab": true,
+      "mode": "sections",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": true,
+      "lab": true,
+      "mode": "sections",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": true,
+      "lab": true,
+      "mode": "sections",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": true,
+      "lab": true,
+      "mode": "sections",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": true,
+      "lab": true,
+      "mode": "wire",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": true,
+      "lab": true,
+      "mode": "wire",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": true,
+      "lab": true,
+      "mode": "wire",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": true,
+      "lab": true,
+      "mode": "wire",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": true,
+      "lab": true,
+      "mode": "lit",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": true,
+      "lab": true,
+      "mode": "lit",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": true,
+      "lab": true,
+      "mode": "lit",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": true,
+      "lab": true,
+      "mode": "lit",
+      "pose": 3,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": true,
+      "lab": true,
+      "mode": "print",
+      "pose": 0,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": true,
+      "lab": true,
+      "mode": "print",
+      "pose": 1,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": true,
+      "lab": true,
+      "mode": "print",
+      "pose": 2,
+      "equal": true
+    },
+    {
+      "w": 320,
+      "en": true,
+      "lab": true,
+      "mode": "print",
+      "pose": 3,
+      "equal": true
+    }
+  ],
+  "controls": [
+    {
+      "w": 1920,
+      "en": false,
+      "stages": 5,
+      "sliders": 2,
+      "normals": true,
+      "reset": true,
+      "keyboard": true
+    },
+    {
+      "w": 1920,
+      "en": true,
+      "stages": 5,
+      "sliders": 2,
+      "normals": true,
+      "reset": true,
+      "keyboard": true
+    },
+    {
+      "w": 1440,
+      "en": false,
+      "stages": 5,
+      "sliders": 2,
+      "normals": true,
+      "reset": true,
+      "keyboard": true
+    },
+    {
+      "w": 1440,
+      "en": true,
+      "stages": 5,
+      "sliders": 2,
+      "normals": true,
+      "reset": true,
+      "keyboard": true
+    },
+    {
+      "w": 768,
+      "en": false,
+      "stages": 5,
+      "sliders": 2,
+      "normals": true,
+      "reset": true,
+      "keyboard": true
+    },
+    {
+      "w": 768,
+      "en": true,
+      "stages": 5,
+      "sliders": 2,
+      "normals": true,
+      "reset": true,
+      "keyboard": true
+    },
+    {
+      "w": 390,
+      "en": false,
+      "stages": 5,
+      "sliders": 2,
+      "normals": true,
+      "reset": true,
+      "keyboard": true
+    },
+    {
+      "w": 390,
+      "en": true,
+      "stages": 5,
+      "sliders": 2,
+      "normals": true,
+      "reset": true,
+      "keyboard": true
+    },
+    {
+      "w": 320,
+      "en": false,
+      "stages": 5,
+      "sliders": 2,
+      "normals": true,
+      "reset": true,
+      "keyboard": true
+    },
+    {
+      "w": 320,
+      "en": true,
+      "stages": 5,
+      "sliders": 2,
+      "normals": true,
+      "reset": true,
+      "keyboard": true
+    }
+  ],
+  "dynamic": [
+    {
+      "en": false,
+      "fallback": false,
+      "menu": true,
+      "copy": true
+    },
+    {
+      "en": false,
+      "fallback": true,
+      "menu": true,
+      "copy": true
+    },
+    {
+      "en": true,
+      "fallback": false,
+      "menu": true,
+      "copy": true
+    },
+    {
+      "en": true,
+      "fallback": true,
+      "menu": true,
+      "copy": true
+    }
+  ],
+  "svg": [
+    {
+      "file": "lab/toroidal-knot/curve.svg",
+      "en": false,
+      "labels": 4,
+      "geometryEqual": true
+    },
+    {
+      "file": "lab/toroidal-knot/curve.svg",
+      "en": true,
+      "labels": 4,
+      "geometryEqual": true
+    },
+    {
+      "file": "lab/toroidal-knot/curve-mobile.svg",
+      "en": false,
+      "labels": 4,
+      "geometryEqual": true
+    },
+    {
+      "file": "lab/toroidal-knot/curve-mobile.svg",
+      "en": true,
+      "labels": 4,
+      "geometryEqual": true
+    },
+    {
+      "file": "lab/toroidal-knot/tube.svg",
+      "en": false,
+      "labels": 5,
+      "geometryEqual": true
+    },
+    {
+      "file": "lab/toroidal-knot/tube.svg",
+      "en": true,
+      "labels": 5,
+      "geometryEqual": true
+    },
+    {
+      "file": "lab/toroidal-knot/tube-mobile.svg",
+      "en": false,
+      "labels": 5,
+      "geometryEqual": true
+    },
+    {
+      "file": "lab/toroidal-knot/tube-mobile.svg",
+      "en": true,
+      "labels": 5,
+      "geometryEqual": true
+    },
+    {
+      "file": "lab/toroidal-knot/halftone.svg",
+      "en": false,
+      "labels": 9,
+      "geometryEqual": true
+    },
+    {
+      "file": "lab/toroidal-knot/halftone.svg",
+      "en": true,
+      "labels": 9,
+      "geometryEqual": true
+    },
+    {
+      "file": "lab/toroidal-knot/halftone-mobile.svg",
+      "en": false,
+      "labels": 9,
+      "geometryEqual": true
+    },
+    {
+      "file": "lab/toroidal-knot/halftone-mobile.svg",
+      "en": true,
+      "labels": 9,
+      "geometryEqual": true
+    }
+  ],
+  "preservation": [
+    "malha-core.js",
+    "malha.js",
+    "case-study.css",
+    "projects/vale-verde/vale-verde.css",
+    "projects/cerne/cerne.css",
+    "projects/material-studio/material-studio.css",
+    "projects/vendaguard/vendaguard.css"
+  ],
+  "binaryAssets": 43
+}

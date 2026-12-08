@@ -24,7 +24,11 @@ Manutenção cotidiana: editar o mesmo trecho nos dois HTMLs; preservar IDs, blo
 
 `tools/translate.mjs` e `translations/*.json` registram a tradução inicial a partir do commit fixado, por segmento textual. São ferramentas de autoria, não dependências de runtime. Não regenerar a partir dessa base após atualizar conteúdo: isso sobrescreveria revisões posteriores. Para reproduzir esta entrega, executar na pasta pai do checkout: `node github-pages/docs/evidence/etapa-10/tools/translate.mjs build`, depois `node github-pages/docs/evidence/etapa-10/tools/pairs.mjs`. Atualizações futuras devem editar os pares diretamente ou atualizar conscientemente a base e os mapas antes de gerar.
 
-Links de navegação e recursos são relativos; canonical, Open Graph, alternates e sitemap usam o destino absoluto esperado em GitHub Pages. Os três alternates por página são recíprocos: pt-BR, en-US e x-default português. Não duplicar binários por idioma. SVGs explicativos poderão conter os dois vocabulários no mesmo recurso, preservando as coordenadas.
+Links de navegação e recursos são relativos; canonical, Open Graph, alternates e sitemap usam o destino absoluto esperado em GitHub Pages. Os três alternates por página são recíprocos: pt-BR, en-US e x-default português. Não duplicar binários por idioma.
+
+Os seis SVGs explicativos conservam uma única geometria e dois vocabulários em `tspan` com `xml:lang`. O fragmento `#en` ativa o rótulo inglês por CSS `:root:target`; sem fragmento aparece o português. Não depende do idioma do navegador nem de JavaScript. Os HTMLs ingleses usam o fragmento tanto em `img src` quanto em `source srcset`; alt e legenda ficam no HTML correspondente. `tools/svg-labels.mjs` registra essa transformação inicial. Nenhuma imagem raster ou caminho geométrico foi duplicado.
+
+Em telas de até 380 px, a marca e os controles do cabeçalho recebem ajustes locais de tamanho para evitar sobreposição. O hero conserva sua composição e o renderer é inalterado. Com scripting desativado, a navegação principal mobile aparece em uma linha adicional; com JS, preserva o menu expansível existente.
 
 ## Checkpoints
 

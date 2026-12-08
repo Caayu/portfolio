@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="A torus knot, from equation to halftone: procedural geometry, linear algebra, and Canvas 2D rasterization, with an interactive lab." />
+  <meta property="og:title" content="Torus Knot — Computer Graphics Lab | Caayu" />
+  <meta property="og:description" content="From parametric curve to halftone print. A custom Canvas 2D renderer, explained and open to exploration." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://caayu.github.io/portfolio/en/lab/toroidal-knot/" />
+  <meta property="og:image" content="https://caayu.github.io/portfolio/assets/no-toroidal.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://caayu.github.io/portfolio/en/lab/toroidal-knot/" />
+  <link rel="icon" href="../../../favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../../../style.css?v=estudo-05" />
+  <link rel="stylesheet" href="../../../case-study.css" />
+  <link rel="stylesheet" href="../../../lab/toroidal-knot/lab.css" />
+  <script type="module" src="../../../lab/toroidal-knot/lab.js"></script>
+  <title>Torus Knot — Computer Graphics Lab | Caayu</title>
+
+    <link rel="alternate" hreflang="pt-BR" href="https://caayu.github.io/portfolio/lab/toroidal-knot/" />
+    <link rel="alternate" hreflang="en-US" href="https://caayu.github.io/portfolio/en/lab/toroidal-knot/" />
+    <link rel="alternate" hreflang="x-default" href="https://caayu.github.io/portfolio/lab/toroidal-knot/" />
+    <script src="../../../language.js" defer></script>
+<meta property="og:locale" content="en_US" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:image:alt" content="Final result: a magenta halftone torus knot, with lime rings and print registration marks." />
+</head>
+<body class="case-study knot-study">
+  <a class="skip" href="#conteudo">Skip to content</a>
+  <header class="case-top case-wrap"><a class="case-brand" href="../../">Caayu</a><a href="../../#nome">← Back to portfolio</a><nav class="language-switch" aria-label="Language"><a href="../../../lab/toroidal-knot/index.html" lang="pt-BR" hreflang="pt-BR" aria-label="Português">PT</a><span aria-hidden="true">/</span><a href="index.html" lang="en-US" hreflang="en-US" aria-current="page" aria-label="English (current language)">EN</a></nav></header>
+  <main id="conteudo">
+    <section class="case-hero case-wrap">
+      <p class="case-label">Lab / Computer graphics / Canvas 2D</p>
+      <h1>Torus<br /><span>knot.</span></h1>
+      <div class="case-deck"><h2>From equation<br />to ink.</h2><p>A curve becomes a surface; coordinates become polygons; light becomes printed dots. Custom geometry and projection in JavaScript and Canvas 2D. This is the path behind my portfolio's interactive knot, an independent project assisted by AI tools.</p></div>
+      <div class="case-brief"><div><strong>2:3</strong><span>angular revolutions : tube oscillations</span></div><div><strong>1,728</strong><span>vertices and faces in the original mesh</span></div><div><strong>0 loops</strong><span>continuous: drawing happens only when needed</span></div></div>
+    </section>
+    <nav class="case-index case-wrap" aria-label="Study chapters"><ol>
+      <li><a href="#forma"><span>01</span>A mathematical shape</a></li><li><a href="#superficie"><span>02</span>From curve to surface</a></li><li><a href="#projecao"><span>03</span>Transforms and projection</a></li><li><a href="#luz"><span>04</span>Visibility and lighting</a></li><li><a href="#reticula"><span>05</span>From light to halftone</a></li><li><a href="#arquitetura"><span>06</span>Architecture and cost</a></li><li><a href="#bancada"><span>↗</span>Explore the pipeline</a></li>
+    </ol></nav>
+    <section id="bancada" class="lab-bench case-wrap" aria-labelledby="bench-title">
+      <div class="bench-heading"><div><p class="case-label">Workbench / five stages</p><h2 id="bench-title">Inspect the construction.</h2></div><p>The same mathematics and renderer as the hero. Change the stage to follow what each operation adds.</p></div>
+      <div class="bench-grid">
+        <figure class="bench-figure">
+          <div class="mesh-stage"><img class="lab-still" src="../../../assets/no-toroidal.png" width="620" height="430" alt="Final result: a magenta halftone torus knot, with lime rings and print registration marks." /><canvas id="lab-canvas" width="620" height="430" tabindex="0" aria-label="3D torus knot lab" aria-describedby="lab-help lab-stage" hidden></canvas></div>
+          <figcaption id="lab-stage" aria-live="polite">Halftone — surface intensity controls the area of the magenta dots.</figcaption>
+        </figure>
+        <div id="lab-controls" hidden>
+          <fieldset class="lab-modes"><legend>Pipeline stage</legend>
+            <label><input type="radio" name="stage" value="curve" />01 Centerline</label>
+            <label><input type="radio" name="stage" value="sections" />02 Circular cross sections</label>
+            <label><input type="radio" name="stage" value="wire" />03 Wireframe</label>
+            <label><input type="radio" name="stage" value="lit" />04 Shaded surface</label>
+            <label><input type="radio" name="stage" value="print" checked />05 Halftone</label>
+          </fieldset>
+          <div class="lab-sliders"><label for="sections">Longitudinal sections <output id="sections-value" for="sections">96</output></label><input id="sections" type="range" min="24" max="144" step="24" value="96" />
+            <label for="sides">Vertices per section <output id="sides-value" for="sides">18</output></label><input id="sides" type="range" min="6" max="30" step="6" value="18" />
+          </div>
+          <p id="mesh-count" class="case-label" aria-live="polite">1,728 vertices / 1,728 faces</p>
+          <label class="normal-control"><input id="normals" type="checkbox" /> Selected normals (yellow)</label>
+          <p class="lab-small">Available in Wireframe and Shaded surface: oriented vectors from 18 faces, projected onto the plane, including the hidden side. In Centerline and Cross sections, explore the frame in the chapter 02 diagram.</p>
+          <button class="btn dark" id="lab-reset" type="button">Reset orientation</button>
+          <p id="lab-help" class="lab-small">Drag horizontally with a mouse or touch; vertical gestures on a phone scroll the page. With the figure focused, use the four arrow keys for yaw/pitch and Home to reset. Tab moves through controls; arrow keys adjust radio buttons and sliders.</p>
+        </div>
+      </div>
+      <noscript><p class="case-note">The workbench requires JavaScript. The final image, equations, and all explanatory diagrams remain available below.</p></noscript>
+    </section>
+    <div class="case-paper">
+      <section id="forma" class="case-chapter"><div class="case-wrap">
+        <div class="case-heading"><span>01</span><h2>A shape built through mathematics</h2></div>
+        <div class="case-split"><div class="case-copy"><p>Sine and cosine are the two coordinates of circular motion. Their values repeat every 2π radians. Here, <code>2t</code> makes two revolutions in the XY plane, while <code>3t</code> makes the radius pulse three times and the height rise and fall three times.</p><div class="equation" aria-label="Centerline equations"><p>R(t) = 1.42 + 0.57 cos(3t)</p><p>C(t) = (R(t) cos(2t),<br />R(t) sin(2t), 0.78 sin(3t))</p><p>0 ≤ t &lt; 2π</p></div><p>The 2:3 ratio has integer, coprime frequencies. At the end of the interval, all components return to the start: <code>C(0) ≈ C(2π)</code>. Radial and vertical variation carry the curve through space and produce the crossings we see in projection.</p><p>This is the equation actually used. Vertical amplitude 0.78 differs from radial amplitude 0.57: it is an artistically adjusted toroidal shape, not a substitution with another standard parameterization.</p></div><aside class="case-note"><h3>Samples, not an infinite curve</h3><p>The original surface uses <code>tᵢ = 2πi/96</code>. Samples are uniform in the parameter, not in arc length, so spatial density varies along the knot.</p><p>In Centerline mode, segments connect these samples. The diagram below shows the periodicity of the two signals and the projection of the actual curve at its initial orientation.</p></aside></div>
+        <figure class="case-diagram"><picture><source media="(max-width: 600px)" srcset="../../../lab/toroidal-knot/curve-mobile.svg#en" width="320" height="1050" /><img src="../../../lab/toroidal-knot/curve.svg#en" width="1000" height="370" loading="lazy" alt="On the left, cos(2t) completes two oscillations and sin(3t) completes three between zero and two pi. On the right, the projected actual centerline shows the knot's crossings." /></picture><figcaption>Two frequencies share the same full period. Signal plots are auxiliary components; the curve on the right also includes R(t).</figcaption></figure>
+      </div></section>
+      <section id="superficie" class="case-chapter"><div class="case-wrap">
+        <div class="case-heading"><span>02</span><h2>From curve to surface</h2></div>
+        <div class="case-split"><div class="case-copy"><p>At each sample, a forward finite difference estimates the curve's direction. Normalization divides each component by vector length. The cross product gives a direction perpendicular to two vectors.</p><div class="equation"><p>T = normalize(C(t + ε) − C(t))</p><p>ε = 0.001 rad</p><p>U = normalize(T × (0, 0, 1))</p><p>V = T × U</p></div><p>This orthonormal frame uses Z as a fixed auxiliary axis. It is neither a Frenet–Serret frame nor parallel transport: it does not compute the tangent derivative. In the current curve, the tangent's horizontal component never vanishes, keeping the cross product stable.</p><div class="equation"><p>P(t, θ) = C(t) +<br />r[U(t) cos(θ) + V(t) sin(θ)]</p><p>r = 0.44; θⱼ = 2πj/18</p></div><p>U and V span a circular cross section. Eighteen vertices approximate its circumference; ninety-six sections approximate the tube. The radius to each vertex is 0.44, but straight edges between them lie slightly inside the ideal circle.</p></div><aside class="case-note"><h3>Stitch without open seams</h3><p>A vertex index is <code>i × lados + j</code>. A face connects <code>(i,j) → (i+1,j) → (i+1,j+1) → (i,j+1)</code>, taking each increment modulo its count.</p><p>Modulo closes both the last section onto the first and the last side onto the first. Seam vertices are not duplicated. Each edge belongs to two faces with opposite directions; the mesh has Euler characteristic zero, like a torus surface.</p><p>This ordering produces inward-facing normals in the current mesh. Lighting treats both sides symmetrically. Quad faces may be slightly nonplanar; the normal uses only two edges at the face origin.</p></aside></div>
+        <figure class="case-diagram"><picture><source media="(max-width: 600px)" srcset="../../../lab/toroidal-knot/tube-mobile.svg#en" width="320" height="1050" /><img src="../../../lab/toroidal-knot/tube.svg#en" width="1000" height="370" loading="lazy" alt="Construction in three steps: centerline with tangent T; circle in the U and V plane; three adjacent sections connected by quadrilaterals, including one highlighted magenta face." /></picture><figcaption>One vector orients the cross-sectional plane; two directions generate the circle; indices connect adjacent circles. Local schematic, not to scale.</figcaption></figure>
+      </div></section>
+      <section id="projecao" class="case-chapter"><div class="case-wrap">
+        <div class="case-heading"><span>03</span><h2>Transforms and projection</h2></div>
+        <div class="case-split"><div class="case-copy"><p>Vertices start in right-handed three-dimensional Cartesian coordinates. Rotation about Y (yaw, ψ) comes first, followed by rotation about X (pitch, φ). These rotations preserve lengths and leave the original geometry unchanged.</p><div class="equation"><p>a = x cos ψ + z sin ψ</p><p>b = z cos ψ − x sin ψ</p><p>c = y cos φ − b sin φ</p><p>d = y sin φ + b cos φ</p></div><p>The initial orientation uses <code>ψ = −0,34</code> and <code>φ = 0,65</code> rad. Depth d is reserved for face sorting. Orthographic projection discards d when placing the point in the plane: a distant object does not shrink.</p><div class="equation"><p>xₛ = 325 + 68(0.98a + 0.20c)</p><p>yₛ = 209 + 68(0.98c − 0.20a)</p><p>zₛ = d</p></div><p>The in-plane matrix <code>[[0,98; 0,20], [−0,20; 0,98]]</code> applies approximately −11.53° of rotation, with uniform scale √1.0004 ≈ 1.0002. Its rounded coefficients are a preserved visual adjustment.</p></div><aside class="case-note"><h3>Drawing conventions</h3><p>In Canvas, X increases rightward and Y downward; there is no additional Y inversion. The composition center is (325, 209), with a scale of 68 pixels per unit.</p><p>Larger depth values are drawn later. There is no division by depth, focal-length camera, or perspective projection.</p><p>Lighting normals are computed after this transform, with X/Y divided by 68 and depth unscaled. The small residual scale of 1.0002 also affects this approximation.</p></aside></div>
+        <div class="case-diagram case-pipeline"><ol><li><b>Object</b>(x, y, z) in the immutable mesh</li><li><b>Orientation</b>Y → X → in-plane rotation</li><li><b>Screen</b>(xₛ, yₛ) + depth d</li></ol></div>
+      </div></section>
+      <section id="luz" class="case-chapter"><div class="case-wrap">
+        <div class="case-heading"><span>04</span><h2>Visibility and lighting</h2></div>
+        <div class="case-split"><div class="case-copy"><p>The four depths of each face are summed. Since all faces have four vertices, sorting by sum is equivalent to sorting by mean. The Painter's Algorithm paints from smaller to larger values, covering previous polygons.</p><p>Canvas 2D constructs and rasterizes each quadrilateral with <code>fill()</code> and <code>stroke()</code>. The surface's 0.75 px outline covers small gaps; in Wireframe, black fill and 0.9 px lines reveal tessellation without making the object transparent.</p><div class="equation"><p>n = normalize((B − A) × (D − A))</p><p>s = nᶻ &lt; 0 ? −1 : 1</p><p>I = round(255 × clamp(<br />0.32 + s(−0.30nˣ − 0.56nʸ + 0.48nᶻ),<br />0.08; 0.98))</p></div><p>The normal uses edges AB and AD under the scale convention described in the previous chapter. The sign flips the lighting contribution to treat both sides; there is no backface culling. Clamping produces integer intensities between 20 and 250.</p></div><aside class="case-note"><h3>Print lighting</h3><p>There is a constant term of 0.32 and a dot product with vector (−0.30, −0.56, 0.48), whose length is ≈ 0.796. The light vector is not normalized; the sign and limits are artistic choices.</p><p>This is flat per-face lighting inspired by diffuse reflection, not conventional Lambertian lighting <code>max(0, n · l)</code> with unit light direction. No shadow mapping, PBR, or ray tracing.</p><h3>Visibility limit</h3><p>One depth per face does not resolve intersecting polygons, cyclic relationships, or depth variations within one face. The Painter's Algorithm cannot replace a per-pixel depth buffer for every geometry.</p></aside></div>
+      </div></section>
+      <section id="reticula" class="case-chapter"><div class="case-wrap">
+        <div class="case-heading"><span>05</span><h2>From lighting to halftone</h2></div>
+        <div class="case-split"><div class="case-copy"><p>The surface is first drawn in grayscale. <code>getImageData(145, 29, 360, 360)</code> reads the model region. Each opaque pixel provides <code>q = I/255</code>; its alpha channel is preserved.</p><div class="equation"><p>row = floor(y / 5)</p><p>dx = ((x + (row mod 2) × 2.5) mod 5) − 2.5</p><p>dy = (y mod 5) − 2.5</p><p>bright dot ⇔ dx² + dy² &lt; 12.4q</p></div><p>The grid uses five-pixel cells, alternating horizontal offset by half a cell. Dot radius grows as √q: before clipping and overlap, its area grows proportionally to intensity. Discrete sampling and cell clipping make that relationship approximate.</p><p>The algorithm uses each pixel's intensity, without averaging the cell. Dots follow the image grid; they do not stay attached to the surface during rotation. <code>putImageData</code> writes the resulting colors back.</p></div><aside class="case-note"><h3>Three ink levels</h3><p>Dot: (255, 38, 131). Above q &gt; 0.84, the dot becomes (255, 102, 165). Ink background: (37 + round(36q), 9, 28).</p><p>Around the model, a fixed layer stores arcs, registration marks, ink tests, and signals. After composition, five strips of the image itself are copied with horizontal offsets of −13, +12, −8, +14, and −9 pixels.</p><p>The strips and two colored lines simulate print misregistration. They are fixed and deliberate, not update or animation errors.</p></aside></div>
+        <figure class="case-diagram"><picture><source media="(max-width: 600px)" srcset="../../../lab/toroidal-knot/halftone-mobile.svg#en" width="320" height="1050" /><img src="../../../lab/toroidal-knot/halftone.svg#en" width="1000" height="370" loading="lazy" alt="Comparison at intensities 0.15, 0.50, and 0.90: input grayscale, staggered-dot mask, and magenta-palette output. Dots cover more area as intensity increases." /></picture><figcaption>The same per-pixel test at three constant intensities. The actual surface varies within and between faces; this diagram isolates the halftone effect.</figcaption></figure>
+      </div></section>
+    </div>
+    <section id="arquitetura" class="case-chapter case-dark"><div class="case-wrap">
+      <div class="case-heading"><span>06</span><h2>Architecture and performance</h2></div>
+      <div class="case-split"><div class="case-copy"><p>Geometry is created once: 96 × 18 vertices and the same number of faces. The fixed graphics layer is also drawn once. During interaction, only the model is redrawn and composited with that layer on the 620 × 430 canvas.</p><p>Nearby events share one pending <code>requestAnimationFrame</code> . Without input, there is no continuous loop or redraw. The workbench rebuilds geometry only when tessellation changes.</p><p>For V vertices, F faces, and A pixels: O(V) transformation, O(F log F) sorting, construction/rasterization of F polygons, and O(A) halftone processing. Rasterization also depends on covered area. Here A = 129,600; each read contains 518,400 RGBA bytes.</p><p>Each draw creates point arrays, sorting objects, temporary per-face vectors, colors, and a readback buffer. Persistent buffers, typed arrays, and precomputation are possibilities, not guaranteed benefits. Trials and decisions remain in versioned evidence.</p></div><aside class="case-note"><h3>Measure what is running</h3><p><code>performance.now()</code>, warmup, fixed orientations, and P50/P95/P99 percentiles separate transformation, sorting, paths, rasterization calls, readback, halftone, writeback, and composition.</p><p>The timing of <code>draw</code> measures the synchronous function, not the frame reaching the display. Pixel readback may wait for earlier work; Canvas calls may only submit internal work.</p><p>JavaScript mathematics runs on the CPU. Canvas 2D implementation and acceleration depend on the browser. No measurement here is converted into actual FPS.</p></aside></div>
+      <div class="case-diagram case-pipeline"><ol><li><b>Prepare once</b>Geometry + fixed graphics layer</li><li><b>Update on input</b>requestAnimationFrame → model</li><li><b>Compose</b>Background + model + misregistration</li></ol></div>
+      <p class="case-ref">Code and evidence: <a href="https://github.com/Caayu/portfolio/blob/feat/portfolio-v2/malha-core.js">shared renderer</a> · <a href="../../../docs/evidence/etapa-09/MATHEMATICS.md">mathematics and tests</a> · <a href="../../../docs/evidence/etapa-09/PERFORMANCE.md">protocol and measurements</a> · <a href="../../../docs/evidence/etapa-09/RENDERER_ARCHITECTURE.md">architecture and limitations</a></p>
+    </div></section>
+  </main>
+  <footer class="case-footer case-wrap"><p>Caayu / Independent computer graphics investigation</p><a href="../../#nome">Back to portfolio ↗</a></footer>
+</body>
+</html>

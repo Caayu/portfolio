@@ -1,12 +1,7 @@
 import {createRenderer, bindInteraction, centerline, project, crossProduct, normalize, tau} from '../../malha-core.js';
+import {copy, locale} from '../../i18n.js';
 const canvas = document.querySelector('#lab-canvas');
-const stages = {
-  curve: 'Curva central — segmentos ligam amostras de C(t); ainda não há superfície.',
-  sections: 'Seções circulares — doze anéis selecionados mostram o plano transversal à curva.',
-  wire: 'Malha — quadriláteros conectam seções vizinhas, com preenchimento opaco para ocultar o verso.',
-  lit: 'Superfície iluminada — a normal de cada face controla sua intensidade de cinza.',
-  print: 'Retícula — a intensidade da superfície controla a área dos pontos magenta.'
-};
+const stages = copy;
 let normals = false;
 function construction({surface, mode, vertices, sections, sides, view}) {
   if (mode !== 'curve' && mode !== 'sections') return false;
@@ -58,8 +53,8 @@ if(renderer) {
     const n=Number(sections.value),m=Number(sides.value);
     document.querySelector('#sections-value').value=n;
     document.querySelector('#sides-value').value=m;
-    const count=new Intl.NumberFormat('pt-BR').format(n*m);
-    document.querySelector('#mesh-count').textContent=`${count} vértices / ${count} faces`;
+    const count=new Intl.NumberFormat(locale).format(n*m);
+    document.querySelector('#mesh-count').textContent=`${count} ${copy.vertices} / ${count} ${copy.faces}`;
     renderer.tessellate(n,m);
   }
   sections.addEventListener('input',tessellate);sides.addEventListener('input',tessellate);

@@ -1,0 +1,362 @@
+{
+  "date": "2026-12-08T03:48:00.030Z",
+  "browser": "158.0.8127.108",
+  "cases": [
+    {
+      "file": "lab/toroidal-knot/index.html",
+      "en": false,
+      "js": true,
+      "w": 1920,
+      "h": 1080,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "lab/toroidal-knot/index.html",
+      "en": false,
+      "js": true,
+      "w": 1440,
+      "h": 900,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "lab/toroidal-knot/index.html",
+      "en": false,
+      "js": true,
+      "w": 768,
+      "h": 1024,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "lab/toroidal-knot/index.html",
+      "en": false,
+      "js": true,
+      "w": 390,
+      "h": 844,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "lab/toroidal-knot/index.html",
+      "en": false,
+      "js": true,
+      "w": 320,
+      "h": 568,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "lab/toroidal-knot/index.html",
+      "en": false,
+      "js": false,
+      "w": 1920,
+      "h": 1080,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "lab/toroidal-knot/index.html",
+      "en": false,
+      "js": false,
+      "w": 1440,
+      "h": 900,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "lab/toroidal-knot/index.html",
+      "en": false,
+      "js": false,
+      "w": 768,
+      "h": 1024,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "lab/toroidal-knot/index.html",
+      "en": false,
+      "js": false,
+      "w": 390,
+      "h": 844,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "lab/toroidal-knot/index.html",
+      "en": false,
+      "js": false,
+      "w": 320,
+      "h": 568,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "lab/toroidal-knot/index.html",
+      "en": true,
+      "js": true,
+      "w": 1920,
+      "h": 1080,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "lab/toroidal-knot/index.html",
+      "en": true,
+      "js": true,
+      "w": 1440,
+      "h": 900,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "lab/toroidal-knot/index.html",
+      "en": true,
+      "js": true,
+      "w": 768,
+      "h": 1024,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "lab/toroidal-knot/index.html",
+      "en": true,
+      "js": true,
+      "w": 390,
+      "h": 844,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "lab/toroidal-knot/index.html",
+      "en": true,
+      "js": true,
+      "w": 320,
+      "h": 568,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "lab/toroidal-knot/index.html",
+      "en": true,
+      "js": false,
+      "w": 1920,
+      "h": 1080,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "lab/toroidal-knot/index.html",
+      "en": true,
+      "js": false,
+      "w": 1440,
+      "h": 900,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "lab/toroidal-knot/index.html",
+      "en": true,
+      "js": false,
+      "w": 768,
+      "h": 1024,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "lab/toroidal-knot/index.html",
+      "en": true,
+      "js": false,
+      "w": 390,
+      "h": 844,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "lab/toroidal-knot/index.html",
+      "en": true,
+      "js": false,
+      "w": 320,
+      "h": 568,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    }
+  ],
+  "links": [
+    {
+      "url": "http://localhost:5328/portfolio/lab/toroidal-knot/#conteudo",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/#nome",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/lab/toroidal-knot/index.html",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/lab/toroidal-knot/#forma",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/lab/toroidal-knot/#superficie",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/lab/toroidal-knot/#projecao",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/lab/toroidal-knot/#luz",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/lab/toroidal-knot/#reticula",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/lab/toroidal-knot/#arquitetura",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/lab/toroidal-knot/#bancada",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/docs/evidence/etapa-09/MATHEMATICS.md",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/docs/evidence/etapa-09/PERFORMANCE.md",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/docs/evidence/etapa-09/RENDERER_ARCHITECTURE.md",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/en/lab/toroidal-knot/#conteudo",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/en/lab/toroidal-knot/#forma",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/en/lab/toroidal-knot/#superficie",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/en/lab/toroidal-knot/#projecao",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/en/lab/toroidal-knot/#luz",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/en/lab/toroidal-knot/#reticula",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/en/lab/toroidal-knot/#arquitetura",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/en/lab/toroidal-knot/#bancada",
+      "status": 200
+    }
+  ],
+  "parity": [
+    {
+      "file": "lab/toroidal-knot/index.html",
+      "result": "PASS"
+    }
+  ]
+}

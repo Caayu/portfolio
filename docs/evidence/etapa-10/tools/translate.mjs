@@ -50,6 +50,7 @@ export async function translate(file) {
  }
  html=html.replace(/\b(href|src)="([^"]+)"/g,(a,k,v)=>`${k}="${relative(v,k)}"`);
  html=html.replace(/srcset="([^"]+)"/g,(a,v)=>`srcset="${v.split(',').map(x=>{const [p,...d]=x.trim().split(/\s+/);return [relative(p,'src'),...d].join(' ');}).join(', ')}"`);
+ if(file==='lab/toroidal-knot/index.html')html=html.replace(/((?:curve|tube|halftone)(?:-mobile)?\.svg)(?=["\s])/g,'$1#en');
  await fs.mkdir(path.dirname(`${root}/${dest}`),{recursive:true});await fs.writeFile(`${root}/${dest}`,html);
 }
 if(process.argv[2]==='extract')for(const file of pages){const entries=chunks(await fs.readFile(`${root}/${file}`,'utf8'));console.log('\nFILE '+file+' '+entries.length);entries.forEach((s,i)=>console.log(i+' '+s));}

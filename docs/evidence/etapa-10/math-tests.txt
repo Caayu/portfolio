@@ -1,0 +1,15 @@
+Executado em 2026-12-08: node --test github-pages/docs/evidence/etapa-09/tools/math.test.mjs
+Base das equações e tolerâncias: suíte existente da Etapa 09, sem alteração.
+
+PASS periodicidade e equação exata da curva
+PASS normalização e referencial auxiliar estável; erro da diferença finita
+PASS malha 96 × 18: contagens, índices, fechamento e orientação
+PASS malha 24 × 6: contagens, índices, fechamento e orientação
+PASS malha 24 × 30: contagens, índices, fechamento e orientação
+PASS malha 144 × 6: contagens, índices, fechamento e orientação
+PASS malha 144 × 30: contagens, índices, fechamento e orientação
+PASS rotações preservam comprimento; plano aplica somente escala residual conhecida
+PASS referencial periódico, inclusive na costura
+
+9 testes; 9 PASS; 0 FAIL; 0 skipped.
+Node v24.12.0 informou MODULE_TYPELESS_PACKAGE_JSON ao importar malha-core.js no teste Node, pois o site estático não tem package.json. Não é erro ou aviso no console do navegador. Sem dependência de runtime introduzida.
