@@ -1,0 +1,815 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#10110f" />
+    <meta
+      name="description"
+      content="Caio Henrique's portfolio. Senior Software Engineer with over eight years in web applications and financial systems, and independent work in computer graphics, engines, and games using C++ and Rust."
+    />
+    <meta
+      property="og:title"
+      content="Caio Henrique — Software Engineering"
+    />
+    <meta
+      property="og:description"
+      content="Over eight years building for the web, a game to explore in your browser, and a 3D engine in C++. Explore my work."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="https://caayu.github.io/portfolio/en/" />
+    <meta
+      property="og:image"
+      content="https://caayu.github.io/portfolio/en/assets/caayu-cartaz.jpg"
+    />
+    <meta
+      property="og:image:alt"
+      content="Caio Henrique, software engineer. A black, lime, and magenta poster featuring a halftone torus knot."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://caayu.github.io/portfolio/en/" />
+    <title>Caio Henrique — Software Engineering</title>
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../style.css?v=estudo-05" />
+    <script type="module" src="../app.js?v=projetos-03"></script>
+    <script type="module" src="../malha.js"></script>
+  
+    <link rel="alternate" hreflang="pt-BR" href="https://caayu.github.io/portfolio/" />
+    <link rel="alternate" hreflang="en-US" href="https://caayu.github.io/portfolio/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://caayu.github.io/portfolio/" />
+    <script src="../language.js" defer></script>
+<meta property="og:locale:alternate" content="pt_BR" />
+</head>
+  <body>
+    <svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="brand-mark" viewBox="0 0 44 38">
+        <path
+          fill="currentColor"
+          d="M12 3h28l-6 8H17l-6 8 4 8h13l-6 8H9L1 19z"
+        />
+        <path fill="#ff338e" d="m27 14 13 0-6 8H21z" />
+      </symbol>
+      <symbol id="mail" viewBox="0 0 24 24">
+        <rect x="3" y="5" width="18" height="14" rx="2" />
+        <path d="m4 7 8 6 8-6" />
+      </symbol>
+      <symbol id="grid" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="7" height="7" rx="1" />
+        <rect x="14" y="3" width="7" height="7" rx="1" />
+        <rect x="3" y="14" width="7" height="7" rx="1" />
+        <rect x="14" y="14" width="7" height="7" rx="1" />
+      </symbol>
+      <symbol id="git" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          stroke="none"
+          d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.53v-2.07c-3.09.67-3.74-1.31-3.74-1.31-.5-1.29-1.23-1.63-1.23-1.63-1.01-.69.08-.68.08-.68 1.12.08 1.7 1.14 1.7 1.14 1 1.7 2.61 1.21 3.24.93.1-.72.39-1.21.71-1.49-2.47-.28-5.07-1.23-5.07-5.49 0-1.21.43-2.2 1.15-2.98-.12-.28-.5-1.41.11-2.93 0 0 .94-.3 3.06 1.14a10.62 10.62 0 0 1 5.57 0c2.12-1.44 3.05-1.14 3.05-1.14.61 1.52.23 2.65.12 2.93.71.78 1.14 1.77 1.14 2.98 0 4.27-2.6 5.2-5.08 5.48.4.35.75 1.02.75 2.06V22c0 .29.2.64.77.53A11.1 11.1 0 0 0 12 .9Z"
+        />
+      </symbol>
+      <symbol id="close" viewBox="0 0 24 24">
+        <path d="m6 6 12 12M18 6 6 18" />
+      </symbol>
+      <symbol id="menu" viewBox="0 0 24 24">
+        <path d="M2 6h20M2 12h20M2 18h20" />
+      </symbol>
+      <symbol id="play" viewBox="0 0 24 24">
+        <path d="m7 4 13 8-13 8Z" />
+      </symbol>
+      <symbol id="code" viewBox="0 0 24 24">
+        <path d="m7 7-5 5 5 5m10-10 5 5-5 5m-4-14-4 18" />
+      </symbol>
+      <symbol id="cube" viewBox="0 0 24 24">
+        <path d="m12 2 9 5v10l-9 5-9-5V7Zm0 10 9-5m-9 5L3 7m9 5v10" />
+      </symbol>
+      <symbol id="terminal" viewBox="0 0 24 24">
+        <rect x="2" y="4" width="20" height="16" rx="2" />
+        <path d="m6 9 3 3-3 3m6 0h5" />
+      </symbol>
+      <symbol id="copy" viewBox="0 0 24 24">
+        <rect x="8" y="8" width="13" height="13" rx="2" />
+        <path d="M16 8V3H3v13h5" />
+      </symbol>
+      <symbol id="arrow" viewBox="0 0 24 24">
+        <path d="M7 17 17 7M8.5 7H17v8.5" />
+      </symbol>
+    </svg>
+    <a class="skip" href="#conteudo">Skip to content</a>
+    <header class="topbar" id="inicio">
+      <div class="wrap nav-layout">
+        <a class="brand" href="#inicio" aria-label="Caayu, home"
+          ><svg aria-hidden="true"><use href="#brand-mark" /></svg>Caayu</a
+        >
+        <nav class="language-switch" aria-label="Language"><a href="../index.html" lang="pt-BR" hreflang="pt-BR" aria-label="Português">PT</a><span aria-hidden="true">/</span><a href="index.html" lang="en-US" hreflang="en-US" aria-current="page" aria-label="English (current language)">EN</a></nav>
+        <nav id="site-nav" aria-label="Main">
+          <a href="#projetos">Projects</a><a href="#experiencia">Experience</a
+          ><a href="#tecnologias">Technologies</a>
+        </nav>
+        <a class="btn dark nav-contact" href="#contato"
+          ><svg class="icon"><use href="#mail" /></svg>Contact</a
+        >
+        <button
+          type="button"
+          class="nav-toggle icon-btn"
+          aria-label="Open navigation"
+          aria-controls="site-nav"
+          aria-expanded="false"
+        >
+          <svg class="icon"><use href="#menu" /></svg>
+        </button>
+      </div>
+    </header>
+    <main id="conteudo">
+      <section class="hero" aria-labelledby="nome">
+        <div class="wrap hero-inner">
+          <div class="intro">
+            <p class="availability">
+              <i aria-hidden="true"></i>Open to opportunities
+            </p>
+            <h1 id="nome" aria-label="Caio Henrique">
+              Caio<br /><span>Henrique</span><i aria-hidden="true">.</i>
+            </h1>
+            <p class="role">Senior Software Engineer</p>
+            <p class="signature">
+              <span>From interface to hardware<i aria-hidden="true">.</i></span>
+            </p>
+            <div class="summary">
+              <p>
+                For over eight years, I have built web applications and financial systems across frontend and backend: architecture, APIs, banking integrations, Pix, multi-tenant systems, and security.
+              </p>
+              <p>
+                In my independent projects, I work closer to the machine: computer graphics, engines, games, and high-performance code in C++ and Rust.
+              </p>
+            </div>
+            <div class="actions">
+              <a class="btn primary" href="#projetos"
+                ><svg class="icon"><use href="#grid" /></svg>View projects</a
+              ><a class="btn secondary" href="https://github.com/Caayu"
+                ><svg class="icon"><use href="#git" /></svg>GitHub</a
+              ><a class="text-link" href="#contato"
+                ><svg class="icon"><use href="#mail" /></svg>Contact</a
+              >
+            </div>
+          </div>
+          <figure class="mesh-study">
+            <div class="mesh-stage">
+              <img
+                class="mesh-still"
+                src="../assets/no-toroidal.png"
+                width="620"
+                height="430"
+                alt="A magenta halftone torus knot surrounded by segmented lime rings."
+              />
+              <canvas
+                id="mesh-canvas"
+                width="620"
+                height="430"
+                tabindex="0"
+                hidden
+                aria-label="3D torus knot"
+                aria-describedby="mesh-help"
+              ></canvas>
+            </div>
+            <figcaption>
+              <div class="mesh-label">
+                <span class="registration-mark" aria-hidden="true"></span
+                ><span
+                  >Torus knot <b>2:3</b
+                  ><small class="mesh-hint" hidden
+                    >Drag to rotate</small
+                  ></span
+                >
+              </div>
+              <div
+                class="mesh-modes"
+                role="group"
+                aria-label="Geometry view"
+                hidden
+              >
+                <button type="button" data-mode="print" aria-pressed="true">
+                  Halftone</button
+                ><button type="button" data-mode="wire" aria-pressed="false">
+                  Wireframe
+                </button>
+              </div>
+            </figcaption>
+            <div class="mesh-details">
+              <a href="lab/toroidal-knot/">How it works <span aria-hidden="true">↗</span></a>
+              <button type="button" data-mesh-reset hidden>Reset orientation</button>
+            </div>
+            <p id="mesh-help" class="sr-only">
+              Drag the figure or use the arrow keys to rotate it. Press Home to restore the initial orientation.
+            </p>
+          </figure>
+        </div>
+      </section>
+      <section
+        class="work section-space"
+        id="projetos"
+        aria-labelledby="titulo-projetos"
+      >
+        <div class="wrap">
+          <header class="work-head">
+            <div>
+              <p class="eyebrow">Open source</p>
+              <h2 id="titulo-projetos">Selected projects<span>.</span></h2>
+              <p class="work-standfirst">
+                Five independent projects, from a Direct3D 12 engine to a design system. Each has a public repository.
+              </p>
+            </div>
+            <nav class="work-index" aria-label="Project index">
+              <ol>
+                <li>
+                  <a href="#agi-engine"
+                    ><span class="n">01</span><span class="t">AGI Engine</span
+                    ><i aria-hidden="true"></i
+                    ><span class="k">3D engine</span></a
+                  >
+                </li>
+                <li>
+                  <a href="#fazendinha"
+                    ><span class="n">02</span
+                    ><span class="t">Fazendinha Vale Verde</span
+                    ><i aria-hidden="true"></i
+                    ><span class="k">Browser game</span></a
+                  >
+                </li>
+                <li>
+                  <a href="#cerne"
+                    ><span class="n">03</span><span class="t">Cerne</span
+                    ><i aria-hidden="true"></i
+                    ><span class="k">Learning platform</span></a
+                  >
+                </li>
+                <li>
+                  <a href="#material-studio"
+                    ><span class="n">04</span
+                    ><span class="t">AGI Material Studio</span
+                    ><i aria-hidden="true"></i
+                    ><span class="k">Graphics tool</span></a
+                  >
+                </li>
+                <li>
+                  <a href="#vendaguard"
+                    ><span class="n">05</span><span class="t">VendaGuard</span
+                    ><i aria-hidden="true"></i
+                    ><span class="k">Design system</span></a
+                  >
+                </li>
+              </ol>
+            </nav>
+          </header>
+
+          <article
+            class="plate plate-lead"
+            id="agi-engine"
+            aria-labelledby="titulo-agi-engine"
+          >
+            <p class="plate-mark">
+              <b>01</b><span>3D engine</span><i aria-hidden="true"></i
+              ><span class="registration-mark" aria-hidden="true"></span>
+            </p>
+            <h3 class="lead-title" id="titulo-agi-engine">AGI <span>Engine</span></h3>
+            <div class="lead-body">
+              <figure class="shot">
+                <div class="frame frame-lime">
+                  <img
+                    src="../assets/engine.webp"
+                    width="950"
+                    height="534"
+                    loading="lazy"
+                    decoding="async"
+                    alt="A scene rendered in AGI Engine, with a windmill, trees, and mountains."
+                  />
+                </div>
+                <figcaption>
+                  Fig. 01 — An engine-rendered scene: windmill, trees, and mountains.
+                </figcaption>
+              </figure>
+              <div class="lead-text">
+                <div>
+                  <p class="lede">
+                    An independent 3D engine in C++20 and Direct3D 12, with a custom renderer and rigid-body physics.
+                  </p>
+                  <p class="plate-copy">
+                    Modular and built for Windows. To investigate the cost of each frame, it records CPU and GPU timings and tracks video memory usage.
+                  </p>
+                </div>
+                <div>
+                  <dl class="ficha">
+                    <div>
+                      <dt>Language</dt>
+                      <dd>C++20</dd>
+                    </div>
+                    <div>
+                      <dt>Graphics API</dt>
+                      <dd>Direct3D 12</dd>
+                    </div>
+                    <div>
+                      <dt>Platform</dt>
+                      <dd>Windows</dd>
+                    </div>
+                    <div>
+                      <dt>Systems</dt>
+                      <dd>Rendering and rigid-body physics</dd>
+                    </div>
+                  </dl>
+                  <a class="repo-link case-link" href="projects/agi-engine/">
+                    <span aria-hidden="true">↗</span>
+                    <span><b>Technical case study</b><small>Architecture, physics, and performance</small></span>
+                    <span aria-hidden="true">→</span>
+                  </a>
+                  <a
+                    class="repo-link solid"
+                    href="https://github.com/Caayu/agi-engine"
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#git" /></svg
+                    ><span
+                      ><b>Code on GitHub</b
+                      ><small>Caayu/agi-engine</small></span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#arrow" /></svg
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="plate plate-farm"
+            id="fazendinha"
+            aria-labelledby="titulo-fazendinha"
+          >
+            <div class="farm-grid">
+              <p class="plate-mark">
+                <b>02</b><span>Browser game</span><i aria-hidden="true"></i
+                ><span class="registration-mark" aria-hidden="true"></span>
+              </p>
+              <h3 class="farm-title" id="titulo-fazendinha">Fazendinha <span>Vale Verde</span></h3>
+              <figure class="shot shot-farm">
+                <div class="frame frame-yellow">
+                  <img
+                    src="../assets/fazendinha.png"
+                    width="480"
+                    height="270"
+                    loading="lazy"
+                    decoding="async"
+                    alt="The playable farm map with a house, garden plot, and pixel-art character."
+                  />
+                </div>
+                <figcaption>
+                  Fig. 02 — In-game screenshot: the house, garden plot, and character.
+                </figcaption>
+              </figure>
+              <div class="farm-text">
+                <div>
+                  <p class="lede">
+                    A pixel-art farming RPG written in Rust and playable in the browser through WebAssembly.
+                  </p>
+                  <a class="play-link" href="https://caayu.github.io/fazendinha/"
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#play" /></svg
+                    >Play in browser</a
+                  >
+                </div>
+                <div>
+                  <p class="plate-copy">
+                    Farming, mining, and relationships with the villagers. Progress is saved on your device: explore the mine, learn recipes, and return to your farm in another session.
+                  </p>
+                  <ul class="stack" aria-label="Technologies">
+                    <li>Rust</li>
+                    <li>WebAssembly</li>
+                  </ul>
+                  <a class="repo-link case-link" href="projects/vale-verde/">
+                    <span><b>Inside Vale Verde</b><small>Gameplay, art, and engineering · case study</small></span>
+                    <svg class="icon" aria-hidden="true"><use href="#arrow" /></svg>
+                  </a>
+                  <a
+                    class="repo-link"
+                    href="https://github.com/Caayu/fazendinha"
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#git" /></svg
+                    ><span
+                      ><b>Code on GitHub</b
+                      ><small>Caayu/fazendinha</small></span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#arrow" /></svg
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="plate plate-cerne"
+            id="cerne"
+            aria-labelledby="titulo-cerne"
+          >
+            <p class="plate-mark">
+              <b>03</b><span>Learning platform</span><i aria-hidden="true"></i
+              ><span class="registration-mark" aria-hidden="true"></span>
+            </p>
+            <div class="cerne-grid">
+              <div class="cerne-head">
+                <h3 class="cerne-title" id="titulo-cerne">Cerne</h3>
+                <div>
+                  <p class="lede">
+                    A locally run platform for studying and experimenting with C++ and game engineering.
+                  </p>
+                  <p class="plate-copy">
+                    The labs ask for a hypothesis before each experiment: change parameters and observe the result. With the optional local service, you can debug C++ programs with GDB and compare measurements with the teaching models.
+                  </p>
+                </div>
+              </div>
+              <div class="method">
+                <p class="label">A lab's learning sequence</p>
+                <ol>
+                  <li>Predict</li>
+                  <li>Experiment and observe</li>
+                  <li>Explain</li>
+                  <li>Test in another setting</li>
+                </ol>
+              </div>
+              <figure class="shot shot-ui">
+                <div class="frame frame-crop">
+                  <img
+                    src="../assets/cerne.webp"
+                    width="950"
+                    height="660"
+                    loading="lazy"
+                    decoding="async"
+                    alt="A Cerne lab showing how rendering stages consume a frame's time budget."
+                  />
+                </div>
+                <figcaption>
+                  Fig. 03 — The “Frame budget: where the milliseconds go” lab. The displayed costs are hypothetical, calculated by the teaching model. Original screenshot in Portuguese.
+                  <a class="zoom" href="../assets/cerne.webp"
+                    >Open full-size Cerne screenshot</a
+                  >
+                </figcaption>
+              </figure>
+              <div class="cerne-aside" style="position: relative">
+                <a class="repo-link case-link" href="projects/cerne/">
+                  <span><b>Inside Cerne</b><small>Learning, C++, and investigation · case study</small></span>
+                  <svg class="icon" aria-hidden="true"><use href="#arrow" /></svg>
+                </a>
+                <ul class="stack" aria-label="Technologies">
+                  <li>React</li>
+                  <li>TypeScript</li>
+                  <li>C++</li>
+                </ul>
+                <a class="repo-link" href="https://github.com/Caayu/cerne-dev"
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#git" /></svg
+                  ><span
+                    ><b>Code on GitHub</b><small>Caayu/cerne-dev</small></span
+                  ><svg class="icon" aria-hidden="true">
+                    <use href="#arrow" /></svg
+                ></a>
+              </div>
+            </div>
+          </article>
+
+          <div class="plate-pair">
+            <article
+              class="plate plate-material"
+              id="material-studio"
+              aria-labelledby="titulo-material-studio"
+            >
+              <p class="plate-mark">
+                <b>04</b><span>Experimental graphics tool</span
+                ><i aria-hidden="true"></i
+                ><span class="registration-mark" aria-hidden="true"></span>
+              </p>
+              <figure class="shot shot-ui">
+                <div class="frame">
+                  <img
+                    src="../assets/material.webp"
+                    width="950"
+                    height="607"
+                    loading="lazy"
+                    decoding="async"
+                    alt="The AGI Material Studio interface with a material preview and map inspection."
+                  />
+                </div>
+                <figcaption>
+                  Fig. 04 — A 3D preview of a metallic material and its viewing controls.
+                  <a class="zoom" href="../assets/material.webp"
+                    >Open full-size Material Studio screenshot</a
+                  >
+                </figcaption>
+              </figure>
+              <div class="material-body">
+                <h3 class="material-title" id="titulo-material-studio">AGI Material Studio</h3>
+                <div>
+                  <p class="lede">
+                    A material authoring prototype: procedural generation processed in Rust, with a 3D preview.
+                  </p>
+                  <p class="plate-copy">
+                    The React interface connects to a Three.js viewer and local Rust processing. The workflow generates a procedural material, lets you inspect color, height, and roughness maps, and exports the set as a package.
+                  </p>
+                  <ul class="stack" aria-label="Technologies">
+                    <li>Rust</li>
+                    <li>Tauri</li>
+                    <li>Three.js</li>
+                  </ul>
+                  <a
+                    class="repo-link"
+                    href="https://github.com/Caayu/agi-material-studio"
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#git" /></svg
+                    ><span
+                      ><b>Code on GitHub</b
+                      ><small>Caayu/agi-material-studio</small></span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#arrow" /></svg
+                  ></a>
+                  <a class="repo-link case-link" href="projects/material-studio/"><span><b>Case study</b><small>PBR pipeline, mathematics, and limitations ↗</small></span></a>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="plate plate-ink"
+              id="vendaguard"
+              aria-labelledby="titulo-vendaguard"
+            >
+              <p class="plate-mark">
+                <b>05</b><span>Design system</span><i aria-hidden="true"></i
+                ><span class="registration-mark" aria-hidden="true"></span>
+              </p>
+              <div class="ink-body">
+                <figure class="shot shot-ds">
+                  <div class="frame">
+                    <p class="brand-strip">
+                      <img
+                        src="../assets/vendaguard.svg"
+                        width="370"
+                        height="48"
+                        loading="lazy"
+                        decoding="async"
+                        alt="VendaGuard logo"
+                      />
+                      <span>Component gallery</span>
+                    </p>
+                    <img
+                      src="../assets/vendaguard-acoes.webp"
+                      width="496"
+                      height="364"
+                      loading="lazy"
+                      decoding="async"
+                      alt="VendaGuard's component gallery: primary, secondary, subtle, and destructive button variants, including disabled and loading states."
+                    />
+                  </div>
+                  <figcaption>
+                    Fig. 05 — Component gallery detail: button variants and states. Labels are design system examples, not operational features. Original screenshot in Portuguese.
+                    <a class="zoom" href="../assets/vendaguard-componentes.jpg"
+                      >Open full VendaGuard screenshot</a
+                    >
+                  </figcaption>
+                </figure>
+                <div>
+                  <h3 class="ink-title" id="titulo-vendaguard">VendaGuard</h3>
+                  <p class="lede">
+                    The visual identity and design system for an online store monitoring platform.
+                  </p>
+                  <p class="plate-copy">
+                    <b class="label">Current state</b> The visual foundation: brand, typography, and component gallery. Monitoring screens have not yet been implemented.
+                  </p>
+                  <ul class="stack" aria-label="Technologies">
+                    <li>Next.js</li>
+                    <li>TypeScript</li>
+                    <li>Tailwind CSS</li>
+                  </ul>
+                  <a
+                    class="repo-link"
+                    href="https://github.com/Caayu/venda-guard"
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#git" /></svg
+                    ><span
+                      ><b>Code on GitHub</b
+                      ><small>Caayu/venda-guard</small></span
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="#arrow" /></svg
+                  ></a>
+                  <a class="repo-link case-link" href="projects/vendaguard/" style="color: var(--black)"><span><b>Case study</b><small style="color: #34392b">Design system and frontend engineering ↗</small></span></a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section
+        class="experience section-space"
+        id="experiencia"
+        aria-labelledby="titulo-experiencia"
+      >
+        <div class="wrap career">
+          <header class="career-intro">
+            <div>
+              <p class="eyebrow">Professional experience / selected roles</p>
+              <h2 id="titulo-experiencia">Experience<span>.</span></h2>
+            </div>
+            <p>From data ingestion to remote-control navigation: engineering problems across services, interfaces, and platforms.</p>
+          </header>
+          <p class="career-scope">Selected experience · April 2019 to November 2026.</p>
+
+          <article class="career-platform career-data" aria-labelledby="cadmus-2026-title">
+            <div class="career-side">
+              <p class="career-axis">01 / Event-driven systems and data</p>
+              <h3 id="cadmus-2026-title">Cadmus Soluções em TI</h3>
+              <p class="career-role">Full-Stack Developer · Remote</p>
+              <p class="career-date"><time datetime="2026-05">May 2026</time> — <time datetime="2026-08">Aug 2026</time></p>
+            </div>
+            <div class="career-story">
+              <h4>From payload to data pipeline.</h4>
+              <p>Development of a data ingestion and processing platform using Java and Spring Boot: APIs to receive, validate, and process JSON payloads, including schema and data contract definition and management.</p>
+              <p>Asynchronous workflows with Kafka and the Outbox Pattern in an event-driven architecture. Transformation and mapping between JSON and Parquet in data processing and storage pipelines.</p>
+            </div>
+          </article>
+
+          <article class="career-lead" aria-labelledby="fiducia-title">
+            <div class="career-side">
+              <p class="career-axis">02 / Financial software engineering</p>
+              <h3 id="fiducia-title">Fidúcia SCM</h3>
+              <p class="career-role">Backend Developer | Core Banking Specialist</p>
+              <p class="career-date"><time datetime="2025-07">Jul 2025</time> — <time datetime="2026-01">Jan 2026</time></p>
+            </div>
+            <div class="career-story">
+              <h4>Connecting the bank, the services, and the app.</h4>
+              <p>Financial APIs and regulatory integrations with Central Bank of Brazil (BACEN) APIs. Multi-tenant and multi-subaccount systems using Clean Architecture, authentication, authorization, and granular permission controls, with attention to data security and LGPD requirements.</p>
+              <p>Bank reconciliation and asynchronous backend jobs; REST integration with Flutter mobile applications.</p>
+              <p class="career-tools">Node.js / NestJS · Prisma / MySQL · REST</p>
+            </div>
+          </article>
+
+          <div class="career-pair">
+            <article aria-labelledby="caixa-title">
+              <p class="career-axis">03 / Software architecture</p>
+              <h3 id="caixa-title">Caixa Vida e Previdência</h3>
+              <p class="career-role">Full-Stack Developer</p>
+              <p class="career-date"><time datetime="2024-09">Sep 2024</time> — <time datetime="2024-12">Dec 2024</time></p>
+              <h4>From the interface to application rules.</h4>
+              <p>Development of .NET APIs using Clean Architecture and React and TypeScript interfaces, integrating both layers in financial systems.</p>
+            </article>
+            <article aria-labelledby="rd-title">
+              <p class="career-axis">04 / Microservices and interfaces</p>
+              <h3 id="rd-title">RD</h3>
+              <p class="career-role">Front-End Developer</p>
+              <p class="career-date"><time datetime="2022-11">Nov 2022</time> — <time datetime="2024-06">Jun 2024</time></p>
+              <h4>Interfaces connected to microservices.</h4>
+              <p>Web applications and microservices for healthcare using React, Node.js, TypeScript, and NestJS. Implementation of GraphQL BFFs, Apollo Client integration, and internal design systems.</p>
+              <p>Unit and integration tests with Jest, Jasmine, Cypress, and Karma; CI/CD pipelines in GitLab.</p>
+            </article>
+          </div>
+
+          <article class="career-platform" aria-labelledby="accenture-title">
+            <div class="career-side">
+              <p class="career-axis">05 / Cross-platform engineering</p>
+              <h3 id="accenture-title">Accenture Brasil</h3>
+              <p class="career-role">Front-End Developer</p>
+              <p class="career-date"><time datetime="2021-04">Apr 2021</time> — <time datetime="2022-04">Apr 2022</time></p>
+            </div>
+            <div class="career-story">
+              <h4>Different screens, different ways to interact.</h4>
+              <p>Desktop applications with Electron and integration with native Windows capabilities. Smart TV interfaces adapted for remote-control navigation in streaming services.</p>
+              <p>Angular in banking applications, Vue in purchasing management solutions, and Liferay in corporate portals. API development with NestJS and Node.js, with tests and CI/CD.</p>
+              <p class="career-tools">Electron · Tizen / webOS / Android TV · Angular / React / Vue · NestJS / Node.js</p>
+            </div>
+          </article>
+
+          <div class="career-archive">
+            <header class="career-archive-head">
+              <h3>Other experience</h3>
+              <p>Reverse chronological order</p>
+            </header>
+            <ol class="career-history">
+              <li>
+                <p class="career-date"><time datetime="2026-04">Apr 2026</time> — <time datetime="2026-11">Nov 2026</time></p>
+                <div><h4>Nkey</h4><p class="career-role">Full-Stack Developer</p></div>
+                <p>Python development with RAG, lead prospecting, and chatbots, including WhatsApp integrations. Remote role.</p>
+              </li>
+              <li>
+                <p class="career-date"><time datetime="2022-04">Apr 2022</time> — <time datetime="2022-11">Nov 2022</time></p>
+                <div><h4>act digital</h4><p class="career-role">Front-End Developer</p></div>
+                <p>Healthcare forms using React Hook Form, data validation, and reusable React and Angular components. Backend integration and unit tests with Jest and React Testing Library.</p>
+              </li>
+              <li>
+                <p class="career-date"><time datetime="2020-10">Oct 2020</time> — <time datetime="2021-01">Jan 2021</time></p>
+                <div><h4>Entelgy</h4><p class="career-role">Front-End Developer</p></div>
+                <p>Content management with Liferay CMS; communication with BFFs through GraphQL and Apollo Client. Internal design systems, unit tests, and CI/CD with GitLab.</p>
+              </li>
+              <li>
+                <p class="career-date"><time datetime="2020-07">Jul 2020</time> — <time datetime="2020-09">Sep 2020</time></p>
+                <div><h4>IOUU</h4><p class="career-role">Back-End Developer</p></div>
+                <p>Web services in Go and Node.js and integration with web applications. Frontend and mobile development with React Native, including App Store and Play Store publishing.</p>
+              </li>
+              <li>
+                <p class="career-date"><time datetime="2019-12">Dec 2019</time> — <time datetime="2020-03">Mar 2020</time></p>
+                <div><h4>Cadmus Soluções em TI</h4><p class="career-role">Front-End Developer</p></div>
+                <p>Document management for banking: React components aligned with the client's design system, backend integration, and MongoDB persistence. CI/CD with Azure DevOps.</p>
+              </li>
+              <li>
+                <p class="career-date"><time datetime="2019-08">Aug 2019</time> — <time datetime="2019-11">Nov 2019</time></p>
+                <div><h4>Tegra</h4><p class="career-role">Front-End Developer</p></div>
+                <p>Dashboards and interactive data visualization, external API and web service integration. Serverless solutions on Azure, unit tests, and CI/CD.</p>
+              </li>
+              <li>
+                <p class="career-date"><time datetime="2019-04">Apr 2019</time> — <time datetime="2019-08">Aug 2019</time></p>
+                <div><h4>Bonsai UX</h4><p class="career-role">Front-End Developer</p></div>
+                <p>Web applications and landing pages, including sustainability-related projects. CSS animations and interactions using React, Angular, JavaScript, HTML, and CSS.</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+      <section
+        class="wrap section-space tech"
+        id="tecnologias"
+        aria-labelledby="titulo-tech"
+      >
+        <h2 id="titulo-tech">Technologies<span>.</span></h2>
+        <div class="tech-grid">
+          <article>
+            <h3>Web interfaces</h3>
+            <p>Components, state, and server-side rendering.</p>
+            <ul>
+              <li>TypeScript</li>
+              <li>JavaScript</li>
+              <li>React</li>
+              <li>Next.js</li>
+              <li>Angular</li>
+              <li>CSS</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Services and APIs</h3>
+            <p>APIs, contracts, and system integration.</p>
+            <ul>
+              <li>Node.js</li>
+              <li>NestJS</li>
+              <li>.NET</li>
+              <li>GraphQL</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Events and data</h3>
+            <p>Ingestion, processing, and asynchronous workflows.</p>
+            <ul>
+              <li>Java</li>
+              <li>Spring Boot</li>
+              <li>Kafka</li>
+              <li>Event-driven architecture</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Games and graphics</h3>
+            <p>From native code to running in the browser.</p>
+            <ul>
+              <li>C++20</li>
+              <li>Rust</li>
+              <li>WebAssembly</li>
+              <li>Direct3D 12</li>
+              <li>Godot</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+      <section id="contato" class="contact section-space">
+        <div class="wrap contact-layout">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2>Let's talk<span>?</span></h2>
+          </div>
+          <div class="contact-info">
+            <p>
+              I'm open to software engineering opportunities. If my work fits your team, get in touch.
+            </p>
+            <div class="email-line">
+              <a href="mailto:henrycay@outlook.com">henrycay@outlook.com</a
+              ><button
+                type="button"
+                id="copy-email"
+                class="icon-btn"
+                aria-label="Copy email address"
+              >
+                <svg class="icon"><use href="#copy" /></svg>
+              </button>
+            </div>
+            <small role="status" id="copy-status"></small>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap footer-inner">
+        <a href="#inicio" class="brand" aria-label="Caayu, back to top"
+          ><svg aria-hidden="true"><use href="#brand-mark" /></svg>Caayu</a
+        ><span>Caio Henrique · Brazil</span
+        ><a href="https://github.com/Caayu" class="footer-git"
+          ><svg class="icon"><use href="#git" /></svg>GitHub</a
+        >
+      </div>
+    </footer>
+  </body>
+</html>

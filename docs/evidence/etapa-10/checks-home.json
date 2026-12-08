@@ -1,0 +1,402 @@
+{
+  "date": "2026-12-08T03:33:19.059Z",
+  "browser": "158.0.8127.108",
+  "cases": [
+    {
+      "file": "index.html",
+      "en": false,
+      "js": true,
+      "w": 1920,
+      "h": 1080,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "index.html",
+      "en": false,
+      "js": true,
+      "w": 1440,
+      "h": 900,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "index.html",
+      "en": false,
+      "js": true,
+      "w": 768,
+      "h": 1024,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "index.html",
+      "en": false,
+      "js": true,
+      "w": 390,
+      "h": 844,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "index.html",
+      "en": false,
+      "js": true,
+      "w": 320,
+      "h": 568,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "index.html",
+      "en": false,
+      "js": false,
+      "w": 1920,
+      "h": 1080,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "index.html",
+      "en": false,
+      "js": false,
+      "w": 1440,
+      "h": 900,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "index.html",
+      "en": false,
+      "js": false,
+      "w": 768,
+      "h": 1024,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "index.html",
+      "en": false,
+      "js": false,
+      "w": 390,
+      "h": 844,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "index.html",
+      "en": false,
+      "js": false,
+      "w": 320,
+      "h": 568,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "index.html",
+      "en": true,
+      "js": true,
+      "w": 1920,
+      "h": 1080,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "index.html",
+      "en": true,
+      "js": true,
+      "w": 1440,
+      "h": 900,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "index.html",
+      "en": true,
+      "js": true,
+      "w": 768,
+      "h": 1024,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "index.html",
+      "en": true,
+      "js": true,
+      "w": 390,
+      "h": 844,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "index.html",
+      "en": true,
+      "js": true,
+      "w": 320,
+      "h": 568,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "index.html",
+      "en": true,
+      "js": false,
+      "w": 1920,
+      "h": 1080,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "index.html",
+      "en": true,
+      "js": false,
+      "w": 1440,
+      "h": 900,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "index.html",
+      "en": true,
+      "js": false,
+      "w": 768,
+      "h": 1024,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "index.html",
+      "en": true,
+      "js": false,
+      "w": 390,
+      "h": 844,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    },
+    {
+      "file": "index.html",
+      "en": true,
+      "js": false,
+      "w": 320,
+      "h": 568,
+      "overflow": false,
+      "errors": [],
+      "images": "PASS",
+      "anchors": "PASS",
+      "metadata": "PASS",
+      "keyboard": "PASS"
+    }
+  ],
+  "links": [
+    {
+      "url": "http://localhost:5328/portfolio/#conteudo",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/#inicio",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/index.html",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/#projetos",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/#experiencia",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/#tecnologias",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/#contato",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/lab/toroidal-knot/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/#agi-engine",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/#fazendinha",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/#cerne",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/#material-studio",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/#vendaguard",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/projects/agi-engine/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/projects/vale-verde/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/assets/cerne.webp",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/projects/cerne/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/assets/material.webp",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/projects/material-studio/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/assets/vendaguard-componentes.jpg",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/projects/vendaguard/",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/en/#conteudo",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/en/#inicio",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/en/#projetos",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/en/#experiencia",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/en/#tecnologias",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/en/#contato",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/en/#agi-engine",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/en/#fazendinha",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/en/#cerne",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/en/#material-studio",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:5328/portfolio/en/#vendaguard",
+      "status": 200
+    }
+  ],
+  "parity": [
+    {
+      "file": "index.html",
+      "result": "PASS"
+    }
+  ]
+}

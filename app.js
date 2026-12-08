@@ -1,5 +1,6 @@
 // Os projetos são HTML estático em index.html; este arquivo só cuida do
 // menu móvel e da cópia do e-mail.
+import {copy} from './i18n.js';
 const icon = (name) =>
   `<svg class="icon" aria-hidden="true"><use href="#${name}"></use></svg>`;
 
@@ -10,7 +11,7 @@ function toggleMenu(open) {
   menuButton.setAttribute("aria-expanded", String(open));
   menuButton.setAttribute(
     "aria-label",
-    open ? "Fechar navegação" : "Abrir navegação",
+    open ? copy.close : copy.open,
   );
   menuButton.innerHTML = icon(open ? "close" : "menu");
 }
@@ -37,13 +38,13 @@ document.querySelector("#copy-email").addEventListener("click", async () => {
   const status = document.querySelector("#copy-status");
   try {
     await navigator.clipboard.writeText(address.textContent);
-    status.textContent = "E-mail copiado.";
+    status.textContent = copy.copied;
   } catch {
     const selection = getSelection();
     const range = document.createRange();
     range.selectNodeContents(address);
     selection.removeAllRanges();
     selection.addRange(range);
-    status.textContent = "Endereço selecionado para copiar.";
+    status.textContent = copy.selected;
   }
 });

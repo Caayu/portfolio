@@ -172,17 +172,17 @@ img {
   height: 2rem;
   color: var(--lime);
 }
-.nav-layout nav {
+.nav-layout #site-nav {
   margin-left: auto;
   display: flex;
   gap: 2rem;
   align-items: center;
 }
-.nav-layout nav a {
+.nav-layout #site-nav a {
   font-weight: 550;
   font-size: 0.97rem;
 }
-.nav-layout nav a:hover,
+.nav-layout #site-nav a:hover,
 .footer-git:hover {
   color: var(--lime);
   text-decoration: underline;
@@ -1536,7 +1536,7 @@ h3 {
     width: 2.45rem;
     height: 2.45rem;
   }
-  .nav-layout nav {
+  .nav-layout #site-nav {
     display: none;
     position: absolute;
     inset: 100% 0 auto;
@@ -1544,11 +1544,11 @@ h3 {
     border-bottom: 1px solid var(--line);
     padding: 0.4rem 5.5%;
   }
-  .nav-layout nav.is-open {
+  .nav-layout #site-nav.is-open {
     display: grid;
     gap: 0;
   }
-  .nav-layout nav a {
+  .nav-layout #site-nav a {
     padding: 0.7rem 0;
   }
   .hero-inner {
@@ -1692,3 +1692,12 @@ h3 {
 .mesh-details a { text-decoration: underline; text-underline-offset: .2em; }
 .mesh-details button { background: none; border: 0; font: inherit; }
 .mesh-details a:hover, .mesh-details button:hover { color: var(--lime); }
+/* Locale navigation shares the existing type, colors and focus treatment. */
+.language-switch { display: inline-flex; align-items: center; gap: .4rem; flex: none; font: 500 .75rem/1 var(--mono); }
+.language-switch a { display: inline-flex; align-items: center; min-height: 44px; padding-inline: .2rem; }
+.language-switch a[aria-current] { color: var(--lime); text-decoration: underline; text-underline-offset: .3em; }
+.language-switch span { color: var(--sub); }
+.case-top { flex-wrap: wrap; }
+.case-top .language-switch { margin-left: auto; }
+@media (max-width: 760px) { .nav-layout > .language-switch { margin-left: auto; } .btn.nav-contact { margin-left: 0; } }
+@media (max-width: 380px) { .nav-layout { gap: .35rem; } .nav-contact .icon { display: none; } .btn.nav-contact { padding-inline: .55rem; } }

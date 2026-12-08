@@ -32,9 +32,15 @@
     <title>Caio Henrique — Engenharia de software</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="style.css?v=estudo-05" />
-    <script src="app.js?v=projetos-03" defer></script>
+    <script type="module" src="app.js?v=projetos-03"></script>
     <script type="module" src="malha.js"></script>
-  </head>
+  
+    <link rel="alternate" hreflang="pt-BR" href="https://caayu.github.io/portfolio/" />
+    <link rel="alternate" hreflang="en-US" href="https://caayu.github.io/portfolio/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://caayu.github.io/portfolio/" />
+    <script src="language.js" defer></script>
+<meta property="og:locale:alternate" content="en_US" />
+</head>
   <body>
     <svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
       <symbol id="brand-mark" viewBox="0 0 44 38">
@@ -94,6 +100,7 @@
         <a class="brand" href="#inicio" aria-label="Caayu, início"
           ><svg aria-hidden="true"><use href="#brand-mark" /></svg>Caayu</a
         >
+        <nav class="language-switch" aria-label="Idioma"><a href="index.html" lang="pt-BR" hreflang="pt-BR" aria-current="page" aria-label="Português (idioma atual)">PT</a><span aria-hidden="true">/</span><a href="en/index.html" lang="en-US" hreflang="en-US" aria-label="English">EN</a></nav>
         <nav id="site-nav" aria-label="Principal">
           <a href="#projetos">Projetos</a><a href="#experiencia">Experiência</a
           ><a href="#tecnologias">Tecnologias</a>
