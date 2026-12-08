@@ -1,0 +1,94 @@
+Caio Henrique
+Senior Software Engineer | Frontend & Full-Stack | Backend Engineer
+henrycay@outlook.com | github.com/Caayu
+caayu.github.io/portfolio/ | br.linkedin.com/in/caio-henrique1308
+Disponível para novas oportunidades.
+Resumo profissional
+Engenheiro de software sênior com experiência em aplicações web e sistemas financeiros em uma trajetória
+de mais de sete anos, iniciada em abril de 2019. Atuação em arquitetura frontend, React/TypeScript,
+Node.js/NestJS, APIs REST/GraphQL, multi-tenancy, Clean Architecture e fluxos orientados a eventos.
+Integrações, testes e CI/CD sustentam o trabalho entre interfaces e serviços. Computação gráfica, C++ e
+Rust integram projetos independentes.
+Competências profissionais
+Foco: React, TypeScript, arquitetura frontend; Node.js, NestJS, REST e GraphQL.
+Contextos: sistemas financeiros, multi-tenancy, Clean Architecture, integrações, testes e CI/CD.
+Experiência complementar: Java, Spring Boot, Kafka, .NET, Python, RAG e pipelines de dados.
+Experiência profissional selecionada
+Nkey
+Desenvolvedor Full-Stack | Abr 2026 - Nov 2026
+Desenvolvimento em Python com RAG, prospecção de leads e chatbots, incluindo integrações com
+WhatsApp. Atuação remota.
+Cadmus Soluções em TI
+Desenvolvedor Full-Stack · Remoto | Mai 2026 - Ago 2026
+Desenvolvimento de uma plataforma de ingestão e processamento de dados com Java e Spring Boot: APIs
+para receber, validar e processar payloads JSON, com definição e gerenciamento de schemas e contratos de
+dados.
+Fluxos assíncronos com Kafka e Outbox Pattern em arquitetura orientada a eventos. Transformação e
+mapeamento entre JSON e Parquet, em pipelines de processamento e armazenamento de dados.
+Fidúcia SCM
+Desenvolvedor Backend | Especialista em Core Banking | Jul 2025 - Jan 2026
+APIs financeiras e integrações regulatórias com APIs do Banco Central (BACEN). Sistemas multi-tenant e
+multi-subcontas com Clean Architecture, autenticação, autorização e controle granular de permissões,
+considerando segurança de dados e requisitos de LGPD.
+Conciliação bancária e jobs assíncronos no backend; integração REST com aplicações mobile em Flutter.
+Node.js / NestJS · Prisma / MySQL · REST
+Caixa Vida e Previdência
+Desenvolvedor Full-Stack | Set 2024 - Dez 2024
+Desenvolvimento de APIs em .NET com Clean Architecture e interfaces em React e TypeScript, integrando as
+duas camadas em sistemas financeiros.
+RD
+Desenvolvedor Front-End | Nov 2022 - Jun 2024
+Aplicações web e microsserviços para o setor de saúde com React, Node.js, TypeScript e NestJS.
+Implementação de BFFs GraphQL, integração com Apollo Client e design systems internos.
+Testes unitários e de integração com Jest, Jasmine, Cypress e Karma; pipelines CI/CD no GitLab.
+Caio Henrique
+Página 1 / 2
+
+
+Experiência profissional (continuação)
+act digital
+Desenvolvedor Front-End | Abr 2022 - Nov 2022
+Formulários para saúde com React Hook Form, validação de dados e componentes reutilizáveis em React e
+Angular. Integração com backend e testes unitários com Jest e React Testing Library.
+Accenture Brasil
+Desenvolvedor Front-End | Abr 2021 - Abr 2022
+Aplicações desktop com Electron e integração a recursos nativos do Windows. Em Smart TVs, interfaces
+adaptadas à navegação por controle remoto, no contexto de serviços de streaming.
+Angular em aplicações bancárias, Vue em soluções de gestão de compras e Liferay em portais corporativos.
+Desenvolvimento de APIs com NestJS e Node.js, com testes e CI/CD.
+Electron · Tizen / webOS / Android TV · Angular / React / Vue · NestJS / Node.js
+Entelgy
+Desenvolvedor Front-End | Out 2020 - Jan 2021
+Gestão de conteúdo com Liferay CMS; comunicação com BFFs via GraphQL e Apollo Client. Design systems
+internos, testes unitários e CI/CD com GitLab.
+IOUU
+Desenvolvedor Back-End | Jul 2020 - Set 2020
+Serviços web em Go e Node.js e integração com aplicações web. Desenvolvimento frontend e mobile com
+React Native, incluindo publicação na App Store e Play Store.
+Cadmus Soluções em TI
+Desenvolvedor Front-End | Dez 2019 - Mar 2020
+Gestão de documentos para o setor bancário: componentes React alinhados ao design system do cliente,
+integração com backend e persistência no MongoDB. CI/CD com Azure DevOps.
+Tegra
+Desenvolvedor Front-End | Ago 2019 - Nov 2019
+Dashboards e visualização interativa de dados, integração com APIs externas e serviços web. Soluções
+serverless no Azure, testes unitários e CI/CD.
+Bonsai UX
+Desenvolvedor Front-End | Abr 2019 - Ago 2019
+Aplicações web e landing pages, incluindo projetos ligados à sustentabilidade. Animações e interações em
+CSS com React, Angular, JavaScript, HTML e CSS.
+Projetos independentes selecionados
+Desenvolvimento independente assistido por IA; investigação técnica separada da experiência profissional.
+AGI Engine | Estudo de caso
+Engine 3D em C++20 e Direct3D 12, com física computacional e profiling. Projeto de investigação em evolução;
+validações e limites documentados no estudo.
+Vale Verde | Estudo de caso
+Jogo independente em Rust e WebAssembly, com versão 2D jogável no navegador. Evolução HD-2D experimental
+em branch separada.
+Cerne | Estudo de caso
+Plataforma de formação em Gameplay Engineering em desenvolvimento, com execução C++ real, GDB, Docker e
+experimentos de performance. Mérito pedagógico e release ainda em validação.
+Idiomas
+Português: nativo. Inglês: avançado (autodeclarado).
+Caio Henrique
+Página 2 / 2

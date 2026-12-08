@@ -1,0 +1,148 @@
+{
+  "pdfs": [
+    {
+      "language": "pt-BR",
+      "kind": "software",
+      "file": "assets/cv/caio-henrique-software-engineer-pt.pdf",
+      "pages": 2,
+      "size": "A4",
+      "sha256": "bba32114c1fe6a04e01cd7f42a4738c7939b852d5676cb5a63e53dcbffc1a676",
+      "bytes": 8429,
+      "textAndReadingOrder": "PASS (pypdf + pdfplumber)",
+      "rolesDates": "12 employment records; two distinct Cadmus periods",
+      "links": [
+        "mailto:henrycay@outlook.com",
+        "https://github.com/Caayu",
+        "https://caayu.github.io/portfolio/",
+        "https://br.linkedin.com/in/caio-henrique1308",
+        "https://caayu.github.io/portfolio/projects/agi-engine/",
+        "https://caayu.github.io/portfolio/projects/vale-verde/",
+        "https://caayu.github.io/portfolio/projects/cerne/"
+      ],
+      "geometry": [
+        {
+          "page": 1,
+          "chars": 2685,
+          "bodyBottom": 728.8204000000001
+        },
+        {
+          "page": 2,
+          "chars": 2569,
+          "bodyBottom": 743.17553
+        }
+      ],
+      "reproducible": "byte-identical",
+      "rendered": true
+    },
+    {
+      "language": "pt-BR",
+      "kind": "gameplay",
+      "file": "assets/cv/caio-henrique-gameplay-engineering-pt.pdf",
+      "pages": 2,
+      "size": "A4",
+      "sha256": "4eb56815a335455da1c9a0edd9b48500dd735ab473e5dfbe7dd190b9f44d5293",
+      "bytes": 8163,
+      "textAndReadingOrder": "PASS (pypdf + pdfplumber)",
+      "rolesDates": "12 employment records; two distinct Cadmus periods",
+      "links": [
+        "mailto:henrycay@outlook.com",
+        "https://github.com/Caayu",
+        "https://caayu.github.io/portfolio/",
+        "https://br.linkedin.com/in/caio-henrique1308",
+        "https://caayu.github.io/portfolio/projects/agi-engine/",
+        "https://caayu.github.io/portfolio/projects/vale-verde/",
+        "https://caayu.github.io/portfolio/projects/cerne/",
+        "https://caayu.github.io/portfolio/lab/toroidal-knot/"
+      ],
+      "geometry": [
+        {
+          "page": 1,
+          "chars": 2571,
+          "bodyBottom": 627.3755
+        },
+        {
+          "page": 2,
+          "chars": 2259,
+          "bodyBottom": 719.8755
+        }
+      ],
+      "reproducible": "byte-identical",
+      "rendered": true
+    },
+    {
+      "language": "en-US",
+      "kind": "software",
+      "file": "assets/cv/caio-henrique-software-engineer-en.pdf",
+      "pages": 2,
+      "size": "A4",
+      "sha256": "2c1ac8c50c67bc0137201a6efae07b4879e06d70611406dac8454f0118bba8e3",
+      "bytes": 8340,
+      "textAndReadingOrder": "PASS (pypdf + pdfplumber)",
+      "rolesDates": "12 employment records; two distinct Cadmus periods",
+      "links": [
+        "mailto:henrycay@outlook.com",
+        "https://github.com/Caayu",
+        "https://caayu.github.io/portfolio/en/",
+        "https://br.linkedin.com/in/caio-henrique1308",
+        "https://caayu.github.io/portfolio/en/projects/agi-engine/",
+        "https://caayu.github.io/portfolio/en/projects/vale-verde/",
+        "https://caayu.github.io/portfolio/en/projects/cerne/"
+      ],
+      "geometry": [
+        {
+          "page": 1,
+          "chars": 2622,
+          "bodyBottom": 715.7204
+        },
+        {
+          "page": 2,
+          "chars": 2544,
+          "bodyBottom": 743.17553
+        }
+      ],
+      "reproducible": "byte-identical",
+      "rendered": true
+    },
+    {
+      "language": "en-US",
+      "kind": "gameplay",
+      "file": "assets/cv/caio-henrique-gameplay-engineering-en.pdf",
+      "pages": 2,
+      "size": "A4",
+      "sha256": "8401822d320984e11bad0c91df46ca2a76409c9ab01accf9c93a29771e155faa",
+      "bytes": 8090,
+      "textAndReadingOrder": "PASS (pypdf + pdfplumber)",
+      "rolesDates": "12 employment records; two distinct Cadmus periods",
+      "links": [
+        "mailto:henrycay@outlook.com",
+        "https://github.com/Caayu",
+        "https://caayu.github.io/portfolio/en/",
+        "https://br.linkedin.com/in/caio-henrique1308",
+        "https://caayu.github.io/portfolio/en/projects/agi-engine/",
+        "https://caayu.github.io/portfolio/en/projects/vale-verde/",
+        "https://caayu.github.io/portfolio/en/projects/cerne/",
+        "https://caayu.github.io/portfolio/en/lab/toroidal-knot/"
+      ],
+      "geometry": [
+        {
+          "page": 1,
+          "chars": 2556,
+          "bodyBottom": 627.3755
+        },
+        {
+          "page": 2,
+          "chars": 2262,
+          "bodyBottom": 719.8755
+        }
+      ],
+      "reproducible": "byte-identical",
+      "rendered": true
+    }
+  ],
+  "dependencies": {
+    "reportlab": "4.4.9",
+    "pdfplumber": "0.11.9",
+    "pypdf": "6.21.4"
+  },
+  "source": "owner confirmation 2026-12-08; employment facts from approved home"
+}

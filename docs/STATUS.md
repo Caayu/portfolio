@@ -1,6 +1,19 @@
 # Status — Portfolio 2.0
 
+## Etapa 11 — complemento profissional concluído tecnicamente; quatro candidatos para revisão
+
+- 2026-12-08, America/Sao_Paulo. Base d7ebb7d96c8591cc4b64be5bd4f663b95b56d557, feat/portfolio-v2. Fonte autorizada: complemento fornecido diretamente pelo proprietário. Entrega no commit que contém esta seção, push somente na branch; sem merge/publicação ou Etapa 12.
+- Pendências profissionais das etapas 02/04/10/11 encerradas: disponibilidade para novas oportunidades, cinco cargos desejados, inexistência de experiência anterior a abril de 2019, correção para mais de sete anos de trajetória, formação acadêmica não concluída (omitida), português nativo, inglês avançado autodeclarado e LinkedIn confirmado. Mais de sete anos se refere à trajetória desde abril de 2019, sem soma de tempo empregado ou inferência de continuidade.
+- Quatro PDFs candidatos, duas páginas A4 cada: Software Engineering PT/EN e Gameplay Engineering PT/EN. Fonte JSON e gerador compartilhados, idiomas/contatos e 12 vínculos reutilizados. Software prioriza experiência web/financeira; Gameplay explicita transição e investigação independente assistida por IA, com AGI Engine, Vale Verde, Cerne e laboratório. Sem emprego fictício em estúdio, senioridade profissional em jogos, domínio de Unreal, fluência ou certificação inventados.
+- Homes PT/EN com dois downloads no respectivo idioma e LinkedIn, GitHub e e-mail. Disponibilidade confirmada e afirmações anteriores corrigidas no texto e metadados. Hero mantém a composição/DOM; CSS, app.js, renderer e outras 12 páginas intactos. LinkedIn tem estrutura correta; conteúdo não validado porque acesso automatizado indisponível.
+- Oito páginas renderizadas/inspecionadas; pypdf/pdfplumber concordam em texto/ordem; links anotados e geração byte a byte idêntica. Sem placeholders/imagens/cortes. PDFs tratados como binários pelo Git. Quatro candidatos substituem os dois caminhos legados de desenvolvimento, sem publicação anterior desses caminhos.
+- 20 casos de homes nos cinco viewports com/sem JS, oito downloads reais por teclado, quatro cenários de cópia simulada e 43 links locais HTTP200. Sem overflow/sobreposição dos controles, erros/avisos ou falhas de recursos/imagens; foco/Tab/Enter e fallback sem JS aprovados. Lighthouse dirigido às homes, método anterior; resultados finais em evidence/etapa-11/complemento/README.md.
+- Lighthouse final: 12 execuções somente nas homes PT/EN, mobile/desktop, três por combinação; 100 nas quatro categorias em todas, CLS máximo 0,019415 e zero run warnings. Medianas LCP PT mobile1355ms/desktop502ms, EN mobile1354ms/desktop511ms; metas cumpridas em laboratório. Não repetidas as 84 execuções da Etapa10.
+- [Confirmações](evidence/etapa-11/complemento/OWNER_CONFIRMATIONS.md), [revisão editorial](evidence/etapa-11/CV_CONTENT_REVIEW.md), [evidências](evidence/etapa-11/complemento/README.md) e [fontes/reprodução](cv/README.md). Aprovação editorial integral das traduções e dos quatro candidatos permanece com o proprietário; autorização de publicação futura separada. Sem envio de e-mail, testes em ATS comercial, aparelho físico, outros motores ou leitor de tela.
+
 ## Etapa 11 — concluída tecnicamente na branch; currículos candidatos aguardam aprovação editorial
+
+**Entrega inicial histórica em d7ebb7d:** os dois candidatos e as pendências abaixo foram substituídos/resolvidos pelo complemento profissional registrado acima; não representam o estado corrente dos quatro currículos.
 
 - Data: 2026-12-08 (America/Sao_Paulo). Base aprovada 855e51c70fce67daea04c0d9e11c1b9f7a07c0b2, feat/portfolio-v2. Entrega no commit que contém esta seção; push restrito à branch. Sem merge, publicação ou Etapa 12.
 - Dois PDFs candidatos PT-BR/EN-US, duas páginas A4 cada, texto selecionável, uma coluna e seis links por idioma. Fonte editável docs/cv/content.json e gerador ReportLab reproduzível. 12 experiências em ordem decrescente por término, cargos/períodos/responsabilidades preservados, Cadmus distintas e sobreposições sem justificativas inferidas. Três projetos independentes assistidos por IA; sem experiência fictícia em estúdios, métricas ou liderança inventadas.
@@ -12,6 +25,8 @@
 - [Evidências e screenshots](evidence/etapa-11/README.md), [revisão de conteúdo](evidence/etapa-11/CV_CONTENT_REVIEW.md) e [fontes/reprodução](cv/README.md). Chrome/Windows com mobile emulado; aparelho físico/outros motores/leitor de tela não avaliados. Publicação depende de autorização futura.
 
 ## Etapa 10 — concluída tecnicamente na branch; editorial final pendente
+
+**Atualização de 2026-12-08:** cronologia, disponibilidade e cargos desejados confirmados pelo proprietário e aplicados nas homes PT/EN. Inglês avançado autodeclarado não equivale a revisão humana nativa. Aprovação editorial integral das traduções continua pendente.
 
 - Data: 2026-12-08 (America/Sao_Paulo), base dc88123d45faba1409248fd7029e432071c65381, feat/portfolio-v2. 14 páginas: sete PT-BR preservadas e sete EN-US estáticas sob en/. Sem merge, publicação ou início da Etapa 11.
 - Home, cinco estudos e seis capítulos do laboratório traduzidos, com atributos acessíveis, controles, estados e mensagens. Mesmos cargos/períodos, limites, autoria e números históricos. Revisão em duas passagens por IA, sem alegação de falante nativo humano; aprovação editorial final do proprietário pendente.
@@ -77,6 +92,8 @@
 
 ## Etapa 04.1 — complementação implementada; conteúdo ainda parcial
 
+**Atualização de 2026-12-08:** o proprietário confirmou que não existem experiências profissionais anteriores a abril de 2019; essa pendência está encerrada. Os 12 vínculos confirmados permanecem. Revisão editorial integral continua pendente. O registro abaixo é histórico.
+
 Complementação Nkey (2026-12-07): responsabilidades e tecnologias confirmadas pelo proprietário e incorporadas ao registro compacto. Evidência pontual em `evidence/etapa-04/refino-conteudo/nkey/`; medições Lighthouse abaixo correspondem à entrega 04.1 anterior a esta alteração textual.
 
 - Data: 2026-12-07. Base: `72db9e63e28dc32b9f38090012c32f38382d98b1`; branch `feat/portfolio-v2`. Commit: o que contém esta seção (`git log -1 --format=%H`).
@@ -89,6 +106,8 @@ Complementação Nkey (2026-12-07): responsabilidades e tecnologias confirmadas 
 - Commit e push restritos a `origin/feat/portfolio-v2`. Sem merge, publicação ou início da Etapa 05. Sem nova auditoria geral, leitor de tela, navegador adicional ou aparelho físico.
 
 ## Etapa 04 — implementada; validação de conteúdo pendente
+
+**Atualização de 2026-12-08:** vínculos de 2026 já complementados na 04.1; ausência de experiência anterior a abril de 2019 confirmada no complemento da Etapa 11. A lacuna factual está encerrada; revisão editorial integral segue pendente. O registro abaixo é histórico.
 
 - Data: 2026-12-07. Branch: `feat/portfolio-v2`. Base aprovada: `65dd3a11881a1b5573d62f3c02c712de40f5cba3`. Commit da entrega: o commit que contém este estado (`git log -1 --format=%H`).
 - Escopo exclusivo: experiência profissional. Site alterado apenas em `index.html` (seção de experiência) e `style.css` (regras dessa seção). Sem dependências novas. Hero, visualizador, cinco pranchas, scripts e assets preservados; comparação de fonte e pixels em [evidence/etapa-04](evidence/etapa-04/README.md).
@@ -154,6 +173,8 @@ Cinco tamanhos (1920×1080, 1440×900, 768×1024, 390×844, 320×568) capturados
 Revisão do proprietário. A Etapa 04 só começa com autorização explícita.
 
 ## Etapa 02 — concluída
+
+**Atualização factual de 2026-12-08, complemento da Etapa 11:** disponibilidade e cargos desejados confirmados; texto PT/EN e metadados corrigidos para mais de sete anos de trajetória desde abril de 2019. Sem somar períodos como emprego contínuo. Composição do hero preservada. Referências abaixo descrevem a entrega histórica.
 
 - Escopo: hero e posicionamento profissional. Sem merge, publicação, mudança em projetos, experiência, carrossel ou renderizador.
 - Data: 2026-12-07. Base: `e58bb74cc8db7b94709133726900dbf9d8a83c78`. Branch: `feat/portfolio-v2` (push apenas dessa referência).

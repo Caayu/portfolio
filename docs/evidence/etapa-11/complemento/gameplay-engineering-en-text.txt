@@ -1,0 +1,88 @@
+Caio Henrique
+Gameplay Engineering | Graphics Engineering | Engine Development
+henrycay@outlook.com | github.com/Caayu
+caayu.github.io/portfolio/en/ | br.linkedin.com/in/caio-henrique1308
+Available for new opportunities.
+Professional summary
+Software engineer transitioning into Gameplay Engineering, Graphics Engineering, and engine development.
+Professional experience is in web applications and financial systems, across a career that began in April 2019,
+over seven years ago. C++, rendering, and physics are explored through independent projects assisted by AI,
+without professional employment at game studios. Architecture, integrations, and software quality provide the
+foundation for this transition.
+Independent technical exploration
+Independent exploration: C++20, Direct3D 12, computational physics, linear algebra, and rendering.
+Memory and performance: RAII, generational handles, upload arenas, CPU/GPU synchronization, and profiling.
+Other projects: Rust, WebAssembly, GDB, Docker, and procedural geometry in Canvas 2D.
+Selected independent projects
+Independent development assisted by AI; technical exploration separate from professional employment.
+AGI Engine | Case study
+Independent 3D engine in C++20/Direct3D 12. Forward rendering, shadow mapping, transformation and normal
+matrices. Computational physics with AABB trees, contacts, and a kinematic controller. Memory management uses
+RAII, generational handles, and dense storage; upload arenas and fences organize CPU/GPU lifetimes. CPU/GPU
+profiling and memory diagnostics, with historical benchmarks identified. An evolving project with open validation items
+and limitations documented in the case study.
+Vale Verde | Case study
+Independent Rust and WebAssembly game with a playable browser-based 2D version. Gameplay simulation,
+persistence, and Canvas 2D/Web Audio integration. HD-2D development is experimental and takes place on a
+separate branch; it is not presented as the public version.
+Cerne | Case study
+Gameplay Engineering learning platform in development. Real C++ execution, GDB debugging, Docker environments,
+and performance experiments. Documented technical validation does not certify educational merit or release
+readiness.
+Computer graphics laboratory | Case study
+Exploration of procedural geometry, linear algebra, coordinate frames, orthographic projection, normals, lighting, and
+Canvas 2D rasterization. Per-stage measurements document costs and limitations; the renderer is not presented as
+WebGL or PBR.
+Languages
+Portuguese: Native. English: Advanced (self-reported).
+Caio Henrique
+Page 1 / 2
+
+
+Selected professional experience
+Nkey
+Full-Stack Developer | Apr 2026 - Nov 2026
+Python, RAG, lead prospecting, chatbots, and WhatsApp integrations; remote role.
+Cadmus Soluções em TI
+Full-Stack Developer · Remote | May 2026 - Aug 2026
+Data ingestion platform: Java/Spring Boot APIs, JSON schemas, Kafka, Outbox Pattern, and JSON/Parquet pipelines.
+Fidúcia SCM
+Backend Developer | Core Banking Specialist | Jul 2025 - Jan 2026
+Core Banking: financial/BACEN APIs, multi-tenancy, multiple subaccounts, granular permissions, LGPD, Clean
+Architecture, reconciliation, and jobs; Node.js/NestJS, Prisma/MySQL, and REST/Flutter integration.
+Caixa Vida e Previdência
+Full-Stack Developer | Sep 2024 - Dec 2024
+.NET APIs with Clean Architecture and integrated React/TypeScript interfaces for financial applications.
+RD
+Front-End Developer | Nov 2022 - Jun 2024
+React/TypeScript, Node.js/NestJS, microservices, GraphQL BFFs, Apollo Client, and design systems;
+Jest/Jasmine/Cypress/Karma and GitLab CI/CD.
+act digital
+Front-End Developer | Apr 2022 - Nov 2022
+Healthcare forms with React Hook Form, React/Angular components, validation, and backend integration; Jest and
+React Testing Library.
+Accenture Brasil
+Front-End Developer | Apr 2021 - Apr 2022
+Electron/native Windows and Tizen/webOS/Android TV interfaces; Angular banking applications, Vue purchasing
+solutions, and Liferay portals; NestJS/Node.js APIs, testing, and CI/CD.
+Entelgy
+Front-End Developer | Oct 2020 - Jan 2021
+Liferay CMS, GraphQL/Apollo Client BFFs, design systems, unit testing, and GitLab CI/CD.
+IOUU
+Back-End Developer | Jul 2020 - Sep 2020
+Go/Node.js services, web integration, and frontend/mobile development with React Native; App Store and Play Store
+publishing.
+Cadmus Soluções em TI
+Front-End Developer | Dec 2019 - Mar 2020
+Banking document management with React, the client design system, backend integration, MongoDB, and Azure
+DevOps CI/CD.
+Tegra
+Front-End Developer | Aug 2019 - Nov 2019
+Dashboards, interactive visualization, external APIs, web services, and Azure serverless solutions; unit testing and
+CI/CD.
+Bonsai UX
+Front-End Developer | Apr 2019 - Aug 2019
+Web applications and landing pages, including sustainability projects; CSS animations/interactions with React,
+Angular, JavaScript, and HTML.
+Caio Henrique
+Page 2 / 2

@@ -1,0 +1,93 @@
+Caio Henrique
+Senior Software Engineer | Frontend & Full-Stack | Backend Engineer
+henrycay@outlook.com | github.com/Caayu
+caayu.github.io/portfolio/en/ | br.linkedin.com/in/caio-henrique1308
+Available for new opportunities.
+Professional summary
+Senior software engineer with experience in web applications and financial systems across a career that
+began in April 2019, over seven years ago. Work spans frontend architecture, React/TypeScript,
+Node.js/NestJS, REST/GraphQL APIs, multi-tenancy, Clean Architecture, and event-driven workflows.
+Integrations, testing, and CI/CD support work across interfaces and services. Computer graphics, C++, and
+Rust are independent projects.
+Professional skills
+Primary focus: React, TypeScript, frontend architecture; Node.js, NestJS, REST, and GraphQL.
+Domains: financial systems, multi-tenancy, Clean Architecture, integrations, testing, and CI/CD.
+Additional experience: Java, Spring Boot, Kafka, .NET, Python, RAG, and data pipelines.
+Selected professional experience
+Nkey
+Full-Stack Developer | Apr 2026 - Nov 2026
+Python development with RAG, lead prospecting, and chatbots, including WhatsApp integrations. Remote
+role.
+Cadmus Soluções em TI
+Full-Stack Developer · Remote | May 2026 - Aug 2026
+Development of a data ingestion and processing platform using Java and Spring Boot: APIs to receive,
+validate, and process JSON payloads, including schema and data contract definition and management.
+Asynchronous workflows with Kafka and the Outbox Pattern in an event-driven architecture. Transformation
+and mapping between JSON and Parquet in data processing and storage pipelines.
+Fidúcia SCM
+Backend Developer | Core Banking Specialist | Jul 2025 - Jan 2026
+Financial APIs and regulatory integrations with Central Bank of Brazil (BACEN) APIs. Multi-tenant and
+multi-subaccount systems using Clean Architecture, authentication, authorization, and granular permission
+controls, with attention to data security and LGPD requirements.
+Bank reconciliation and asynchronous backend jobs; REST integration with Flutter mobile applications.
+Node.js / NestJS · Prisma / MySQL · REST
+Caixa Vida e Previdência
+Full-Stack Developer | Sep 2024 - Dec 2024
+Development of .NET APIs using Clean Architecture and React and TypeScript interfaces, integrating both
+layers in financial systems.
+RD
+Front-End Developer | Nov 2022 - Jun 2024
+Web applications and microservices for healthcare using React, Node.js, TypeScript, and NestJS.
+Implementation of GraphQL BFFs, Apollo Client integration, and internal design systems.
+Unit and integration tests with Jest, Jasmine, Cypress, and Karma; CI/CD pipelines in GitLab.
+Caio Henrique
+Page 1 / 2
+
+
+Professional experience (continued)
+act digital
+Front-End Developer | Apr 2022 - Nov 2022
+Healthcare forms using React Hook Form, data validation, and reusable React and Angular components.
+Backend integration and unit tests with Jest and React Testing Library.
+Accenture Brasil
+Front-End Developer | Apr 2021 - Apr 2022
+Desktop applications with Electron and integration with native Windows capabilities. Smart TV interfaces
+adapted for remote-control navigation in streaming services.
+Angular in banking applications, Vue in purchasing management solutions, and Liferay in corporate portals.
+API development with NestJS and Node.js, with tests and CI/CD.
+Electron · Tizen / webOS / Android TV · Angular / React / Vue · NestJS / Node.js
+Entelgy
+Front-End Developer | Oct 2020 - Jan 2021
+Content management with Liferay CMS; communication with BFFs through GraphQL and Apollo Client.
+Internal design systems, unit tests, and CI/CD with GitLab.
+IOUU
+Back-End Developer | Jul 2020 - Sep 2020
+Web services in Go and Node.js and integration with web applications. Frontend and mobile development with
+React Native, including App Store and Play Store publishing.
+Cadmus Soluções em TI
+Front-End Developer | Dec 2019 - Mar 2020
+Document management for banking: React components aligned with the client's design system, backend
+integration, and MongoDB persistence. CI/CD with Azure DevOps.
+Tegra
+Front-End Developer | Aug 2019 - Nov 2019
+Dashboards and interactive data visualization, external API and web service integration. Serverless solutions
+on Azure, unit tests, and CI/CD.
+Bonsai UX
+Front-End Developer | Apr 2019 - Aug 2019
+Web applications and landing pages, including sustainability-related projects. CSS animations and interactions
+using React, Angular, JavaScript, HTML, and CSS.
+Selected independent projects
+Independent development assisted by AI; technical exploration separate from professional employment.
+AGI Engine | Case study
+3D engine in C++20 and Direct3D 12, with computational physics and profiling. An evolving research project; validation
+status and limitations are documented in the case study.
+Vale Verde | Case study
+Independent game built with Rust and WebAssembly, with a playable browser-based 2D version. Experimental HD-2D
+development takes place on a separate branch.
+Cerne | Case study
+Gameplay Engineering learning platform in development, with real C++ execution, GDB, Docker, and performance
+experiments. Educational merit and release readiness remain under review.
+Languages
+Portuguese: Native. English: Advanced (self-reported).
+Caio Henrique
+Page 2 / 2

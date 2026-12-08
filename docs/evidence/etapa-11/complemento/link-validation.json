@@ -1,0 +1,28 @@
+{
+  "url": "https://br.linkedin.com/in/caio-henrique1308",
+  "authority": "direct owner confirmation 2026-12-08",
+  "structure": "PASS: HTTPS, exact host/profile path, no credentials/query/fragment",
+  "pdfs": [
+    {
+      "file": "assets/cv/caio-henrique-software-engineer-pt.pdf",
+      "linkedin": true
+    },
+    {
+      "file": "assets/cv/caio-henrique-gameplay-engineering-pt.pdf",
+      "linkedin": true
+    },
+    {
+      "file": "assets/cv/caio-henrique-software-engineer-en.pdf",
+      "linkedin": true
+    },
+    {
+      "file": "assets/cv/caio-henrique-gameplay-engineering-en.pdf",
+      "linkedin": true
+    }
+  ],
+  "homes": [
+    "index.html",
+    "en/index.html"
+  ],
+  "automatedProfileAccess": "unavailable via web tool; no profile content validation claimed"
+}

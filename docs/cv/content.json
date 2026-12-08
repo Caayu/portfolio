@@ -15,7 +15,8 @@
           "period": "Abr 2026 - Nov 2026",
           "paragraphs": [
             "Desenvolvimento em Python com RAG, prospecção de leads e chatbots, incluindo integrações com WhatsApp. Atuação remota."
-          ]
+          ],
+          "gameplayParagraph": "Python, RAG, prospecção de leads, chatbots e integrações com WhatsApp; atuação remota."
         },
         {
           "company": "Cadmus Soluções em TI",
@@ -26,7 +27,8 @@
           "paragraphs": [
             "Desenvolvimento de uma plataforma de ingestão e processamento de dados com Java e Spring Boot: APIs para receber, validar e processar payloads JSON, com definição e gerenciamento de schemas e contratos de dados.",
             "Fluxos assíncronos com Kafka e Outbox Pattern em arquitetura orientada a eventos. Transformação e mapeamento entre JSON e Parquet, em pipelines de processamento e armazenamento de dados."
-          ]
+          ],
+          "gameplayParagraph": "Plataforma de ingestão de dados: APIs Java/Spring Boot, schemas JSON, Kafka, Outbox Pattern e pipelines JSON/Parquet."
         },
         {
           "company": "Fidúcia SCM",
@@ -38,7 +40,8 @@
             "APIs financeiras e integrações regulatórias com APIs do Banco Central (BACEN). Sistemas multi-tenant e multi-subcontas com Clean Architecture, autenticação, autorização e controle granular de permissões, considerando segurança de dados e requisitos de LGPD.",
             "Conciliação bancária e jobs assíncronos no backend; integração REST com aplicações mobile em Flutter.",
             "Node.js / NestJS · Prisma / MySQL · REST"
-          ]
+          ],
+          "gameplayParagraph": "Core Banking: APIs financeiras/BACEN, multi-tenancy, multi-subcontas, permissões granulares, LGPD, Clean Architecture, conciliação e jobs; Node.js/NestJS, Prisma/MySQL e integração REST/Flutter."
         },
         {
           "company": "Caixa Vida e Previdência",
@@ -48,7 +51,8 @@
           "period": "Set 2024 - Dez 2024",
           "paragraphs": [
             "Desenvolvimento de APIs em .NET com Clean Architecture e interfaces em React e TypeScript, integrando as duas camadas em sistemas financeiros."
-          ]
+          ],
+          "gameplayParagraph": "APIs .NET com Clean Architecture e interfaces React/TypeScript integradas em aplicações financeiras."
         },
         {
           "company": "RD",
@@ -59,7 +63,8 @@
           "paragraphs": [
             "Aplicações web e microsserviços para o setor de saúde com React, Node.js, TypeScript e NestJS. Implementação de BFFs GraphQL, integração com Apollo Client e design systems internos.",
             "Testes unitários e de integração com Jest, Jasmine, Cypress e Karma; pipelines CI/CD no GitLab."
-          ]
+          ],
+          "gameplayParagraph": "React/TypeScript, Node.js/NestJS, microsserviços, BFFs GraphQL, Apollo Client e design systems; Jest/Jasmine/Cypress/Karma e CI/CD GitLab."
         },
         {
           "company": "act digital",
@@ -69,7 +74,8 @@
           "period": "Abr 2022 - Nov 2022",
           "paragraphs": [
             "Formulários para saúde com React Hook Form, validação de dados e componentes reutilizáveis em React e Angular. Integração com backend e testes unitários com Jest e React Testing Library."
-          ]
+          ],
+          "gameplayParagraph": "Formulários de saúde com React Hook Form, componentes React/Angular, validação e integração backend; Jest e React Testing Library."
         },
         {
           "company": "Accenture Brasil",
@@ -81,7 +87,8 @@
             "Aplicações desktop com Electron e integração a recursos nativos do Windows. Em Smart TVs, interfaces adaptadas à navegação por controle remoto, no contexto de serviços de streaming.",
             "Angular em aplicações bancárias, Vue em soluções de gestão de compras e Liferay em portais corporativos. Desenvolvimento de APIs com NestJS e Node.js, com testes e CI/CD.",
             "Electron · Tizen / webOS / Android TV · Angular / React / Vue · NestJS / Node.js"
-          ]
+          ],
+          "gameplayParagraph": "Electron/Windows nativo e Smart TVs Tizen/webOS/Android TV; Angular em aplicações bancárias, Vue em compras e Liferay em portais; APIs NestJS/Node.js, testes e CI/CD."
         },
         {
           "company": "Entelgy",
@@ -91,7 +98,8 @@
           "period": "Out 2020 - Jan 2021",
           "paragraphs": [
             "Gestão de conteúdo com Liferay CMS; comunicação com BFFs via GraphQL e Apollo Client. Design systems internos, testes unitários e CI/CD com GitLab."
-          ]
+          ],
+          "gameplayParagraph": "Liferay CMS, BFFs GraphQL/Apollo Client, design systems, testes unitários e CI/CD GitLab."
         },
         {
           "company": "IOUU",
@@ -101,7 +109,8 @@
           "period": "Jul 2020 - Set 2020",
           "paragraphs": [
             "Serviços web em Go e Node.js e integração com aplicações web. Desenvolvimento frontend e mobile com React Native, incluindo publicação na App Store e Play Store."
-          ]
+          ],
+          "gameplayParagraph": "Serviços Go/Node.js, integração web e desenvolvimento frontend/mobile com React Native; publicação na App Store e Play Store."
         },
         {
           "company": "Cadmus Soluções em TI",
@@ -111,7 +120,8 @@
           "period": "Dez 2019 - Mar 2020",
           "paragraphs": [
             "Gestão de documentos para o setor bancário: componentes React alinhados ao design system do cliente, integração com backend e persistência no MongoDB. CI/CD com Azure DevOps."
-          ]
+          ],
+          "gameplayParagraph": "Gestão documental bancária com React, design system do cliente, integração backend, MongoDB e CI/CD Azure DevOps."
         },
         {
           "company": "Tegra",
@@ -121,7 +131,8 @@
           "period": "Ago 2019 - Nov 2019",
           "paragraphs": [
             "Dashboards e visualização interativa de dados, integração com APIs externas e serviços web. Soluções serverless no Azure, testes unitários e CI/CD."
-          ]
+          ],
+          "gameplayParagraph": "Dashboards, visualização interativa, APIs externas, serviços web e serverless Azure; testes unitários e CI/CD."
         },
         {
           "company": "Bonsai UX",
@@ -131,40 +142,87 @@
           "period": "Abr 2019 - Ago 2019",
           "paragraphs": [
             "Aplicações web e landing pages, incluindo projetos ligados à sustentabilidade. Animações e interações em CSS com React, Angular, JavaScript, HTML e CSS."
-          ]
+          ],
+          "gameplayParagraph": "Aplicações web e landing pages, incluindo sustentabilidade; animações/interações CSS com React, Angular, JavaScript e HTML."
         }
       ],
-      "summary": "Engenheiro de software sênior com atuação em aplicações web e sistemas financeiros, da arquitetura frontend às APIs e integrações. Experiência com React e TypeScript, Node.js e NestJS, APIs REST e GraphQL, multi-tenancy e Clean Architecture. Trabalho em fluxos orientados a eventos, integração entre plataformas e qualidade de software com testes e CI/CD. Computação gráfica, C++ e Rust integram projetos independentes de aprofundamento técnico.",
       "skillsTitle": "Competências profissionais",
-      "skills": [
-        "Foco: React, TypeScript, arquitetura frontend; Node.js, NestJS, REST e GraphQL.",
-        "Contextos: sistemas financeiros, multi-tenancy, Clean Architecture, integrações, testes e CI/CD.",
-        "Experiência complementar: Java, Spring Boot, Kafka, .NET, Python, RAG e pipelines de dados."
-      ],
       "summaryTitle": "Resumo profissional",
       "experienceTitle": "Experiência profissional selecionada",
       "continuedTitle": "Experiência profissional (continuação)",
       "projectsTitle": "Projetos independentes selecionados",
       "projectNote": "Desenvolvimento independente assistido por IA; investigação técnica separada da experiência profissional.",
-      "projects": [
-        {
-          "name": "AGI Engine",
-          "path": "projects/agi-engine/",
-          "text": "Engine 3D em C++20 e Direct3D 12, com física computacional e profiling. Projeto de investigação em evolução; validações e limites documentados no estudo."
-        },
-        {
-          "name": "Vale Verde",
-          "path": "projects/vale-verde/",
-          "text": "Jogo independente em Rust e WebAssembly, com versão 2D jogável no navegador. Evolução HD-2D experimental em branch separada."
-        },
-        {
-          "name": "Cerne",
-          "path": "projects/cerne/",
-          "text": "Plataforma de formação em Gameplay Engineering em desenvolvimento, com execução C++ real, GDB, Docker e experimentos de performance. Mérito pedagógico e release ainda em validação."
-        }
-      ],
       "caseLabel": "Estudo de caso",
-      "footer": "Página"
+      "footer": "Página",
+      "availability": "Disponível para novas oportunidades.",
+      "languagesTitle": "Idiomas",
+      "languages": [
+        "Português: nativo.",
+        "Inglês: avançado (autodeclarado)."
+      ],
+      "variants": {
+        "software": {
+          "summary": "Engenheiro de software sênior com experiência em aplicações web e sistemas financeiros em uma trajetória de mais de sete anos, iniciada em abril de 2019. Atuação em arquitetura frontend, React/TypeScript, Node.js/NestJS, APIs REST/GraphQL, multi-tenancy, Clean Architecture e fluxos orientados a eventos. Integrações, testes e CI/CD sustentam o trabalho entre interfaces e serviços. Computação gráfica, C++ e Rust integram projetos independentes.",
+          "skills": [
+            "Foco: React, TypeScript, arquitetura frontend; Node.js, NestJS, REST e GraphQL.",
+            "Contextos: sistemas financeiros, multi-tenancy, Clean Architecture, integrações, testes e CI/CD.",
+            "Experiência complementar: Java, Spring Boot, Kafka, .NET, Python, RAG e pipelines de dados."
+          ],
+          "projects": [
+            {
+              "name": "AGI Engine",
+              "path": "projects/agi-engine/",
+              "text": "Engine 3D em C++20 e Direct3D 12, com física computacional e profiling. Projeto de investigação em evolução; validações e limites documentados no estudo."
+            },
+            {
+              "name": "Vale Verde",
+              "path": "projects/vale-verde/",
+              "text": "Jogo independente em Rust e WebAssembly, com versão 2D jogável no navegador. Evolução HD-2D experimental em branch separada."
+            },
+            {
+              "name": "Cerne",
+              "path": "projects/cerne/",
+              "text": "Plataforma de formação em Gameplay Engineering em desenvolvimento, com execução C++ real, GDB, Docker e experimentos de performance. Mérito pedagógico e release ainda em validação."
+            }
+          ],
+          "target": "Senior Software Engineer | Frontend & Full-Stack | Backend Engineer",
+          "filename": "caio-henrique-software-engineer-pt.pdf",
+          "title": "Software Engineering"
+        },
+        "gameplay": {
+          "filename": "caio-henrique-gameplay-engineering-pt.pdf",
+          "title": "Gameplay Engineering",
+          "target": "Gameplay Engineering | Graphics Engineering | Engine Development",
+          "summary": "Engenheiro de software em transição para Gameplay Engineering, Graphics Engineering e desenvolvimento de engines. A experiência profissional está em aplicações web e sistemas financeiros, em uma trajetória de mais de sete anos iniciada em abril de 2019. C++, rendering e física são aprofundamentos em projetos independentes assistidos por IA, sem vínculo profissional com estúdios de jogos. Arquitetura, integrações e qualidade de software compõem a base dessa transição.",
+          "skills": [
+            "Investigação independente: C++20, Direct3D 12, física computacional, álgebra linear e rendering.",
+            "Memória e performance: RAII, handles geracionais, arenas de upload, sincronização CPU/GPU e profiling.",
+            "Outros projetos: Rust, WebAssembly, GDB, Docker e geometria procedural em Canvas 2D."
+          ],
+          "projects": [
+            {
+              "name": "AGI Engine",
+              "path": "projects/agi-engine/",
+              "text": "Engine 3D independente em C++20/Direct3D 12. Rendering forward, shadow mapping, matrizes de transformação e normais. Física computacional com árvores AABB, contatos e controlador cinemático. Gerenciamento de memória com RAII, handles geracionais e armazenamento denso; arenas de upload e fences organizam o ciclo de vida CPU/GPU. Profiling de CPU/GPU e diagnóstico de memória, com benchmarks históricos identificados. Projeto em evolução, com limites e validações abertos no estudo."
+            },
+            {
+              "name": "Vale Verde",
+              "path": "projects/vale-verde/",
+              "text": "Jogo independente em Rust e WebAssembly, com versão 2D jogável no navegador. Simulação de gameplay, persistência e integração com Canvas 2D/Web Audio. A evolução HD-2D é experimental e ocorre em branch separada; não é apresentada como a versão pública."
+            },
+            {
+              "name": "Cerne",
+              "path": "projects/cerne/",
+              "text": "Plataforma de formação em Gameplay Engineering em desenvolvimento. Execução C++ real, depuração com GDB, ambientes Docker e experimentos de performance. A validação técnica documentada não certifica mérito pedagógico ou prontidão de release."
+            },
+            {
+              "name": "Laboratório de computação gráfica",
+              "path": "lab/toroidal-knot/",
+              "text": "Investigação de geometria procedural, álgebra linear, referenciais, projeção ortográfica, normais, iluminação e rasterização em Canvas 2D. Medições por etapa explicitam custos e limites; o renderizador não é apresentado como WebGL ou PBR."
+            }
+          ]
+        }
+      }
     },
     "en-US": {
       "experiences": [
@@ -176,7 +234,8 @@
           "period": "Apr 2026 - Nov 2026",
           "paragraphs": [
             "Python development with RAG, lead prospecting, and chatbots, including WhatsApp integrations. Remote role."
-          ]
+          ],
+          "gameplayParagraph": "Python, RAG, lead prospecting, chatbots, and WhatsApp integrations; remote role."
         },
         {
           "company": "Cadmus Soluções em TI",
@@ -187,7 +246,8 @@
           "paragraphs": [
             "Development of a data ingestion and processing platform using Java and Spring Boot: APIs to receive, validate, and process JSON payloads, including schema and data contract definition and management.",
             "Asynchronous workflows with Kafka and the Outbox Pattern in an event-driven architecture. Transformation and mapping between JSON and Parquet in data processing and storage pipelines."
-          ]
+          ],
+          "gameplayParagraph": "Data ingestion platform: Java/Spring Boot APIs, JSON schemas, Kafka, Outbox Pattern, and JSON/Parquet pipelines."
         },
         {
           "company": "Fidúcia SCM",
@@ -199,7 +259,8 @@
             "Financial APIs and regulatory integrations with Central Bank of Brazil (BACEN) APIs. Multi-tenant and multi-subaccount systems using Clean Architecture, authentication, authorization, and granular permission controls, with attention to data security and LGPD requirements.",
             "Bank reconciliation and asynchronous backend jobs; REST integration with Flutter mobile applications.",
             "Node.js / NestJS · Prisma / MySQL · REST"
-          ]
+          ],
+          "gameplayParagraph": "Core Banking: financial/BACEN APIs, multi-tenancy, multiple subaccounts, granular permissions, LGPD, Clean Architecture, reconciliation, and jobs; Node.js/NestJS, Prisma/MySQL, and REST/Flutter integration."
         },
         {
           "company": "Caixa Vida e Previdência",
@@ -209,7 +270,8 @@
           "period": "Sep 2024 - Dec 2024",
           "paragraphs": [
             "Development of .NET APIs using Clean Architecture and React and TypeScript interfaces, integrating both layers in financial systems."
-          ]
+          ],
+          "gameplayParagraph": ".NET APIs with Clean Architecture and integrated React/TypeScript interfaces for financial applications."
         },
         {
           "company": "RD",
@@ -220,7 +282,8 @@
           "paragraphs": [
             "Web applications and microservices for healthcare using React, Node.js, TypeScript, and NestJS. Implementation of GraphQL BFFs, Apollo Client integration, and internal design systems.",
             "Unit and integration tests with Jest, Jasmine, Cypress, and Karma; CI/CD pipelines in GitLab."
-          ]
+          ],
+          "gameplayParagraph": "React/TypeScript, Node.js/NestJS, microservices, GraphQL BFFs, Apollo Client, and design systems; Jest/Jasmine/Cypress/Karma and GitLab CI/CD."
         },
         {
           "company": "act digital",
@@ -230,7 +293,8 @@
           "period": "Apr 2022 - Nov 2022",
           "paragraphs": [
             "Healthcare forms using React Hook Form, data validation, and reusable React and Angular components. Backend integration and unit tests with Jest and React Testing Library."
-          ]
+          ],
+          "gameplayParagraph": "Healthcare forms with React Hook Form, React/Angular components, validation, and backend integration; Jest and React Testing Library."
         },
         {
           "company": "Accenture Brasil",
@@ -242,7 +306,8 @@
             "Desktop applications with Electron and integration with native Windows capabilities. Smart TV interfaces adapted for remote-control navigation in streaming services.",
             "Angular in banking applications, Vue in purchasing management solutions, and Liferay in corporate portals. API development with NestJS and Node.js, with tests and CI/CD.",
             "Electron · Tizen / webOS / Android TV · Angular / React / Vue · NestJS / Node.js"
-          ]
+          ],
+          "gameplayParagraph": "Electron/native Windows and Tizen/webOS/Android TV interfaces; Angular banking applications, Vue purchasing solutions, and Liferay portals; NestJS/Node.js APIs, testing, and CI/CD."
         },
         {
           "company": "Entelgy",
@@ -252,7 +317,8 @@
           "period": "Oct 2020 - Jan 2021",
           "paragraphs": [
             "Content management with Liferay CMS; communication with BFFs through GraphQL and Apollo Client. Internal design systems, unit tests, and CI/CD with GitLab."
-          ]
+          ],
+          "gameplayParagraph": "Liferay CMS, GraphQL/Apollo Client BFFs, design systems, unit testing, and GitLab CI/CD."
         },
         {
           "company": "IOUU",
@@ -262,7 +328,8 @@
           "period": "Jul 2020 - Sep 2020",
           "paragraphs": [
             "Web services in Go and Node.js and integration with web applications. Frontend and mobile development with React Native, including App Store and Play Store publishing."
-          ]
+          ],
+          "gameplayParagraph": "Go/Node.js services, web integration, and frontend/mobile development with React Native; App Store and Play Store publishing."
         },
         {
           "company": "Cadmus Soluções em TI",
@@ -272,7 +339,8 @@
           "period": "Dec 2019 - Mar 2020",
           "paragraphs": [
             "Document management for banking: React components aligned with the client's design system, backend integration, and MongoDB persistence. CI/CD with Azure DevOps."
-          ]
+          ],
+          "gameplayParagraph": "Banking document management with React, the client design system, backend integration, MongoDB, and Azure DevOps CI/CD."
         },
         {
           "company": "Tegra",
@@ -282,7 +350,8 @@
           "period": "Aug 2019 - Nov 2019",
           "paragraphs": [
             "Dashboards and interactive data visualization, external API and web service integration. Serverless solutions on Azure, unit tests, and CI/CD."
-          ]
+          ],
+          "gameplayParagraph": "Dashboards, interactive visualization, external APIs, web services, and Azure serverless solutions; unit testing and CI/CD."
         },
         {
           "company": "Bonsai UX",
@@ -292,40 +361,106 @@
           "period": "Apr 2019 - Aug 2019",
           "paragraphs": [
             "Web applications and landing pages, including sustainability-related projects. CSS animations and interactions using React, Angular, JavaScript, HTML, and CSS."
-          ]
+          ],
+          "gameplayParagraph": "Web applications and landing pages, including sustainability projects; CSS animations/interactions with React, Angular, JavaScript, and HTML."
         }
       ],
-      "summary": "Senior software engineer working on web applications and financial systems, from frontend architecture to APIs and integrations. Experience with React and TypeScript, Node.js and NestJS, REST and GraphQL APIs, multi-tenancy, and Clean Architecture. Work spans event-driven workflows, cross-platform integration, and software quality through testing and CI/CD. Computer graphics, C++, and Rust are areas of independent technical exploration.",
       "skillsTitle": "Professional skills",
-      "skills": [
-        "Primary focus: React, TypeScript, frontend architecture; Node.js, NestJS, REST, and GraphQL.",
-        "Domains: financial systems, multi-tenancy, Clean Architecture, integrations, testing, and CI/CD.",
-        "Additional experience: Java, Spring Boot, Kafka, .NET, Python, RAG, and data pipelines."
-      ],
       "summaryTitle": "Professional summary",
       "experienceTitle": "Selected professional experience",
       "continuedTitle": "Professional experience (continued)",
       "projectsTitle": "Selected independent projects",
       "projectNote": "Independent development assisted by AI; technical exploration separate from professional employment.",
-      "projects": [
-        {
-          "name": "AGI Engine",
-          "path": "projects/agi-engine/",
-          "text": "3D engine in C++20 and Direct3D 12, with computational physics and profiling. An evolving research project; validation status and limitations are documented in the case study."
-        },
-        {
-          "name": "Vale Verde",
-          "path": "projects/vale-verde/",
-          "text": "Independent game built with Rust and WebAssembly, with a playable browser-based 2D version. Experimental HD-2D development takes place on a separate branch."
-        },
-        {
-          "name": "Cerne",
-          "path": "projects/cerne/",
-          "text": "Gameplay Engineering learning platform in development, with real C++ execution, GDB, Docker, and performance experiments. Educational merit and release readiness remain under review."
-        }
-      ],
       "caseLabel": "Case study",
-      "footer": "Page"
+      "footer": "Page",
+      "availability": "Available for new opportunities.",
+      "languagesTitle": "Languages",
+      "languages": [
+        "Portuguese: Native.",
+        "English: Advanced (self-reported)."
+      ],
+      "variants": {
+        "software": {
+          "summary": "Senior software engineer with experience in web applications and financial systems across a career that began in April 2019, over seven years ago. Work spans frontend architecture, React/TypeScript, Node.js/NestJS, REST/GraphQL APIs, multi-tenancy, Clean Architecture, and event-driven workflows. Integrations, testing, and CI/CD support work across interfaces and services. Computer graphics, C++, and Rust are independent projects.",
+          "skills": [
+            "Primary focus: React, TypeScript, frontend architecture; Node.js, NestJS, REST, and GraphQL.",
+            "Domains: financial systems, multi-tenancy, Clean Architecture, integrations, testing, and CI/CD.",
+            "Additional experience: Java, Spring Boot, Kafka, .NET, Python, RAG, and data pipelines."
+          ],
+          "projects": [
+            {
+              "name": "AGI Engine",
+              "path": "projects/agi-engine/",
+              "text": "3D engine in C++20 and Direct3D 12, with computational physics and profiling. An evolving research project; validation status and limitations are documented in the case study."
+            },
+            {
+              "name": "Vale Verde",
+              "path": "projects/vale-verde/",
+              "text": "Independent game built with Rust and WebAssembly, with a playable browser-based 2D version. Experimental HD-2D development takes place on a separate branch."
+            },
+            {
+              "name": "Cerne",
+              "path": "projects/cerne/",
+              "text": "Gameplay Engineering learning platform in development, with real C++ execution, GDB, Docker, and performance experiments. Educational merit and release readiness remain under review."
+            }
+          ],
+          "target": "Senior Software Engineer | Frontend & Full-Stack | Backend Engineer",
+          "filename": "caio-henrique-software-engineer-en.pdf",
+          "title": "Software Engineering"
+        },
+        "gameplay": {
+          "filename": "caio-henrique-gameplay-engineering-en.pdf",
+          "title": "Gameplay Engineering",
+          "target": "Gameplay Engineering | Graphics Engineering | Engine Development",
+          "summary": "Software engineer transitioning into Gameplay Engineering, Graphics Engineering, and engine development. Professional experience is in web applications and financial systems, across a career that began in April 2019, over seven years ago. C++, rendering, and physics are explored through independent projects assisted by AI, without professional employment at game studios. Architecture, integrations, and software quality provide the foundation for this transition.",
+          "skills": [
+            "Independent exploration: C++20, Direct3D 12, computational physics, linear algebra, and rendering.",
+            "Memory and performance: RAII, generational handles, upload arenas, CPU/GPU synchronization, and profiling.",
+            "Other projects: Rust, WebAssembly, GDB, Docker, and procedural geometry in Canvas 2D."
+          ],
+          "projects": [
+            {
+              "name": "AGI Engine",
+              "path": "projects/agi-engine/",
+              "text": "Independent 3D engine in C++20/Direct3D 12. Forward rendering, shadow mapping, transformation and normal matrices. Computational physics with AABB trees, contacts, and a kinematic controller. Memory management uses RAII, generational handles, and dense storage; upload arenas and fences organize CPU/GPU lifetimes. CPU/GPU profiling and memory diagnostics, with historical benchmarks identified. An evolving project with open validation items and limitations documented in the case study."
+            },
+            {
+              "name": "Vale Verde",
+              "path": "projects/vale-verde/",
+              "text": "Independent Rust and WebAssembly game with a playable browser-based 2D version. Gameplay simulation, persistence, and Canvas 2D/Web Audio integration. HD-2D development is experimental and takes place on a separate branch; it is not presented as the public version."
+            },
+            {
+              "name": "Cerne",
+              "path": "projects/cerne/",
+              "text": "Gameplay Engineering learning platform in development. Real C++ execution, GDB debugging, Docker environments, and performance experiments. Documented technical validation does not certify educational merit or release readiness."
+            },
+            {
+              "name": "Computer graphics laboratory",
+              "path": "lab/toroidal-knot/",
+              "text": "Exploration of procedural geometry, linear algebra, coordinate frames, orthographic projection, normals, lighting, and Canvas 2D rasterization. Per-stage measurements document costs and limitations; the renderer is not presented as WebGL or PBR."
+            }
+          ]
+        }
+      }
     }
+  },
+  "linkedin": "https://br.linkedin.com/in/caio-henrique1308",
+  "ownerConfirmation": {
+    "date": "2026-12-08",
+    "source": "ETAPA 11 — COMPLEMENTO PROFISSIONAL CONFIRMADO; mensagem direta do proprietário",
+    "available": true,
+    "desiredRoles": [
+      "Senior Frontend Engineer",
+      "Senior Full-Stack Engineer",
+      "Senior Software Engineer",
+      "Backend Engineer",
+      "Gameplay Engineer"
+    ],
+    "careerStart": "2019-04",
+    "employmentBeforeCareerStart": false,
+    "completedAcademicDegree": false,
+    "english": "Advanced, self-reported",
+    "portuguese": "Native",
+    "experienceWording": "More than seven years of career history since April 2019; not a sum of time employed."
   }
 }

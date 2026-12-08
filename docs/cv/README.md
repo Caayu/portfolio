@@ -1,27 +1,34 @@
-# Currículos candidatos PT-BR / EN-US
+# Quatro currículos candidatos - fonte e reprodução
 
-Estado: conclusão técnica da Etapa 11; aprovação editorial do proprietário pendente. Não publicar automaticamente. Os PDFs em `assets/cv/` estão preparados somente na branch `feat/portfolio-v2`.
+Estado: complemento da Etapa 11 concluído tecnicamente; aprovação editorial integral do proprietário pendente. Somente na branch `feat/portfolio-v2`, sem publicação.
 
-## Atualização e geração
+## Arquivos gerados em assets/cv
 
-`content.json` é a fonte editorial editável dos dois idiomas. `generate.py` define o layout e gera duas páginas A4 por idioma, com quebra após RD. Não editar o PDF diretamente. Empresas, cargos e períodos vieram das homes aprovadas em `855e51c70fce67daea04c0d9e11c1b9f7a07c0b2`; detalhes e limites em [CV_CONTENT_REVIEW](../evidence/etapa-11/CV_CONTENT_REVIEW.md).
+| Direcionamento | Português brasileiro | Inglês americano |
+| --- | --- | --- |
+| Software Engineering | caio-henrique-software-engineer-pt.pdf | caio-henrique-software-engineer-en.pdf |
+| Gameplay Engineering | caio-henrique-gameplay-engineering-pt.pdf | caio-henrique-gameplay-engineering-en.pdf |
 
-Requer Python e as versões em `requirements.txt`. ReportLab gera; pypdf e pdfplumber validam. No ambiente desta entrega foram usados os pacotes já disponíveis no runtime do Codex, sem instalar dependências no site.
+Todos têm duas páginas A4. Os dois nomes legados da primeira entrega foram retirados dos assets e das homes; a entrega anterior permanece no histórico Git (`d7ebb7d`). Não houve publicação desses downloads.
 
-Na raiz do repositório:
+## Modelo compartilhado
+
+`content.json` contém contatos e confirmações do proprietário, um registro canônico das 12 experiências por idioma, disponibilidade e idiomas compartilhados. Cada idioma tem duas variantes editoriais: Software e Gameplay. A variante Gameplay usa resumos compactos dos vínculos; não duplica cargos, empresas ou datas. `generate.py` compartilha tipografia, margens, cabeçalho, links, experiências, idiomas e rodapé.
+
+Software: resumo/competências e cinco vínculos na primeira página; demais vínculos, três projetos complementares e idiomas na segunda. Gameplay: transição, investigação independente, quatro projetos e idiomas na primeira; os 12 vínculos profissionais compactos na segunda. Links localizados para estudos e laboratório, além de e-mail, GitHub, portfólio e LinkedIn em todos.
+
+Na raiz do repositório, com Python e as dependências fixadas em `requirements.txt`:
 
 ```powershell
 python -m pip install -r docs/cv/requirements.txt
 python docs/cv/generate.py
 python docs/evidence/etapa-11/tools/validate_pdf.py
-pdftoppm -scale-to 1400 -png assets/cv/caio-henrique-pt-br.pdf docs/evidence/etapa-11/cv-pt-br
-pdftoppm -scale-to 1400 -png assets/cv/caio-henrique-en-us.pdf docs/evidence/etapa-11/cv-en-us
 ```
 
-O gerador resolve caminhos a partir do próprio arquivo. Usa Helvetica padrão PDF, texto real e links anotados; não requer fontes externas nem rasterização. Metadados invariantes permitem reprodução byte a byte nas versões fixadas. Conferir as quatro imagens após qualquer edição e manter ambas as traduções coerentes. Se o conteúdo aumentar, rever a paginação; o validador exige duas páginas e leitura sequencial.
+O validador regenera e compara bytes, verifica duas páginas por PDF, texto/ordem em pypdf e pdfplumber, cargos/períodos, contatos e links, e renderiza as oito páginas com `pdftoppm` (Poppler). Resultados em `docs/evidence/etapa-11/complemento/`. Inspecionar todas as imagens após qualquer edição relevante.
 
-`.gitattributes` trata os PDFs como binários para impedir conversão LF/CRLF em checkouts. Os bytes preparados para commit foram conferidos contra os arquivos validados.
+Usa Helvetica padrão PDF, sem fontes externas ou rasterização do texto. `.gitattributes` trata os PDFs como binários para evitar conversão LF/CRLF. Metadados invariantes e versões fixadas permitem reprodução byte a byte. Nenhuma dependência adicionada ao runtime do site.
 
-A estrutura favorece extração simples, mas não constitui certificação ATS universal nem PDF/UA. Os arquivos não têm estrutura de tags para acessibilidade. Não foram testados em serviços de recrutamento ou leitor de tela.
+Uma coluna e texto selecionável favorecem extração, sem alegação de certificação ATS universal ou PDF/UA. PDFs sem tags, sem teste em ATS comercial/leitor de tela. URLs de portfólio/estudos são destinos canônicos futuros verificados localmente, sem comprovar publicação.
 
-Os links de portfólio/estudos usam as URLs canônicas futuras. Os destinos foram conferidos localmente sob `/portfolio/`; isso não confirma publicação em produção.
+[Confirmações autorizadas](../evidence/etapa-11/complemento/OWNER_CONFIRMATIONS.md), [revisão editorial](../evidence/etapa-11/CV_CONTENT_REVIEW.md) e [validação](../evidence/etapa-11/complemento/README.md).
