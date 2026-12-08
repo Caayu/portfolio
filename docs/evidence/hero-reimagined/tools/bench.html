@@ -1,0 +1,27 @@
+<!doctype html><meta charset="utf-8"><title>bench</title>
+<style>html,body{margin:0;background:#10110f;height:100%}canvas{display:block;width:100vw;height:100vh}</style>
+<canvas id="c"></canvas>
+<script type="module">
+import {createCore} from '/hero/core.js';
+const q=new URLSearchParams(location.search), n=(k,d)=>q.has(k)?+q.get(k):d;
+const canvas=document.querySelector('#c');
+const core=createCore(canvas,{profile:true});
+window.core=core;
+if(!core){document.body.textContent='no webgl2';}
+else{
+  core.cfg.yaw=n('yaw',.6);core.cfg.pitch=n('pitch',.5);core.cfg.fov=n('fov',0);core.cfg.drift=n('drift',.2);
+  core.target.explode=n('e',1);core.target.wire=n('wire',0);core.target.focus=n('focus',-1);
+  const fit=()=>core.resize(innerWidth,innerHeight,devicePixelRatio,innerWidth*n('fx',.1),innerHeight*n('fy',.06),innerWidth*n('fw',.8),innerHeight*n('fh',.88));
+  fit();addEventListener('resize',fit);
+  core.frame.floor=n('floor',1)>0;
+  if(q.has('t')){ // deterministic still: advance the cycle clock to t seconds in fixed steps
+    core.settle();const T=n('t',0);for(let t=0;t<T;t+=1/60)core.tick(1/60,true);
+    core.tick(0,true);core.render();window.ready=true;
+  } else {
+    if(q.has('intro'))core.startIntro(n('intro',1.5));
+    let last=performance.now();
+    const loop=now=>{core.tick((now-last)/1000,true);last=now;core.render();window.ready=true;requestAnimationFrame(loop)};
+    requestAnimationFrame(loop);
+  }
+}
+</script>

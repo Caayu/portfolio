@@ -1,0 +1,82 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>mock</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+@font-face{font-family:"Barlow Condensed";src:url("/assets/poster.ttf");font-style:italic;font-weight:900}
+@font-face{font-family:"Space Grotesk";src:url("/assets/space.ttf");font-weight:300 700}
+@font-face{font-family:"IBM Plex Mono";src:url("/assets/mono.ttf");font-weight:500}
+:root{--black:#10110f;--white:#f4f1e7;--sub:#c2c2b7;--line:#44463d;--lime:#c5fa36;--pink:#ff338e;--yellow:#f5db36;
+--display:"Barlow Condensed",sans-serif;--body:"Space Grotesk",sans-serif;--mono:"IBM Plex Mono",monospace}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--black);color:var(--white);font:400 16px/1.55 var(--body);overflow:hidden}
+p,h1{margin:0}
+.top{height:74px;border-bottom:1px solid #373933;display:flex;align-items:center;gap:2rem;padding:0 5.5%;font-weight:550;font-size:.97rem}
+.top b{font:italic 900 2.05rem/1 var(--display);text-transform:uppercase;margin-right:auto}.top b i{color:var(--lime);font-style:normal}
+.top em{font:500 .75rem var(--mono);font-style:normal}.top span{border:1px solid #8aa24a;color:var(--lime);padding:.45rem .95rem;font-weight:700}
+.hero{position:relative;height:calc(100% - 74px);overflow:hidden}
+canvas{position:absolute;inset:0;width:100%;height:100%}
+h1{font:italic 900 10rem/.77 var(--display);text-transform:uppercase;letter-spacing:-.035em}
+h1 .l2{color:var(--lime)}h1 i{color:var(--pink);font-style:inherit}
+.mono{font:500 .76rem/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.avail{color:var(--sub)}.avail::before{content:"";display:inline-block;width:.46rem;height:.46rem;background:var(--lime);margin-right:.55rem}
+.role{font-weight:650;font-size:1.55rem;letter-spacing:-.035em;line-height:1.2}
+.sig{color:var(--lime);display:flex;align-items:center;gap:.6rem}.sig::before{content:"";width:1.75rem;height:2px;background:var(--pink)}.sig i{color:var(--pink);font-style:normal}
+.sum{color:var(--sub);max-width:31rem;border-left:1px solid var(--line);padding-left:1rem;font-size:1.02rem}.sum p+p{margin-top:.6rem}
+.cta{display:flex;gap:.75rem;align-items:center;font-weight:700;font-size:.97rem}.cta a{min-height:3rem;display:inline-flex;align-items:center;padding:.6rem 1.12rem;border:1px solid #727468}
+.cta a:first-child{background:var(--lime);color:var(--black);border-color:var(--lime);clip-path:polygon(0 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%)}
+.cta u{text-decoration-color:var(--pink);text-decoration-thickness:2px;text-underline-offset:6px;padding-left:.4rem}
+.lab{position:absolute;color:var(--sub);white-space:nowrap}.lab b{color:var(--white);font-weight:500}.lab small{display:block;font:400 .78rem/1.35 var(--body);letter-spacing:0;text-transform:none;color:#9a9b8e;margin-top:.15rem}
+.fig{position:absolute;color:#8d8f80}
+.bar{position:absolute;left:0;right:0;bottom:0;height:5px;background:var(--lime);clip-path:polygon(0 0,33% 0,calc(33% + 5px) 65%,100% 65%,100% 100%,0 100%)}
+/* ── A: Pilha ── */
+body.a .txt{position:absolute;left:5.5%;top:5.2%;z-index:3}
+body.a h1{font-size:16.2vw;margin:.9rem 0 0 -.02em;position:relative}
+body.a h1 .l1,body.a h1 .l2{position:relative;display:block}
+body.a h1 .l1{z-index:1}
+body.a canvas{z-index:2}
+body.a .under{position:absolute;left:5.5%;bottom:7.5%;z-index:3;display:grid;gap:1rem}
+body.a .name{position:absolute;left:5.5%;top:11%;z-index:1}
+body.a .lab{right:5.5%;text-align:left;width:11.5rem;z-index:3}
+/* ── B: Travessia ── */
+body.b h1{position:absolute;left:5.5%;top:4.5%;font-size:17.3vw;white-space:nowrap;z-index:1}
+body.b canvas{z-index:2}
+body.b .avail{position:absolute;left:5.5%;top:3.2%;z-index:3}
+body.b .cols{position:absolute;left:5.5%;right:5.5%;bottom:5%;z-index:3;display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:3rem;align-items:end}
+body.b .lab{z-index:3}
+/* ── C: Emblema ── */
+body.c h1{position:static}
+body.c .l1{position:absolute;left:5.5%;top:6%;font-size:23vw;z-index:1}
+body.c .l2{position:absolute;right:5%;bottom:7%;font-size:21vw;z-index:1}
+body.c canvas{z-index:2}
+body.c .tl{position:absolute;right:5.5%;top:7%;z-index:3;text-align:right;display:grid;gap:.6rem;justify-items:end}
+body.c .bl{position:absolute;left:5.5%;top:47%;z-index:3;display:grid;gap:1rem;max-width:21rem}
+body.c .sum{font-size:.95rem}
+</style>
+<body>
+<div class="top"><b><i>◢</i> Caayu</b><em>PT / EN</em>Projetos&emsp;Experiência&emsp;Tecnologias<span>Contato</span></div>
+<section class="hero" id="hero"></section>
+<script type="module">
+import {createCore} from '/hero/core.js';
+const d=new URLSearchParams(location.search).get('d')||'a';document.body.className=d;
+const hero=document.querySelector('#hero');
+const T={avail:'<p class="mono avail">Disponível para novas oportunidades</p>',
+ role:'<p class="role">Engenheiro de software sênior</p>',sig:'<p class="mono sig"><span>Da interface ao hardware<i>.</i></span></p>',
+ sum:'<div class="sum"><p>Experiência em aplicações web e sistemas financeiros em uma trajetória de mais de sete anos, desde abril de 2019: arquitetura frontend e backend, APIs, integrações bancárias, Pix, multi-tenancy e segurança.</p><p>Em projetos independentes, trabalho mais perto da máquina: computação gráfica, engines, jogos e código de alto desempenho em C++ e Rust.</p></div>',
+ cta:'<div class="cta"><a>Ver projetos</a><a>GitHub</a><u>Contato</u></div>'};
+const names=[['01','Interface','React · TypeScript · Next.js'],['02','Serviços','APIs · Node.js · .NET · GraphQL'],['03','Dados','Kafka · eventos · processamento'],['04','Computação','C++ · Rust · Direct3D 12 · WASM']];
+if(d==='a')hero.innerHTML=`<div class="txt">${T.avail}</div><h1 class="name"><span class="l1">Caio</span><span class="l2" style="position:relative;z-index:1">Henrique<i>.</i></span></h1><canvas></canvas>
+ <div class="under">${T.role}${T.sig}${T.sum}${T.cta}</div><p class="mono fig" style="right:5.5%;bottom:4%;z-index:3">Fig. 00 — Núcleo computacional · WebGL2</p><div class="bar"></div>`;
+if(d==='b')hero.innerHTML=`${T.avail}<h1>Caio <span class="l2">Henrique<i>.</i></span></h1><canvas></canvas>
+ <div class="cols"><div style="display:grid;gap:.9rem">${T.role}${T.sig}</div>${T.sum}<div style="justify-self:end">${T.cta}</div></div><div class="bar"></div>`;
+if(d==='c')hero.innerHTML=`<h1><span class="l1">Caio</span><span class="l2">Henrique<i>.</i></span></h1><canvas></canvas>
+ <div class="tl">${T.avail}${T.role}${T.sig}</div><div class="bl">${T.sum}${T.cta}</div><div class="bar"></div>`;
+const canvas=hero.querySelector('canvas'),core=createCore(canvas),W=hero.clientWidth,H=hero.clientHeight,dpr=devicePixelRatio;
+const labels=names.map(([n,t,s])=>{const e=document.createElement('p');e.className='mono lab';e.innerHTML=`${n}&ensp;<b>${t}</b><small>${s}</small>`;hero.append(e);return e});
+if(d==='a'){core.cfg.yaw=.62;core.cfg.pitch=.5;core.target.leaders=1;core.resize(W,H,dpr,W*.5,H*.03,W*.36,H*.93);}
+if(d==='b'){core.cfg.yaw=.5;core.cfg.pitch=.42;core.cfg.roll=Math.PI/2;core.cfg.unit=W/14.2;core.frame.floor=false;core.resize(W,H,dpr,W*.05,H*.12,W*.92,H*.5);}
+if(d==='c'){core.cfg.yaw=Math.PI/4;core.cfg.pitch=.6155;core.target.explode=.12;core.cfg.zoomAssembled=1;core.cfg.unit=H/10.5;core.resize(W,H,dpr,W*.3,H*.1,W*.4,H*.8);}
+core.settle();for(let t=0;t<7.3;t+=1/60)core.tick(1/60,true);core.tick(0,true);core.render();
+// place labels from projected anchors
+if(d==='a'){labels.forEach((e,l)=>{const y=core.anchors[l*2+1]/dpr;e.style.top=(y-9)+'px';const r=e.getBoundingClientRect(),h=hero.getBoundingClientRect();core.labels[l*2]=(r.left-h.left-10)*dpr;core.labels[l*2+1]=(y)*dpr;});core.render();}
+if(d==='b'){labels.forEach((e,l)=>{const x=W*(.13+l*.235);e.style.left=x+'px';e.style.top=(H*.615)+'px';});}
+if(d==='c'){labels.forEach(e=>e.remove());}
+window.ready=true;
+</script>

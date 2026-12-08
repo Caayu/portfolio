@@ -1,0 +1,97 @@
+[
+ {
+  "viewport": "1440x900",
+  "dpr": 1,
+  "canvasBitmap": [
+   620,
+   430
+  ],
+  "canvasCss": [
+   689.6,
+   478.3
+  ],
+  "devicePxPerBitmapPx": 1.112,
+  "h1Font": "\"Barlow Condensed\"",
+  "h1Size": "138.24px",
+  "heroH": 701,
+  "webgl2": true,
+  "renderer": "ANGLE (AMD, AMD Radeon RX 7700 XT (0x0000747E) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "maxSamples": 8
+ },
+ {
+  "viewport": "1440x900",
+  "dpr": 2,
+  "canvasBitmap": [
+   620,
+   430
+  ],
+  "canvasCss": [
+   689.6,
+   478.3
+  ],
+  "devicePxPerBitmapPx": 2.225,
+  "h1Font": "\"Barlow Condensed\"",
+  "h1Size": "138.24px",
+  "heroH": 701,
+  "webgl2": true,
+  "renderer": "ANGLE (AMD, AMD Radeon RX 7700 XT (0x0000747E) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "maxSamples": 8
+ },
+ {
+  "viewport": "1920x1080",
+  "dpr": 1,
+  "canvasBitmap": [
+   620,
+   430
+  ],
+  "canvasCss": [
+   731.2,
+   507.1
+  ],
+  "devicePxPerBitmapPx": 1.179,
+  "h1Font": "\"Barlow Condensed\"",
+  "h1Size": "159.2px",
+  "heroH": 775,
+  "webgl2": true,
+  "renderer": "ANGLE (AMD, AMD Radeon RX 7700 XT (0x0000747E) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "maxSamples": 8
+ },
+ {
+  "viewport": "2560x1440",
+  "dpr": 1.5,
+  "canvasBitmap": [
+   620,
+   430
+  ],
+  "canvasCss": [
+   731.2,
+   507.1
+  ],
+  "devicePxPerBitmapPx": 1.769,
+  "h1Font": "\"Barlow Condensed\"",
+  "h1Size": "159.2px",
+  "heroH": 775,
+  "webgl2": true,
+  "renderer": "ANGLE (AMD, AMD Radeon RX 7700 XT (0x0000747E) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "maxSamples": 8
+ },
+ {
+  "viewport": "390x844",
+  "dpr": 3,
+  "canvasBitmap": [
+   620,
+   430
+  ],
+  "canvasCss": [
+   351,
+   220.8
+  ],
+  "devicePxPerBitmapPx": 1.698,
+  "h1Font": "\"Barlow Condensed\"",
+  "h1Size": "81.9px",
+  "heroH": 973,
+  "webgl2": true,
+  "renderer": "ANGLE (AMD, AMD Radeon RX 7700 XT (0x0000747E) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "maxSamples": 8
+ }
+]
