@@ -37,7 +37,7 @@ export function createCore(canvas, { detail = 1, profile = false, shadowSize = 2
   const bands = new Float32Array(LAYERS * 4);       // screen rect of each stratum, CSS px (x0, y0, x1, y1)
   const labels = new Float32Array(LAYERS * 2).fill(-1);
 
-  const cfg = { yaw: 0.6, pitch: 0.5, fov: 0, drift: 0.2, zoomAssembled: 1.22, roll: 0, unit: 0 };
+  const cfg = { yaw: 0.6, pitch: 0.5, fov: 0, drift: 0.2, zoomAssembled: 1.22 };
   const target = { explode: 1, wire: 0, focus: -1, yaw: 0, pitch: 0, leaders: 0 };
   const layout = { w: 1, h: 1, scale: 1, fx: 0, fy: 0, fw: 1, fh: 1 };
   let clock = 0, cyclePrev = 0, introT = -1, introDur = 1.5, reveal = 1, unitPx = 60, moving = true;
@@ -138,7 +138,7 @@ export function createCore(canvas, { detail = 1, profile = false, shadowSize = 2
     const e = sp[EXPLODE], yaw = cfg.yaw + sp[YAW], pitch = clamp(cfg.pitch + sp[PITCH], 0.12, 1.2);
     // Fit: the exploded tower fills the frame rectangle; the assembled one is pushed in.
     const fit = Math.min(fh / projectedHeight(1, cfg.pitch), fw / (2 * RADIUS));
-    unitPx = cfg.unit || fit * mix(cfg.zoomAssembled, 1, e);
+    unitPx = fit * mix(cfg.zoomAssembled, 1, e);
     const yTop = mix(BASE_ASSEMBLED[0], BASE_EXPLODED[0], e) + top[0];
     const ty = (yTop - 0.3) / 2;
     const halfH = h / 2 / unitPx, halfW = w / 2 / unitPx;
@@ -149,10 +149,6 @@ export function createCore(canvas, { detail = 1, profile = false, shadowSize = 2
     if (cfg.fov > 0.02) perspective(proj, cfg.fov, w / h, Math.max(0.5, dist - 16), dist + 16);
     else orthographic(proj, halfW, halfH, dist - 16, dist + 16);
     shift(proj, ((fx + fw / 2) / w) * 2 - 1, 1 - ((fy + fh / 2) / h) * 2);
-    if (cfg.roll) {                                     // exploration only: roll the picture plane
-      const c = Math.cos(cfg.roll), s = Math.sin(cfg.roll);
-      for (let k = 0; k < 4; k++) { const x = view[k * 4], y = view[k * 4 + 1]; view[k * 4] = c * x - s * y; view[k * 4 + 1] = s * x + c * y; }
-    }
     multiply(viewProj, proj, view);
     // Studio light fixed to the camera: upper left, slightly towards the viewer.
     let lx = -0.62 * cy + 0.2 * sy, ly = 0.74, lz = 0.62 * sy + 0.2 * cy;

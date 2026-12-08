@@ -1,0 +1,675 @@
+/* Etapa 11.1 — Hero Reimagined.
+   Carregado apenas pelas homes PT/EN. Nenhuma regra daqui alcança os estudos de caso
+   ou o laboratório, que continuam usando style.css, case-study.css e .mesh-*. */
+
+.stage {
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --pop: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --wrap: min(89vw, 85rem);
+  --gutter: calc((100vw - var(--wrap)) / 2);
+  --pt: clamp(1.7rem, 4.2svh, 3.1rem);
+  /* Nome e torre formam um bloco: tudo no palco é medido em unidades do corpo do nome.
+     15,9% da largura útil ou 25,5% da altura visível, o que for menor. */
+  --mast: min(14.15vw, 13.5rem, 25.5svh);
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  background: var(--black);
+}
+.stage::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  z-index: 4;
+  height: 5px;
+  background: var(--lime);
+  clip-path: polygon(0 0, 33% 0, calc(33% + 5px) 65%, 100% 65%, 100% 100%, 0 100%);
+}
+
+/* Marcas de corte nos quatro cantos da prancha: vetoriais, nunca reamostradas. */
+.stage-marks {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  --m: linear-gradient(#3a3c34, #3a3c34) no-repeat;
+  background:
+    var(--m) 5.5% 1.1rem / 0.9rem 1px,
+    var(--m) 5.5% 1.1rem / 1px 0.9rem,
+    var(--m) 94.5% 1.1rem / 0.9rem 1px,
+    var(--m) 94.5% 1.1rem / 1px 0.9rem,
+    var(--m) 5.5% calc(100% - 1.4rem) / 0.9rem 1px,
+    var(--m) 5.5% calc(100% - 1.4rem) / 1px 0.9rem,
+    var(--m) 94.5% calc(100% - 1.4rem) / 0.9rem 1px,
+    var(--m) 94.5% calc(100% - 1.4rem) / 1px 0.9rem;
+}
+
+.stage-inner {
+  position: relative;
+  min-height: clamp(36rem, calc(100svh - 4.65rem), 64rem);
+  padding-block: var(--pt) clamp(2.3rem, 4.8svh, 3.4rem);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 12.75rem;
+  /* nome + cargo + assinatura em cima; resumo + ações no pé; a folga fica entre os dois blocos. */
+  grid-template-rows: auto auto auto minmax(auto, 1fr) auto auto;
+  column-gap: 2rem;
+}
+.stage-inner > * {
+  grid-column: 1;
+  position: relative;
+  z-index: 3;
+}
+
+.stage .availability {
+  display: flex;
+  align-items: center;
+  gap: 0.54rem;
+  color: var(--sub);
+  font: 500 0.76rem/1.3 var(--mono);
+  letter-spacing: 0.065em;
+  text-transform: uppercase;
+}
+.stage .availability i {
+  width: 0.46rem;
+  height: 0.46rem;
+  background: var(--lime);
+}
+
+/* Masthead: o nome fica uma camada atrás da escultura, como o título de uma capa.
+   Em repouso os dois se tocam; quando um estrato gira ou a torre se fecha, ela passa na frente. */
+.stage-inner > .masthead {
+  z-index: 1;
+}
+.masthead {
+  width: max-content;
+  margin: 0.14em 0 0.1em -0.03em;
+  font: italic 900 var(--mast) / 0.765 var(--display);
+  letter-spacing: -0.035em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.masthead span {
+  display: block;
+}
+.masthead .m2 {
+  color: var(--lime);
+}
+.masthead i {
+  display: inline-block;
+  color: var(--pink);
+  font-style: inherit;
+  transform-origin: 30% 88%;
+}
+
+.stage .role {
+  font-weight: 650;
+  font-size: clamp(1.2rem, 1.72vw, 1.68rem);
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+}
+.stage .signature {
+  align-self: start;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 0.6rem;
+  color: var(--lime);
+  font: 500 0.76rem/1.3 var(--mono);
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+.stage .signature::before {
+  content: "";
+  flex: none;
+  width: 1.75rem;
+  height: 2px;
+  background: var(--pink);
+  transform-origin: 0 50%;
+}
+.stage .signature i {
+  color: var(--pink);
+  font-style: normal;
+}
+.stage .summary {
+  /* nunca invade a base da torre, que começa a 3,3 corpos do nome */
+  max-width: min(33.5rem, calc(3.1 * var(--mast)));
+  margin: 1.15rem 0 1.6rem;
+  padding-left: 1rem;
+  border-left: 1px solid var(--line);
+  color: var(--sub);
+  font-size: clamp(0.96rem, 1.08vw, 1.06rem);
+  line-height: 1.55;
+}
+.stage .summary p + p {
+  margin-top: 0.55rem;
+}
+.stage .btn .icon,
+.stage .text-link .icon {
+  transition: transform 0.35s var(--ease);
+}
+.stage .btn:hover .icon,
+.stage .text-link:hover .icon {
+  transform: translate(2px, -2px);
+}
+.stage .btn.primary {
+  transition:
+    background 0.15s,
+    border-color 0.15s,
+    clip-path 0.35s var(--ease);
+}
+.stage .btn.primary:hover {
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 15px), calc(100% - 15px) 100%, 0 100%);
+}
+
+/* Palco da escultura: canvas WebGL2, ou a imagem estática quando ele não existe.
+   O canvas cobre só o que a cena alcança (60% da largura útil): o piso some antes da borda,
+   e a área menor permite desenhar na resolução nativa até em 4K. A torre é enquadrada
+   por .core-frame, posicionado em unidades do nome. */
+.stage-inner > .core {
+  position: absolute;
+  inset: 0 0 0 40%;
+  z-index: 2;
+}
+.core canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: pan-y;
+  cursor: grab;
+  outline: 0;
+}
+.core canvas:active {
+  cursor: grabbing;
+}
+.core-frame,
+.core-focus {
+  position: absolute;
+  left: calc(3.3 * var(--mast) - 0.4 * var(--wrap));
+  top: calc(var(--pt) - 0.55rem);
+  width: calc(1.86 * var(--mast));
+  height: calc(3.5 * var(--mast));
+  pointer-events: none;
+}
+/* A imagem estática inclui o piso ao redor da torre: 1,6 × a largura e 1,12 × a altura do quadro. */
+.core-still {
+  position: absolute;
+  left: calc(2.742 * var(--mast) - 0.4 * var(--wrap));
+  top: calc(var(--pt) - 0.55rem);
+  width: calc(2.976 * var(--mast));
+  height: calc(3.92 * var(--mast));
+  pointer-events: none;
+}
+.core-focus {
+  border: 1px dashed var(--lime);
+  opacity: 0;
+}
+.core canvas:focus-visible + .core-focus {
+  opacity: 1;
+}
+.core-still {
+  max-width: none;
+  object-fit: contain;
+  object-position: 50% 0;
+}
+
+/* Legendas dos quatro domínios: chamadas de prancha ligadas à escultura por fios. */
+.stage-inner > .core-layers {
+  grid-column: 2;
+  grid-row: 1 / 7;
+}
+.core-layers {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.core-layers li {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: var(--y, 50%);
+  transform: translateY(-0.62rem);
+}
+/* Altura de repouso de cada estrato na vista explodida, em unidades do nome. São os mesmos
+   números que hero.js calcula (core.restY): com ou sem script, a legenda nasce no lugar. */
+.core-layers li:nth-child(1) { --y: calc(0.785 * var(--mast) - 0.55rem); --tint: var(--white); --i: 0; }
+.core-layers li:nth-child(2) { --y: calc(1.5442 * var(--mast) - 0.55rem); --tint: var(--lime); --i: 1; }
+.core-layers li:nth-child(3) { --y: calc(2.1686 * var(--mast) - 0.55rem); --tint: var(--yellow); --i: 2; }
+.core-layers li:nth-child(4) { --y: calc(2.8876 * var(--mast) - 0.55rem); --tint: var(--pink); --i: 3; }
+.core-layer {
+  display: block;
+  width: 100%;
+  padding: 0.2rem 0 0.35rem 0.1rem;
+  border: 0;
+  background: none;
+  text-align: left;
+  color: var(--sub);
+  font: 500 0.74rem/1.3 var(--mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: default;
+}
+button.core-layer {
+  cursor: pointer;
+}
+.core-layer b {
+  margin-left: 0.5em;
+  font-weight: 500;
+  color: var(--white);
+  transition: color 0.2s;
+}
+.core-layer small {
+  display: block;
+  margin-top: 0.2rem;
+  color: #a2a396;
+  font: 400 0.8rem/1.35 var(--body);
+  letter-spacing: 0;
+  text-transform: none;
+  transition: color 0.2s;
+}
+.core-layer::before {
+  content: "";
+  display: inline-block;
+  width: 0.42rem;
+  height: 0.42rem;
+  margin-right: 0.55em;
+  background: var(--tint);
+  transition: transform 0.3s var(--pop);
+}
+.core-layers li.is-hot .core-layer,
+.core-layer[aria-pressed="true"] {
+  color: var(--white);
+}
+.core-layers li.is-hot .core-layer b,
+.core-layer[aria-pressed="true"] b {
+  color: var(--tint);
+}
+.core-layers li.is-hot .core-layer::before,
+.core-layer[aria-pressed="true"]::before {
+  transform: scale(1.5) rotate(45deg);
+}
+.core-layers li.is-hot small,
+.core-layer[aria-pressed="true"] small {
+  color: var(--white);
+}
+.core-layer:focus-visible {
+  outline-offset: 2px;
+}
+/* Sem o renderizador, um fio curto substitui a chamada desenhada no canvas. */
+.core-layers li::before {
+  content: "";
+  position: absolute;
+  right: 100%;
+  top: 0.62rem;
+  width: 2.4rem;
+  height: 1px;
+  margin-right: 0.6rem;
+  background: #6f7164;
+}
+.stage.is-live .core-layers li::before {
+  display: none;
+}
+
+/* Título da figura no alto da prancha; controles discretos no pé. */
+.stage-inner > .core-title {
+  grid-column: 2;
+  grid-row: 1 / 3;
+  align-self: start;
+  justify-self: end;
+  width: max-content;
+  text-align: right;
+}
+/* Fora do fluxo: os controles aparecem com o script sem empurrar nada. */
+.stage-inner > .core-caption {
+  position: absolute;
+  right: 0;
+  bottom: clamp(1.5rem, 3.4svh, 2.4rem);
+  text-align: right;
+}
+.core-caption {
+  display: grid;
+  justify-items: end;
+  gap: 0.15rem;
+}
+.core-title,
+.core-caption {
+  color: #a2a396;
+  font: 500 0.68rem/1.5 var(--mono);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.core-title b {
+  font-weight: 500;
+  color: var(--white);
+}
+.core-caption a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.75rem;
+  color: var(--sub);
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+.core-caption a:hover,
+.core-controls button:hover {
+  color: var(--lime);
+}
+.core-controls {
+  display: flex;
+  gap: 0 1rem;
+}
+.core-controls button {
+  min-height: 1.75rem;
+  padding: 0.2rem 0.1rem;
+  border: 0;
+  background: none;
+  color: var(--sub);
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+}
+.core-controls button::before {
+  content: "";
+  display: inline-block;
+  width: 0.5rem;
+  height: 0.5rem;
+  margin-right: 0.5em;
+  border: 1px solid currentColor;
+  transition: background 0.2s;
+}
+.core-controls button[aria-pressed="true"]::before {
+  background: var(--lime);
+  border-color: var(--lime);
+}
+.core-controls button:focus-visible {
+  outline-offset: 1px;
+}
+
+/* ── Coreografia de entrada. Só opacidade, transform, clip e sombra de texto: nenhum layout
+      é animado e os links estão ativos desde o primeiro quadro. fill-mode backwards: ao
+      terminar, as propriedades animadas somem e o texto volta a ser texto comum. ── */
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes stage-rise {
+    from { clip-path: inset(-0.12em -0.3em 100% -0.3em); transform: translateY(0.34em) skewY(1.6deg); }
+    to { clip-path: inset(-0.12em -0.3em -0.2em -0.3em); transform: none; }
+  }
+  /* A chapa magenta entra fora de registro e acerta em três passos, como numa prova de impressão. */
+  @keyframes stage-register {
+    from { text-shadow: 0.055em 0.03em 0 var(--pink); }
+    55% { text-shadow: 0.02em 0.012em 0 var(--pink); }
+    to { text-shadow: 0 0 0 transparent; }
+  }
+  @keyframes stage-pop {
+    from { transform: scale(0); }
+    to { transform: none; }
+  }
+  @keyframes stage-in {
+    from { opacity: 0; transform: translateY(0.7rem); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes stage-draw {
+    from { transform: scaleX(0); }
+    to { transform: none; }
+  }
+  .masthead span {
+    animation:
+      stage-rise 0.95s var(--ease) backwards,
+      stage-register 1.05s steps(3, end) backwards;
+  }
+  .masthead .m2 {
+    animation-delay: 0.09s, 0.09s;
+  }
+  .masthead i {
+    animation: stage-pop 0.55s var(--pop) 0.7s backwards;
+  }
+  .stage .availability,
+  .stage .role,
+  .stage .signature,
+  .stage .summary,
+  .stage .actions,
+  .core-title,
+  .core-caption,
+  .stage-marks {
+    animation: stage-in 0.7s var(--ease) backwards;
+  }
+  .stage .availability { animation-delay: 0.05s; }
+  .core-title { animation-delay: 0.2s; }
+  .stage .role { animation-delay: 0.3s; }
+  .stage .signature { animation-delay: 0.38s; }
+  .stage .summary { animation-delay: 0.46s; }
+  .stage .actions { animation-delay: 0.54s; }
+  .core-caption { animation-delay: 0.9s; }
+  .stage .signature::before {
+    animation: stage-draw 0.6s var(--ease) 0.5s backwards;
+  }
+  /* As chamadas entram quando o núcleo termina de abrir (≈ 2,2 s): só CSS, sem depender de
+     classe alguma. Sem script não há abertura para esperar. */
+  @keyframes stage-call {
+    from { opacity: 0; transform: translate(0.8rem, -0.62rem); }
+    to { opacity: 1; transform: translateY(-0.62rem); }
+  }
+  .core-layers li {
+    animation: stage-call 0.6s var(--ease) calc(2.15s + var(--i) * 90ms) backwards;
+  }
+  @media (scripting: none) {
+    .core-layers li { animation-delay: calc(0.5s + var(--i) * 90ms); }
+  }
+  .core-still {
+    animation: stage-in 0.9s var(--ease) 0.2s backwards;
+  }
+  /* O cabeçalho das homes entra junto: a régua desenha e os itens descem um a um. */
+  @keyframes stage-drop {
+    from { opacity: 0; transform: translateY(-0.5rem); }
+    to { opacity: 1; transform: none; }
+  }
+  .topbar .brand,
+  .topbar .language-switch,
+  .topbar #site-nav a,
+  .topbar .nav-contact,
+  .topbar .nav-toggle {
+    animation: stage-drop 0.6s var(--ease) backwards;
+  }
+  .topbar .language-switch { animation-delay: 0.06s; }
+  .topbar #site-nav a:nth-child(1) { animation-delay: 0.1s; }
+  .topbar #site-nav a:nth-child(2) { animation-delay: 0.15s; }
+  .topbar #site-nav a:nth-child(3) { animation-delay: 0.2s; }
+  .topbar .nav-contact,
+  .topbar .nav-toggle { animation-delay: 0.26s; }
+}
+
+/* ── Janelas baixas: o nome cede antes do texto. ── */
+@media (min-width: 1001px) and (max-height: 800px) {
+  .stage {
+    --mast: min(14.15vw, 13.5rem, 22.5svh);
+    --pt: 1.3rem;
+  }
+  .stage-inner { padding-bottom: 2rem; }
+  .stage .summary { max-width: min(38rem, calc(3.1 * var(--mast))); margin-block: 0.8rem 1.1rem; font-size: 0.95rem; }
+}
+@media (min-width: 1001px) and (max-width: 1250px) {
+  .stage-inner { grid-template-columns: minmax(0, 1fr) 10.6rem; column-gap: 1rem; }
+  .core-layer small { font-size: 0.74rem; }
+}
+
+/* ── Até 1000 px: composição própria. A torre corre ao lado do texto, vaza pela margem
+      direita e sobe por trás do fim do nome; as chamadas viram uma legenda em grade. ── */
+@media (max-width: 1000px) {
+  .stage {
+    --wrap: 89vw;
+    --mast: min(21.5vw, 11rem);
+    --pt: 2rem;
+  }
+  .stage-inner {
+    min-height: 0;
+    padding-bottom: 2.6rem;
+    grid-template-columns: minmax(0, 1fr) 44%;
+    grid-template-rows: auto auto auto auto auto 1fr auto auto auto;
+    column-gap: 0;
+  }
+  .stage-inner > .availability,
+  .stage-inner > .masthead,
+  .stage-inner > .core-layers,
+  .stage-inner > .core-title,
+  .stage-inner > .core-caption {
+    grid-column: 1 / -1;
+  }
+  .stage .role { margin-top: 1.5rem; }
+  .stage .summary {
+    max-width: 22.5rem;
+    margin-bottom: 1.4rem;
+  }
+  .stage .actions {
+    grid-row: 6;
+    align-self: end;
+  }
+  .stage-inner > .core {
+    position: relative;
+    inset: auto;
+    grid-column: 2;
+    grid-row: 3 / 7;
+    min-height: 37rem;
+    margin: calc(-0.62 * var(--mast)) calc(-1 * var(--gutter)) 0 -1.5rem;
+  }
+  .core-frame,
+  .core-focus {
+    inset: 0 4% 1% 4%;
+    width: auto;
+    height: auto;
+  }
+  .core-still {
+    inset: 0 -23.6% -10.9% -23.6%;
+    width: 147.2%;
+    height: 110.9%;
+  }
+  .stage-inner > .core-layers {
+    grid-row: 7;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.15rem 1.2rem;
+    margin-top: 1.8rem;
+    padding-top: 0.9rem;
+    border-top: 1px solid var(--line);
+  }
+  .core-layers li {
+    position: static;
+    transform: none;
+  }
+  .core-layers li::before { display: none; }
+  .core-layer { padding: 0.55rem 0; }
+  .core-layer small { font-size: 0.78rem; }
+  .stage-inner > .core-title,
+  .stage-inner > .core-caption {
+    position: relative;
+    inset: auto;
+    justify-self: start;
+    justify-items: start;
+    text-align: left;
+  }
+  .stage-inner > .core-title {
+    grid-row: 8;
+    width: auto;
+    margin-top: 1.5rem;
+  }
+  /* Duas linhas reservadas: a dos controles existe antes de o script mostrá-los. */
+  .stage-inner > .core-caption {
+    grid-row: 9;
+    grid-template-rows: 2.75rem 2.75rem;
+    gap: 0;
+    margin-top: 0.5rem;
+  }
+  .core-controls { grid-row: 1; }
+  .core-caption a { grid-row: 2; }
+  .core-controls button,
+  .core-caption a { min-height: 2.75rem; }
+  .stage-marks { display: none; }
+}
+@media (max-width: 1000px) and (prefers-reduced-motion: no-preference) {
+  @keyframes stage-call-flat {
+    from { opacity: 0; transform: translateY(0.5rem); }
+    to { opacity: 1; transform: none; }
+  }
+  .core-layers li { animation-name: stage-call-flat; }
+}
+@media (max-width: 1000px) and (scripting: none) {
+  .core-caption { grid-template-rows: 2.75rem; }
+  .core-caption a { grid-row: 1; }
+}
+
+/* ── Mobile ── */
+@media (max-width: 760px) {
+  .stage {
+    --wrap: 90vw;
+    --mast: min(24.6vw, 7.6rem);
+    --pt: 1.5rem;
+  }
+  .stage-inner {
+    padding-bottom: 2.1rem;
+    grid-template-columns: minmax(0, 1fr) 43%;
+    grid-template-rows: auto auto auto auto 1fr auto auto auto auto;
+  }
+  .stage .availability {
+    font-size: 0.73rem;
+    letter-spacing: 0.04em;
+  }
+  .stage .summary p + p { margin-top: 0.45rem; }
+  .stage .role {
+    margin-top: 1.15rem;
+    max-width: 9.5rem;
+    font-size: 1.22rem;
+  }
+  .stage .signature {
+    align-items: flex-start;
+    max-width: 10.5rem;
+    margin-top: 0.75rem;
+    line-height: 1.5;
+  }
+  .stage .signature::before { margin-top: 0.52rem; }
+  .stage .actions {
+    grid-row: 5;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.6rem;
+  }
+  .stage .actions .btn {
+    min-width: 9.6rem;
+    justify-content: flex-start;
+  }
+  .stage-inner > .core {
+    grid-row: 3 / 6;
+    min-height: 25.5rem;
+    margin: -3.2rem calc(-1 * var(--gutter)) 0 -2.4rem;
+  }
+  .core-frame,
+  .core-focus { inset: 0 3% 1% 3%; }
+  .core-still {
+    inset: 0 -25.2% -10.9% -25.2%;
+    width: 150.4%;
+  }
+  .stage-inner > .core-layers {
+    grid-row: 6;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.15rem 1rem;
+    margin-top: 1.5rem;
+  }
+  .stage-inner > .summary {
+    grid-column: 1 / -1;
+    grid-row: 7;
+    max-width: none;
+    margin: 1.1rem 0 0;
+    padding-left: 0.85rem;
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+  .stage-inner > .core-title { margin-top: 1.4rem; }
+}
+@media (max-width: 380px) {
+  .stage .role { font-size: 1.12rem; }
+  .stage .summary { font-size: 0.92rem; padding-left: 0.7rem; }
+  .stage-inner > .core { min-height: 23rem; margin-left: -2rem; }
+  .stage .actions .btn { min-width: 8.6rem; }
+}
+/* Sem JavaScript: a imagem estática ocupa o palco e as chamadas ficam fixas. */
+@media (scripting: none) {
+  .core-controls { display: none; }
+}

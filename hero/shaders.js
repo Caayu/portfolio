@@ -179,10 +179,9 @@ void main() {
   float w = min(uLine, 0.2 * min(facePx.x, facePx.y));
   float e = uRound > 0.5 && an.y < 0.5 ? edge.y : min(edge.x, edge.y);
   float ink = 1.0 - smoothstep(w - 0.6, w + 0.6, e);
-  if (uRound > 0.5 && an.y < 0.5) {
-    float ndv = abs(dot(N, V));
-    ink = max(ink, 1.0 - smoothstep(0.0, 1.0, ndv / max(fwidth(ndv) * uLine * 1.1, 1e-5) - 0.4));
-  }
+  // Cylinder silhouettes. The derivative is taken outside the branch: it must be defined everywhere.
+  float ndv = abs(dot(N, V)), ndvW = fwidth(ndv);
+  if (uRound > 0.5 && an.y < 0.5) ink = max(ink, 1.0 - smoothstep(0.0, 1.0, ndv / max(ndvW * uLine * 1.1, 1e-5) - 0.4));
 
   int fillI = int(vC.x + 0.5), lineI = int(vC.y + 0.5);
   float style = vC.z;

@@ -31,9 +31,15 @@
     <link rel="canonical" href="https://caayu.github.io/portfolio/en/" />
     <title>Caio Henrique — Software Engineering</title>
     <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="../style.css?v=hero-core" />
+    <link rel="stylesheet" href="../style.css?v=11.1" />
+    <link rel="stylesheet" href="../hero/hero.css?v=11.1" />
     <script type="module" src="../app.js?v=cv-11"></script>
-    <script type="module" src="../nucleo.js"></script>
+    <script type="module" src="../hero/hero.js?v=11.1"></script>
+    <link rel="modulepreload" href="../hero/core.js" />
+    <link rel="modulepreload" href="../hero/sculpture.js" />
+    <link rel="modulepreload" href="../hero/renderer.js" />
+    <link rel="modulepreload" href="../hero/shaders.js" />
+    <link rel="modulepreload" href="../hero/math.js" />
   
     <link rel="alternate" hreflang="pt-BR" href="https://caayu.github.io/portfolio/" />
     <link rel="alternate" hreflang="en-US" href="https://caayu.github.io/portfolio/en/" />
@@ -120,92 +126,80 @@
       </div>
     </header>
     <main id="conteudo">
-      <section class="hero" aria-labelledby="nome">
-        <div class="wrap hero-inner">
-          <div class="intro">
-            <p class="availability">
-              <i aria-hidden="true"></i>Available for new opportunities
+      <section class="stage" aria-labelledby="nome" data-hero>
+        <div class="stage-marks" aria-hidden="true"></div>
+        <div class="wrap stage-inner">
+          <p class="availability">
+            <i aria-hidden="true"></i>Available for new opportunities
+          </p>
+          <h1 id="nome" class="masthead" aria-label="Caio Henrique">
+            <span class="m1">Caio</span
+            ><span class="m2">Henrique<i aria-hidden="true">.</i></span>
+          </h1>
+          <p class="role">Senior Software Engineer</p>
+          <p class="signature">
+            <span>From interface to hardware<i aria-hidden="true">.</i></span>
+          </p>
+          <div class="summary">
+            <p>
+              Experience in web applications and financial systems across a career that began in April 2019, over seven years ago: frontend and backend architecture, APIs, banking integrations, Pix, multi-tenant systems, and security.
             </p>
-            <h1 id="nome" aria-label="Caio Henrique">
-              Caio<br /><span>Henrique</span><i aria-hidden="true">.</i>
-            </h1>
-            <p class="role">Senior Software Engineer</p>
-            <p class="signature">
-              <span>From interface to hardware<i aria-hidden="true">.</i></span>
+            <p>
+              In my independent projects, I work closer to the machine: computer graphics, engines, games, and high-performance code in C++ and Rust.
             </p>
-            <div class="summary">
-              <p>
-                Experience in web applications and financial systems across a career that began in April 2019, over seven years ago: frontend and backend architecture, APIs, banking integrations, Pix, multi-tenant systems, and security.
-              </p>
-              <p>
-                In my independent projects, I work closer to the machine: computer graphics, engines, games, and high-performance code in C++ and Rust.
-              </p>
-            </div>
-            <div class="actions">
-              <a class="btn primary" href="#projetos"
-                ><svg class="icon"><use href="#grid" /></svg>View projects</a
-              ><a class="btn secondary" href="https://github.com/Caayu"
-                ><svg class="icon"><use href="#git" /></svg>GitHub</a
-              ><a class="text-link" href="#contato"
-                ><svg class="icon"><use href="#mail" /></svg>Contact</a
-              >
-            </div>
           </div>
-          <figure class="mesh-study core-study">
-            <div class="mesh-stage">
-              <img
-                class="mesh-still"
-                src="../assets/nucleo-computacional.webp"
-                width="620"
-                height="430"
-                alt="An exploded computational core: four layers of magenta halftone plates, traces and blocks within lime rings."
-              />
-              <canvas
-                id="mesh-canvas"
-                width="620"
-                height="430"
-                tabindex="0"
-                hidden
-                aria-label="3D computational core"
-                aria-describedby="mesh-layers mesh-help"
-              ></canvas>
+          <div class="actions">
+            <a class="btn primary" href="#projetos"
+              ><svg class="icon"><use href="#grid" /></svg>View projects</a
+            ><a class="btn secondary" href="https://github.com/Caayu"
+              ><svg class="icon"><use href="#git" /></svg>GitHub</a
+            ><a class="text-link" href="#contato"
+              ><svg class="icon"><use href="#mail" /></svg>Contact</a
+            >
+          </div>
+          <div
+            class="core"
+            data-still="../hero/core-still.webp"
+            data-still-width="1100"
+            data-still-height="1449"
+          >
+            <canvas
+              tabindex="0"
+              hidden
+              aria-label="3D computational core: a tower of four strata — interface, services, data and computation — threaded by a lime conductor."
+              aria-describedby="core-help"
+            ></canvas>
+            <span class="core-focus" aria-hidden="true"></span>
+            <span class="core-frame" aria-hidden="true"></span>
+            <noscript
+              ><img
+                class="core-still"
+                src="../hero/core-still.webp"
+                width="1100"
+                height="1449"
+                alt="Computational core in exploded view: a tower of four strata — interface, services, data and computation — threaded by a lime conductor."
+            /></noscript>
+          </div>
+          <ol class="core-layers" aria-label="Strata of the computational core">
+            <li><span class="core-layer"><span>01</span><b>Interface</b><small>React · TypeScript · Next.js</small></span></li>
+            <li><span class="core-layer"><span>02</span><b>Services</b><small>APIs · Node.js · .NET · GraphQL</small></span></li>
+            <li><span class="core-layer"><span>03</span><b>Data</b><small>Kafka · events · processing</small></span></li>
+            <li><span class="core-layer"><span>04</span><b>Computation</b><small>C++ · Rust · Direct3D 12 · WebAssembly</small></span></li>
+          </ol>
+          <p class="core-title">
+            Fig. 00 — <b>Computational core</b><br /><span data-core-live="WebGL2 · GLSL · {n} instances">Four strata · exploded view</span>
+          </p>
+          <div class="core-caption">
+            <div class="core-controls" role="group" aria-label="Core view" hidden>
+              <button type="button" data-core="explode" aria-pressed="true">Exploded</button
+              ><button type="button" data-core="wire" aria-pressed="false">Mesh</button
+              ><button type="button" data-core="motion" aria-pressed="true">Motion</button>
             </div>
-            <figcaption>
-              <div class="mesh-label">
-                <span class="registration-mark" aria-hidden="true"></span
-                ><span
-                  >Computational <b>core</b
-                  ><small class="mesh-hint" hidden
-                    >Drag to rotate</small
-                  ></span
-                >
-              </div>
-              <div
-                class="mesh-modes"
-                role="group"
-                aria-label="Geometry view"
-                hidden
-              >
-                <button type="button" data-mode="print" aria-pressed="true">
-                  Halftone</button
-                ><button type="button" data-mode="exploded" aria-pressed="false">
-                  Exploded</button
-                ><button type="button" data-mode="compact" aria-pressed="false">
-                  Compact</button
-                ><button type="button" data-mode="wire" aria-pressed="false">
-                  Wireframe
-                </button>
-              </div>
-            </figcaption>
-            <p id="mesh-layers" class="core-layers">Interface → services → data → computation.</p>
-            <div class="mesh-details">
-              <a href="lab/toroidal-knot/">Torus knot study <span aria-hidden="true">↗</span></a>
-              <button type="button" data-mesh-reset hidden>Reset orientation</button>
-            </div>
-            <p id="mesh-help" class="sr-only">
-              Drag the figure or use the arrow keys to rotate it. Press Home to restore the initial orientation.
+            <a href="lab/toroidal-knot/">Torus knot study <span aria-hidden="true">↗</span></a>
+            <p id="core-help" class="sr-only">
+              Drag the figure or use the arrow keys to rotate it. Enter or Space toggles between the assembled and exploded views; keys 1 to 4 highlight a stratum; Esc clears the highlight; Home restores the initial position.
             </p>
-          </figure>
+          </div>
         </div>
       </section>
       <section
