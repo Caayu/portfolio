@@ -1,0 +1,384 @@
+{
+  "date": "2026-12-08T15:45:17.145Z",
+  "os": "Windows_NT 10.0.26300 x64",
+  "node": "v24.12.0",
+  "chromeFlags": "--headless --enable-gpu --ignore-gpu-blocklist",
+  "runsPerProfile": 3,
+  "results": [
+    {
+      "label": "after-pt",
+      "url": "http://localhost:5491/portfolio/",
+      "profile": "mobile",
+      "median": {
+        "performance": 97,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100,
+        "lcp": 1124.7816,
+        "fcp": 1124.7816,
+        "cls": 0,
+        "tbt": 202,
+        "speedIndex": 1153.2674603349742,
+        "bytes": 279009,
+        "requests": 18
+      },
+      "runs": [
+        {
+          "i": 0,
+          "scores": {
+            "performance": 97,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0,
+          "lcp": 1116.8893,
+          "fcp": 1116.8893,
+          "tbt": 202,
+          "speedIndex": 1192.0204622767574,
+          "bytes": 279009,
+          "requests": 18,
+          "lcpElement": "section.stage > div.wrap > h1#nome > span.m2",
+          "shifts": [],
+          "failedAudits": [],
+          "warnings": []
+        },
+        {
+          "i": 1,
+          "scores": {
+            "performance": 96,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0,
+          "lcp": 1128.2238,
+          "fcp": 1128.2238,
+          "tbt": 216,
+          "speedIndex": 1153.2674603349742,
+          "bytes": 279009,
+          "requests": 18,
+          "lcpElement": "section.stage > div.wrap > h1#nome > span.m2",
+          "shifts": [],
+          "failedAudits": [],
+          "warnings": []
+        },
+        {
+          "i": 2,
+          "scores": {
+            "performance": 97,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0,
+          "lcp": 1124.7816,
+          "fcp": 1124.7816,
+          "tbt": 189,
+          "speedIndex": 1124.7816,
+          "bytes": 279009,
+          "requests": 18,
+          "lcpElement": "section.stage > div.wrap > h1#nome > span.m2",
+          "shifts": [],
+          "failedAudits": [],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "label": "after-pt",
+      "url": "http://localhost:5491/portfolio/",
+      "profile": "desktop",
+      "median": {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100,
+        "lcp": 464.0164,
+        "fcp": 464.0164,
+        "cls": 0.009737610141279891,
+        "tbt": 54,
+        "speedIndex": 534.5554461420872,
+        "bytes": 318841,
+        "requests": 19
+      },
+      "runs": [
+        {
+          "i": 0,
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.009737610141279891,
+          "lcp": 470.7762,
+          "fcp": 470.7762,
+          "tbt": 54,
+          "speedIndex": 528.8436242354594,
+          "bytes": 318841,
+          "requests": 19,
+          "lcpElement": "section.stage > div.wrap > h1#nome > span.m2",
+          "shifts": [
+            {
+              "score": 0.00849,
+              "node": "section.stage > div.wrap > h1#nome > span.m2"
+            },
+            {
+              "score": 0.001247,
+              "node": "main#conteudo > section.stage > div.wrap > div.core-caption"
+            }
+          ],
+          "failedAudits": [],
+          "warnings": []
+        },
+        {
+          "i": 1,
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.009737610141279891,
+          "lcp": 464.0164,
+          "fcp": 464.0164,
+          "tbt": 54,
+          "speedIndex": 534.5554461420872,
+          "bytes": 318841,
+          "requests": 19,
+          "lcpElement": "section.stage > div.wrap > h1#nome > span.m2",
+          "shifts": [
+            {
+              "score": 0.00849,
+              "node": "section.stage > div.wrap > h1#nome > span.m2"
+            },
+            {
+              "score": 0.001247,
+              "node": "main#conteudo > section.stage > div.wrap > div.core-caption"
+            }
+          ],
+          "failedAudits": [],
+          "warnings": []
+        },
+        {
+          "i": 2,
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.009737610141279891,
+          "lcp": 460.221,
+          "fcp": 460.221,
+          "tbt": 53,
+          "speedIndex": 540.0383517139155,
+          "bytes": 318841,
+          "requests": 19,
+          "lcpElement": "section.stage > div.wrap > h1#nome > span.m2",
+          "shifts": [
+            {
+              "score": 0.00849,
+              "node": "section.stage > div.wrap > h1#nome > span.m2"
+            },
+            {
+              "score": 0.001247,
+              "node": "main#conteudo > section.stage > div.wrap > div.core-caption"
+            }
+          ],
+          "failedAudits": [],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "label": "after-en",
+      "url": "http://localhost:5491/portfolio/en/",
+      "profile": "mobile",
+      "median": {
+        "performance": 97,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100,
+        "lcp": 1118.4135,
+        "fcp": 1118.4135,
+        "cls": 0,
+        "tbt": 190,
+        "speedIndex": 1148.2226042160823,
+        "bytes": 278585,
+        "requests": 18
+      },
+      "runs": [
+        {
+          "i": 0,
+          "scores": {
+            "performance": 97,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0,
+          "lcp": 1125.0582,
+          "fcp": 1125.0582,
+          "tbt": 190,
+          "speedIndex": 1148.2226042160823,
+          "bytes": 278585,
+          "requests": 18,
+          "lcpElement": "section.stage > div.wrap > h1#nome > span.m2",
+          "shifts": [],
+          "failedAudits": [],
+          "warnings": []
+        },
+        {
+          "i": 1,
+          "scores": {
+            "performance": 97,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0,
+          "lcp": 1118.4135,
+          "fcp": 1118.4135,
+          "tbt": 207,
+          "speedIndex": 1133.2183636928212,
+          "bytes": 278585,
+          "requests": 18,
+          "lcpElement": "section.stage > div.wrap > h1#nome > span.m2",
+          "shifts": [],
+          "failedAudits": [],
+          "warnings": []
+        },
+        {
+          "i": 2,
+          "scores": {
+            "performance": 97,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.01012949539447401,
+          "lcp": 1117.3674,
+          "fcp": 1117.3674,
+          "tbt": 185,
+          "speedIndex": 1167.9262810648356,
+          "bytes": 278585,
+          "requests": 18,
+          "lcpElement": "section.stage > div.wrap > h1#nome > span.m2",
+          "shifts": [
+            {
+              "score": 0.010129,
+              "node": "section.stage > div.wrap > h1#nome > span.m2"
+            }
+          ],
+          "failedAudits": [],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "label": "after-en",
+      "url": "http://localhost:5491/portfolio/en/",
+      "profile": "desktop",
+      "median": {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100,
+        "lcp": 455.7673,
+        "fcp": 455.7673,
+        "cls": 0.016579821920170316,
+        "tbt": 71,
+        "speedIndex": 557.5793970827287,
+        "bytes": 318417,
+        "requests": 19
+      },
+      "runs": [
+        {
+          "i": 0,
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.009577858241386648,
+          "lcp": 463.97180000000003,
+          "fcp": 463.97180000000003,
+          "tbt": 71,
+          "speedIndex": 605.1688235932392,
+          "bytes": 318417,
+          "requests": 19,
+          "lcpElement": "section.stage > div.wrap > h1#nome > span.m2",
+          "shifts": [
+            {
+              "score": 0.008496,
+              "node": "section.stage > div.wrap > h1#nome > span.m2"
+            },
+            {
+              "score": 0.001082,
+              "node": "main#conteudo > section.stage > div.wrap > div.core-caption"
+            }
+          ],
+          "failedAudits": [],
+          "warnings": []
+        },
+        {
+          "i": 1,
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.016579821920170316,
+          "lcp": 455.7673,
+          "fcp": 455.7673,
+          "tbt": 74,
+          "speedIndex": 546.5129242029367,
+          "bytes": 318417,
+          "requests": 19,
+          "lcpElement": "section.stage > div.wrap > h1#nome > span.m2",
+          "shifts": [
+            {
+              "score": 0.016553,
+              "node": "section.stage > div.wrap > h1#nome > span.m2"
+            },
+            {
+              "score": 0.000027,
+              "node": "body > header#inicio > div.wrap > nav#site-nav"
+            }
+          ],
+          "failedAudits": [],
+          "warnings": []
+        },
+        {
+          "i": 2,
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.01698572044215887,
+          "lcp": 448.4229,
+          "fcp": 448.4229,
+          "tbt": 70,
+          "speedIndex": 557.5793970827287,
+          "bytes": 318417,
+          "requests": 19,
+          "lcpElement": "section.stage > div.wrap > h1#nome > span.m2",
+          "shifts": [
+            {
+              "score": 0.016986,
+              "node": "section.stage > div.wrap > h1#nome > span.m2"
+            }
+          ],
+          "failedAudits": [],
+          "warnings": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,764 @@
+{
+  "date": "2026-12-08T15:43:38.566Z",
+  "os": "Windows_NT 10.0.26300 x64",
+  "node": "v24.12.0",
+  "chromeFlags": "--headless --disable-gpu",
+  "runsPerProfile": 3,
+  "results": [
+    {
+      "label": "before-pt",
+      "url": "http://localhost:5490/portfolio/",
+      "profile": "mobile",
+      "median": {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100,
+        "lcp": 1499.5339,
+        "fcp": 974.5338999999999,
+        "cls": 0.005749645367805154,
+        "tbt": 0,
+        "speedIndex": 976.3982000000001,
+        "bytes": 310743,
+        "requests": 15
+      },
+      "runs": [
+        {
+          "i": 0,
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.005749645367805154,
+          "lcp": 1501.3982,
+          "fcp": 976.3982000000001,
+          "tbt": 0,
+          "speedIndex": 976.3982000000001,
+          "bytes": 310743,
+          "requests": 15,
+          "lcpElement": "div.wrap > figure.mesh-study > div.mesh-stage > img.mesh-still",
+          "shifts": [
+            {
+              "score": 0.00575,
+              "node": "section.hero > div.wrap > div.intro > h1#nome"
+            }
+          ],
+          "failedAudits": [],
+          "warnings": []
+        },
+        {
+          "i": 1,
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0,
+          "lcp": 1489.5073,
+          "fcp": 964.5073,
+          "tbt": 57.74635000000012,
+          "speedIndex": 1008.5056010144249,
+          "bytes": 310743,
+          "requests": 15,
+          "lcpElement": "div.wrap > figure.mesh-study > div.mesh-stage > img.mesh-still",
+          "shifts": [],
+          "failedAudits": [],
+          "warnings": []
+        },
+        {
+          "i": 2,
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.005749645367805154,
+          "lcp": 1499.5339,
+          "fcp": 974.5338999999999,
+          "tbt": 0,
+          "speedIndex": 974.5338999999999,
+          "bytes": 310743,
+          "requests": 15,
+          "lcpElement": "div.wrap > figure.mesh-study > div.mesh-stage > img.mesh-still",
+          "shifts": [
+            {
+              "score": 0.00575,
+              "node": "section.hero > div.wrap > div.intro > h1#nome"
+            }
+          ],
+          "failedAudits": [],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "label": "before-pt",
+      "url": "http://localhost:5490/portfolio/",
+      "profile": "desktop",
+      "median": {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100,
+        "lcp": 546.6474,
+        "fcp": 426.64739999999995,
+        "cls": 0.01018175866707376,
+        "tbt": 0,
+        "speedIndex": 426.64739999999995,
+        "bytes": 396119,
+        "requests": 19
+      },
+      "runs": [
+        {
+          "i": 0,
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.010448347347312394,
+          "lcp": 546.6925,
+          "fcp": 426.6925,
+          "tbt": 0,
+          "speedIndex": 427.99634941582633,
+          "bytes": 396119,
+          "requests": 19,
+          "lcpElement": "div.wrap > figure.mesh-study > div.mesh-stage > img.mesh-still",
+          "shifts": [
+            {
+              "score": 0.007528,
+              "node": "section.hero > div.wrap > div.intro > h1#nome"
+            },
+            {
+              "score": 0.00292,
+              "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+            }
+          ],
+          "failedAudits": [],
+          "warnings": []
+        },
+        {
+          "i": 1,
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.01018175866707376,
+          "lcp": 546.6474,
+          "fcp": 426.64739999999995,
+          "tbt": 0,
+          "speedIndex": 426.64739999999995,
+          "bytes": 396119,
+          "requests": 19,
+          "lcpElement": "div.wrap > figure.mesh-study > div.mesh-stage > img.mesh-still",
+          "shifts": [
+            {
+              "score": 0.007237,
+              "node": "section.hero > div.wrap > div.intro > h1#nome"
+            },
+            {
+              "score": 0.00292,
+              "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+            },
+            {
+              "score": 0.000025,
+              "node": "body > header#inicio > div.wrap > nav#site-nav"
+            }
+          ],
+          "failedAudits": [],
+          "warnings": []
+        },
+        {
+          "i": 2,
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.01018175866707376,
+          "lcp": 531.5119,
+          "fcp": 411.51189999999997,
+          "tbt": 0,
+          "speedIndex": 411.51189999999997,
+          "bytes": 396119,
+          "requests": 19,
+          "lcpElement": "div.wrap > figure.mesh-study > div.mesh-stage > img.mesh-still",
+          "shifts": [
+            {
+              "score": 0.007237,
+              "node": "section.hero > div.wrap > div.intro > h1#nome"
+            },
+            {
+              "score": 0.00292,
+              "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+            },
+            {
+              "score": 0.000025,
+              "node": "body > header#inicio > div.wrap > nav#site-nav"
+            }
+          ],
+          "failedAudits": [],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "label": "before-en",
+      "url": "http://localhost:5490/portfolio/en/",
+      "profile": "mobile",
+      "median": {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100,
+        "lcp": 1503.7836,
+        "fcp": 978.7836,
+        "cls": 0,
+        "tbt": 9.999999999999886,
+        "speedIndex": 1002.2416313345971,
+        "bytes": 310321,
+        "requests": 15
+      },
+      "runs": [
+        {
+          "i": 0,
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0,
+          "lcp": 1500.2908,
+          "fcp": 975.2908,
+          "tbt": 22.35459999999989,
+          "speedIndex": 975.2908,
+          "bytes": 310321,
+          "requests": 15,
+          "lcpElement": "div.wrap > figure.mesh-study > div.mesh-stage > img.mesh-still",
+          "shifts": [],
+          "failedAudits": [],
+          "warnings": []
+        },
+        {
+          "i": 1,
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0,
+          "lcp": 1504.4378,
+          "fcp": 979.4377999999999,
+          "tbt": 8.999999999999886,
+          "speedIndex": 1002.2416313345971,
+          "bytes": 310321,
+          "requests": 15,
+          "lcpElement": "div.wrap > figure.mesh-study > div.mesh-stage > img.mesh-still",
+          "shifts": [],
+          "failedAudits": [],
+          "warnings": []
+        },
+        {
+          "i": 2,
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0,
+          "lcp": 1503.7836,
+          "fcp": 978.7836,
+          "tbt": 9.999999999999886,
+          "speedIndex": 1002.859509133114,
+          "bytes": 310321,
+          "requests": 15,
+          "lcpElement": "div.wrap > figure.mesh-study > div.mesh-stage > img.mesh-still",
+          "shifts": [],
+          "failedAudits": [],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "label": "before-en",
+      "url": "http://localhost:5490/portfolio/en/",
+      "profile": "desktop",
+      "median": {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100,
+        "lcp": 538.2685,
+        "fcp": 418.2685,
+        "cls": 0.009511506029323852,
+        "tbt": 0,
+        "speedIndex": 418.2685,
+        "bytes": 395697,
+        "requests": 19
+      },
+      "runs": [
+        {
+          "i": 0,
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.009511506029323852,
+          "lcp": 542.8894,
+          "fcp": 422.8894,
+          "tbt": 0,
+          "speedIndex": 422.8894,
+          "bytes": 395697,
+          "requests": 19,
+          "lcpElement": "div.wrap > figure.mesh-study > div.mesh-stage > img.mesh-still",
+          "shifts": [
+            {
+              "score": 0.006564,
+              "node": "section.hero > div.wrap > div.intro > h1#nome"
+            },
+            {
+              "score": 0.00292,
+              "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+            },
+            {
+              "score": 0.000028,
+              "node": "body > header#inicio > div.wrap > nav#site-nav"
+            }
+          ],
+          "failedAudits": [],
+          "warnings": []
+        },
+        {
+          "i": 1,
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.009511506029323852,
+          "lcp": 538.2685,
+          "fcp": 418.2685,
+          "tbt": 0,
+          "speedIndex": 418.2685,
+          "bytes": 395697,
+          "requests": 19,
+          "lcpElement": "div.wrap > figure.mesh-study > div.mesh-stage > img.mesh-still",
+          "shifts": [
+            {
+              "score": 0.006564,
+              "node": "section.hero > div.wrap > div.intro > h1#nome"
+            },
+            {
+              "score": 0.00292,
+              "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+            },
+            {
+              "score": 0.000028,
+              "node": "body > header#inicio > div.wrap > nav#site-nav"
+            }
+          ],
+          "failedAudits": [],
+          "warnings": []
+        },
+        {
+          "i": 2,
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.009511506029323852,
+          "lcp": 533.4668,
+          "fcp": 413.46680000000003,
+          "tbt": 0,
+          "speedIndex": 413.46680000000003,
+          "bytes": 395697,
+          "requests": 19,
+          "lcpElement": "div.wrap > figure.mesh-study > div.mesh-stage > img.mesh-still",
+          "shifts": [
+            {
+              "score": 0.006564,
+              "node": "section.hero > div.wrap > div.intro > h1#nome"
+            },
+            {
+              "score": 0.00292,
+              "node": "main#conteudo > section.hero > div.wrap > figure.mesh-study"
+            },
+            {
+              "score": 0.000028,
+              "node": "body > header#inicio > div.wrap > nav#site-nav"
+            }
+          ],
+          "failedAudits": [],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "label": "after-pt",
+      "url": "http://localhost:5491/portfolio/",
+      "profile": "mobile",
+      "median": {
+        "performance": 96,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100,
+        "lcp": 2776.312475,
+        "fcp": 1115.0357,
+        "cls": 0,
+        "tbt": 7,
+        "speedIndex": 1174.249266570097,
+        "bytes": 369439,
+        "requests": 19
+      },
+      "runs": [
+        {
+          "i": 0,
+          "scores": {
+            "performance": 96,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0,
+          "lcp": 2776.48275,
+          "fcp": 1115.133,
+          "tbt": 0,
+          "speedIndex": 1115.133,
+          "bytes": 369439,
+          "requests": 19,
+          "lcpElement": "section.stage > div.wrap > div.core > img.core-still",
+          "shifts": [],
+          "failedAudits": [],
+          "warnings": []
+        },
+        {
+          "i": 1,
+          "scores": {
+            "performance": 96,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0,
+          "lcp": 2776.312475,
+          "fcp": 1115.0357,
+          "tbt": 8.000000000000114,
+          "speedIndex": 1174.249266570097,
+          "bytes": 369439,
+          "requests": 19,
+          "lcpElement": "section.stage > div.wrap > div.core > img.core-still",
+          "shifts": [],
+          "failedAudits": [],
+          "warnings": []
+        },
+        {
+          "i": 2,
+          "scores": {
+            "performance": 96,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0,
+          "lcp": 2775.0876500000004,
+          "fcp": 1114.3358,
+          "tbt": 7,
+          "speedIndex": 1174.4196863014458,
+          "bytes": 369439,
+          "requests": 19,
+          "lcpElement": "section.stage > div.wrap > div.core > img.core-still",
+          "shifts": [],
+          "failedAudits": [],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "label": "after-pt",
+      "url": "http://localhost:5491/portfolio/",
+      "profile": "desktop",
+      "median": {
+        "performance": 99,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100,
+        "lcp": 903.3851500000002,
+        "fcp": 470.5058,
+        "cls": 0.008490462704550223,
+        "tbt": 0,
+        "speedIndex": 528.4291779591039,
+        "bytes": 409271,
+        "requests": 20
+      },
+      "runs": [
+        {
+          "i": 0,
+          "scores": {
+            "performance": 99,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.008490462704550223,
+          "lcp": 889.540725,
+          "fcp": 462.5947,
+          "tbt": 0,
+          "speedIndex": 462.5947,
+          "bytes": 409271,
+          "requests": 20,
+          "lcpElement": "section.stage > div.wrap > div.core > img.core-still",
+          "shifts": [
+            {
+              "score": 0.00849,
+              "node": "section.stage > div.wrap > h1#nome > span.m2"
+            }
+          ],
+          "failedAudits": [],
+          "warnings": []
+        },
+        {
+          "i": 1,
+          "scores": {
+            "performance": 99,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.008490462704550223,
+          "lcp": 903.5435249999999,
+          "fcp": 470.59630000000004,
+          "tbt": 0,
+          "speedIndex": 535.1184128241855,
+          "bytes": 409271,
+          "requests": 20,
+          "lcpElement": "section.stage > div.wrap > div.core > img.core-still",
+          "shifts": [
+            {
+              "score": 0.00849,
+              "node": "section.stage > div.wrap > h1#nome > span.m2"
+            }
+          ],
+          "failedAudits": [],
+          "warnings": []
+        },
+        {
+          "i": 2,
+          "scores": {
+            "performance": 99,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.008490462704550223,
+          "lcp": 903.3851500000002,
+          "fcp": 470.5058,
+          "tbt": 0,
+          "speedIndex": 528.4291779591039,
+          "bytes": 409271,
+          "requests": 20,
+          "lcpElement": "section.stage > div.wrap > div.core > img.core-still",
+          "shifts": [
+            {
+              "score": 0.00849,
+              "node": "section.stage > div.wrap > h1#nome > span.m2"
+            }
+          ],
+          "failedAudits": [],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "label": "after-en",
+      "url": "http://localhost:5491/portfolio/en/",
+      "profile": "mobile",
+      "median": {
+        "performance": 96,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100,
+        "lcp": 2788.633525,
+        "fcp": 1122.0763,
+        "cls": 0,
+        "tbt": 0,
+        "speedIndex": 1122.0763,
+        "bytes": 369015,
+        "requests": 19
+      },
+      "runs": [
+        {
+          "i": 0,
+          "scores": {
+            "performance": 96,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0,
+          "lcp": 2788.633525,
+          "fcp": 1122.0763,
+          "tbt": 0,
+          "speedIndex": 1122.0763,
+          "bytes": 369015,
+          "requests": 19,
+          "lcpElement": "section.stage > div.wrap > div.core > img.core-still",
+          "shifts": [],
+          "failedAudits": [],
+          "warnings": []
+        },
+        {
+          "i": 1,
+          "scores": {
+            "performance": 96,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0,
+          "lcp": 2777.381725,
+          "fcp": 1115.6467,
+          "tbt": 0,
+          "speedIndex": 1115.6467,
+          "bytes": 369015,
+          "requests": 19,
+          "lcpElement": "section.stage > div.wrap > div.core > img.core-still",
+          "shifts": [],
+          "failedAudits": [],
+          "warnings": []
+        },
+        {
+          "i": 2,
+          "scores": {
+            "performance": 96,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0,
+          "lcp": 2801.45455,
+          "fcp": 1129.4026,
+          "tbt": 7,
+          "speedIndex": 1228.3751917037805,
+          "bytes": 369015,
+          "requests": 19,
+          "lcpElement": "section.stage > div.wrap > div.core > img.core-still",
+          "shifts": [],
+          "failedAudits": [],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "label": "after-en",
+      "url": "http://localhost:5491/portfolio/en/",
+      "profile": "desktop",
+      "median": {
+        "performance": 99,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100,
+        "lcp": 879.014475,
+        "fcp": 456.5797,
+        "cls": 0.008495685676194263,
+        "tbt": 0,
+        "speedIndex": 519.0309423056834,
+        "bytes": 408847,
+        "requests": 20
+      },
+      "runs": [
+        {
+          "i": 0,
+          "scores": {
+            "performance": 99,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.008495685676194263,
+          "lcp": 879.014475,
+          "fcp": 456.5797,
+          "tbt": 0,
+          "speedIndex": 456.5797,
+          "bytes": 408847,
+          "requests": 20,
+          "lcpElement": "section.stage > div.wrap > div.core > img.core-still",
+          "shifts": [
+            {
+              "score": 0.008496,
+              "node": "section.stage > div.wrap > h1#nome > span.m2"
+            }
+          ],
+          "failedAudits": [],
+          "warnings": []
+        },
+        {
+          "i": 1,
+          "scores": {
+            "performance": 99,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.008495685676194263,
+          "lcp": 875.9966,
+          "fcp": 454.85519999999997,
+          "tbt": 0,
+          "speedIndex": 519.0309423056834,
+          "bytes": 408847,
+          "requests": 20,
+          "lcpElement": "section.stage > div.wrap > div.core > img.core-still",
+          "shifts": [
+            {
+              "score": 0.008496,
+              "node": "section.stage > div.wrap > h1#nome > span.m2"
+            }
+          ],
+          "failedAudits": [],
+          "warnings": []
+        },
+        {
+          "i": 2,
+          "scores": {
+            "performance": 99,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "cls": 0.008495685676194263,
+          "lcp": 903.0276250000001,
+          "fcp": 470.30150000000003,
+          "tbt": 0,
+          "speedIndex": 545.7436449637655,
+          "bytes": 408847,
+          "requests": 20,
+          "lcpElement": "section.stage > div.wrap > div.core > img.core-still",
+          "shifts": [
+            {
+              "score": 0.008496,
+              "node": "section.stage > div.wrap > h1#nome > span.m2"
+            }
+          ],
+          "failedAudits": [],
+          "warnings": []
+        }
+      ]
+    }
+  ],
+  "beforeMeasuredAt": "2026-12-08T15:33:08.518Z"
+}

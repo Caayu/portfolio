@@ -1,0 +1,708 @@
+{
+  "date": "2026-12-08T15:51:24.977Z",
+  "baseline": "cde0d54",
+  "comparisons": 84,
+  "pixelIdentical": 67,
+  "withinNoise": 14,
+  "noiseThreshold": 0.00001,
+  "changed": [
+    {
+      "page": "pt home",
+      "viewport": "320×568",
+      "part": "#projetos",
+      "changedFraction": 0.014533007941760424,
+      "meanChannelError": 0.00837504136333554,
+      "sameSize": true
+    },
+    {
+      "page": "en home",
+      "viewport": "1920×1080",
+      "part": "#projetos",
+      "changedFraction": 0.022322209587123863,
+      "meanChannelError": 0.010684919524142758,
+      "sameSize": true
+    },
+    {
+      "page": "en home",
+      "viewport": "1440×900",
+      "part": "#projetos",
+      "changedFraction": 0.01809421877074207,
+      "meanChannelError": 0.009479733616531705,
+      "sameSize": true
+    }
+  ],
+  "rows": [
+    {
+      "page": "pt home",
+      "viewport": "1920×1080",
+      "part": "header.topbar",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "pt home",
+      "viewport": "1920×1080",
+      "part": "#projetos",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "pt home",
+      "viewport": "1920×1080",
+      "part": "#experiencia",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "pt home",
+      "viewport": "1920×1080",
+      "part": "#tecnologias",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "pt home",
+      "viewport": "1920×1080",
+      "part": "#contato",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "pt home",
+      "viewport": "1920×1080",
+      "part": "footer",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "pt home",
+      "viewport": "1440×900",
+      "part": "header.topbar",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "pt home",
+      "viewport": "1440×900",
+      "part": "#projetos",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "pt home",
+      "viewport": "1440×900",
+      "part": "#experiencia",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "pt home",
+      "viewport": "1440×900",
+      "part": "#tecnologias",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "pt home",
+      "viewport": "1440×900",
+      "part": "#contato",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "pt home",
+      "viewport": "1440×900",
+      "part": "footer",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "pt home",
+      "viewport": "768×1024",
+      "part": "header.topbar",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "pt home",
+      "viewport": "768×1024",
+      "part": "#projetos",
+      "changedFraction": 0.0000012590246889705409,
+      "meanChannelError": 4.196748963235136e-7,
+      "sameSize": true
+    },
+    {
+      "page": "pt home",
+      "viewport": "768×1024",
+      "part": "#experiencia",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "pt home",
+      "viewport": "768×1024",
+      "part": "#tecnologias",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "pt home",
+      "viewport": "768×1024",
+      "part": "#contato",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "pt home",
+      "viewport": "768×1024",
+      "part": "footer",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "pt home",
+      "viewport": "390×844",
+      "part": "header.topbar",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "pt home",
+      "viewport": "390×844",
+      "part": "#projetos",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "pt home",
+      "viewport": "390×844",
+      "part": "#experiencia",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "pt home",
+      "viewport": "390×844",
+      "part": "#tecnologias",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "pt home",
+      "viewport": "390×844",
+      "part": "#contato",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "pt home",
+      "viewport": "390×844",
+      "part": "footer",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "pt home",
+      "viewport": "320×568",
+      "part": "header.topbar",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "pt home",
+      "viewport": "320×568",
+      "part": "#projetos",
+      "changedFraction": 0.014533007941760424,
+      "meanChannelError": 0.00837504136333554,
+      "sameSize": true
+    },
+    {
+      "page": "pt home",
+      "viewport": "320×568",
+      "part": "#experiencia",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "pt home",
+      "viewport": "320×568",
+      "part": "#tecnologias",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "pt home",
+      "viewport": "320×568",
+      "part": "#contato",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "pt home",
+      "viewport": "320×568",
+      "part": "footer",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "en home",
+      "viewport": "1920×1080",
+      "part": "header.topbar",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "en home",
+      "viewport": "1920×1080",
+      "part": "#projetos",
+      "changedFraction": 0.022322209587123863,
+      "meanChannelError": 0.010684919524142758,
+      "sameSize": true
+    },
+    {
+      "page": "en home",
+      "viewport": "1920×1080",
+      "part": "#experiencia",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "en home",
+      "viewport": "1920×1080",
+      "part": "#tecnologias",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "en home",
+      "viewport": "1920×1080",
+      "part": "#contato",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "en home",
+      "viewport": "1920×1080",
+      "part": "footer",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "en home",
+      "viewport": "1440×900",
+      "part": "header.topbar",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "en home",
+      "viewport": "1440×900",
+      "part": "#projetos",
+      "changedFraction": 0.01809421877074207,
+      "meanChannelError": 0.009479733616531705,
+      "sameSize": true
+    },
+    {
+      "page": "en home",
+      "viewport": "1440×900",
+      "part": "#experiencia",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "en home",
+      "viewport": "1440×900",
+      "part": "#tecnologias",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "en home",
+      "viewport": "1440×900",
+      "part": "#contato",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "en home",
+      "viewport": "1440×900",
+      "part": "footer",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "en home",
+      "viewport": "768×1024",
+      "part": "header.topbar",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "en home",
+      "viewport": "768×1024",
+      "part": "#projetos",
+      "changedFraction": 0.000005023469650205761,
+      "meanChannelError": 0.0000018419388717421124,
+      "sameSize": true
+    },
+    {
+      "page": "en home",
+      "viewport": "768×1024",
+      "part": "#experiencia",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "en home",
+      "viewport": "768×1024",
+      "part": "#tecnologias",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "en home",
+      "viewport": "768×1024",
+      "part": "#contato",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "en home",
+      "viewport": "768×1024",
+      "part": "footer",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "en home",
+      "viewport": "390×844",
+      "part": "header.topbar",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "en home",
+      "viewport": "390×844",
+      "part": "#projetos",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "en home",
+      "viewport": "390×844",
+      "part": "#experiencia",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "en home",
+      "viewport": "390×844",
+      "part": "#tecnologias",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "en home",
+      "viewport": "390×844",
+      "part": "#contato",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "en home",
+      "viewport": "390×844",
+      "part": "footer",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "en home",
+      "viewport": "320×568",
+      "part": "header.topbar",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "en home",
+      "viewport": "320×568",
+      "part": "#projetos",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "en home",
+      "viewport": "320×568",
+      "part": "#experiencia",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "en home",
+      "viewport": "320×568",
+      "part": "#tecnologias",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "en home",
+      "viewport": "320×568",
+      "part": "#contato",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "en home",
+      "viewport": "320×568",
+      "part": "footer",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "/lab/toroidal-knot/index.html",
+      "viewport": "1440×900",
+      "part": "página inteira",
+      "changedFraction": 0.0000031376683359062216,
+      "meanChannelError": 0.0000012550673343624885,
+      "sameSize": true
+    },
+    {
+      "page": "/lab/toroidal-knot/index.html",
+      "viewport": "390×844",
+      "part": "página inteira",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "/projects/agi-engine/index.html",
+      "viewport": "1440×900",
+      "part": "página inteira",
+      "changedFraction": 1.1072137188208617e-7,
+      "meanChannelError": 3.690712396069539e-8,
+      "sameSize": true
+    },
+    {
+      "page": "/projects/agi-engine/index.html",
+      "viewport": "390×844",
+      "part": "página inteira",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "/projects/vale-verde/index.html",
+      "viewport": "1440×900",
+      "part": "página inteira",
+      "changedFraction": 8.199563314685184e-7,
+      "meanChannelError": 2.733187771561728e-7,
+      "sameSize": true
+    },
+    {
+      "page": "/projects/vale-verde/index.html",
+      "viewport": "390×844",
+      "part": "página inteira",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "/projects/cerne/index.html",
+      "viewport": "1440×900",
+      "part": "página inteira",
+      "changedFraction": 7.261784423762882e-8,
+      "meanChannelError": 2.420594807920961e-8,
+      "sameSize": true
+    },
+    {
+      "page": "/projects/cerne/index.html",
+      "viewport": "390×844",
+      "part": "página inteira",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "/projects/material-studio/index.html",
+      "viewport": "1440×900",
+      "part": "página inteira",
+      "changedFraction": 0.0000013481278469288062,
+      "meanChannelError": 5.022437076793592e-7,
+      "sameSize": true
+    },
+    {
+      "page": "/projects/material-studio/index.html",
+      "viewport": "390×844",
+      "part": "página inteira",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "/projects/vendaguard/index.html",
+      "viewport": "1440×900",
+      "part": "página inteira",
+      "changedFraction": 0.0000025280811475154796,
+      "meanChannelError": 0.000001145199152293337,
+      "sameSize": true
+    },
+    {
+      "page": "/projects/vendaguard/index.html",
+      "viewport": "390×844",
+      "part": "página inteira",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "/en/lab/toroidal-knot/index.html",
+      "viewport": "1440×900",
+      "part": "página inteira",
+      "changedFraction": 9.494512171964604e-7,
+      "meanChannelError": 3.4285738398761074e-7,
+      "sameSize": true
+    },
+    {
+      "page": "/en/lab/toroidal-knot/index.html",
+      "viewport": "390×844",
+      "part": "página inteira",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "/en/projects/agi-engine/index.html",
+      "viewport": "1440×900",
+      "part": "página inteira",
+      "changedFraction": 1.1201620202346068e-7,
+      "meanChannelError": 3.733873400782023e-8,
+      "sameSize": true
+    },
+    {
+      "page": "/en/projects/agi-engine/index.html",
+      "viewport": "390×844",
+      "part": "página inteira",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "/en/projects/vale-verde/index.html",
+      "viewport": "1440×900",
+      "part": "página inteira",
+      "changedFraction": 0.000004485617693164863,
+      "meanChannelError": 0.0000015148796595337475,
+      "sameSize": true
+    },
+    {
+      "page": "/en/projects/vale-verde/index.html",
+      "viewport": "390×844",
+      "part": "página inteira",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "/en/projects/cerne/index.html",
+      "viewport": "1440×900",
+      "part": "página inteira",
+      "changedFraction": 2.9161490502102543e-7,
+      "meanChannelError": 9.720496834034181e-8,
+      "sameSize": true
+    },
+    {
+      "page": "/en/projects/cerne/index.html",
+      "viewport": "390×844",
+      "part": "página inteira",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "/en/projects/material-studio/index.html",
+      "viewport": "1440×900",
+      "part": "página inteira",
+      "changedFraction": 0.000003996572539390219,
+      "meanChannelError": 0.000001492053748039015,
+      "sameSize": true
+    },
+    {
+      "page": "/en/projects/material-studio/index.html",
+      "viewport": "390×844",
+      "part": "página inteira",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    },
+    {
+      "page": "/en/projects/vendaguard/index.html",
+      "viewport": "1440×900",
+      "part": "página inteira",
+      "changedFraction": 0.000002356489772834386,
+      "meanChannelError": 0.000002640141319564451,
+      "sameSize": true
+    },
+    {
+      "page": "/en/projects/vendaguard/index.html",
+      "viewport": "390×844",
+      "part": "página inteira",
+      "changedFraction": 0,
+      "meanChannelError": 0,
+      "sameSize": true
+    }
+  ]
+}

@@ -1,0 +1,943 @@
+{
+  "date": "2026-12-08T15:43:25.374Z",
+  "total": 156,
+  "failed": 0,
+  "results": [
+    {
+      "group": "composição",
+      "name": "pt 1920×1080@1x: WebGL2 ativo, sem erros",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "composição",
+      "name": "pt 1920×1080@1x: sem rolagem horizontal",
+      "ok": true,
+      "detail": "scrollWidth − innerWidth = 0"
+    },
+    {
+      "group": "composição",
+      "name": "pt 1920×1080@1x: um único h1 \"Caio Henrique\"",
+      "ok": true,
+      "detail": "Caio Henrique"
+    },
+    {
+      "group": "composição",
+      "name": "pt 1920×1080@1x: nenhuma linha de texto sob a silhueta da torre",
+      "ok": true,
+      "detail": "0 px²"
+    },
+    {
+      "group": "composição",
+      "name": "pt 1920×1080@1x: legendas visíveis e sem sobreposição",
+      "ok": true,
+      "detail": "opacidades 1,1,1,1"
+    },
+    {
+      "group": "nitidez",
+      "name": "pt 1920×1080@1x: buffer = caixa em pixels do dispositivo",
+      "ok": true,
+      "detail": "816×1006 para 816.0×1005.6"
+    },
+    {
+      "group": "composição",
+      "name": "pt 1920×1080@1x: alvos de toque ≥ 28 px (≥ 44 px até 1000 px)",
+      "ok": true,
+      "detail": "menor alvo 28.0 px"
+    },
+    {
+      "group": "composição",
+      "name": "pt 1440×900@1x: WebGL2 ativo, sem erros",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "composição",
+      "name": "pt 1440×900@1x: sem rolagem horizontal",
+      "ok": true,
+      "detail": "scrollWidth − innerWidth = 0"
+    },
+    {
+      "group": "composição",
+      "name": "pt 1440×900@1x: um único h1 \"Caio Henrique\"",
+      "ok": true,
+      "detail": "Caio Henrique"
+    },
+    {
+      "group": "composição",
+      "name": "pt 1440×900@1x: nenhuma linha de texto sob a silhueta da torre",
+      "ok": true,
+      "detail": "0 px²"
+    },
+    {
+      "group": "composição",
+      "name": "pt 1440×900@1x: legendas visíveis e sem sobreposição",
+      "ok": true,
+      "detail": "opacidades 1,1,0.999969,0.998612"
+    },
+    {
+      "group": "nitidez",
+      "name": "pt 1440×900@1x: buffer = caixa em pixels do dispositivo",
+      "ok": true,
+      "detail": "769×826 para 769.0×825.6"
+    },
+    {
+      "group": "composição",
+      "name": "pt 1440×900@1x: alvos de toque ≥ 28 px (≥ 44 px até 1000 px)",
+      "ok": true,
+      "detail": "menor alvo 28.0 px"
+    },
+    {
+      "group": "composição",
+      "name": "pt 768×1024@1x: WebGL2 ativo, sem erros",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "composição",
+      "name": "pt 768×1024@1x: sem rolagem horizontal",
+      "ok": true,
+      "detail": "scrollWidth − innerWidth = 0"
+    },
+    {
+      "group": "composição",
+      "name": "pt 768×1024@1x: um único h1 \"Caio Henrique\"",
+      "ok": true,
+      "detail": "Caio Henrique"
+    },
+    {
+      "group": "composição",
+      "name": "pt 768×1024@1x: nenhuma linha de texto sob a silhueta da torre",
+      "ok": true,
+      "detail": "0 px²"
+    },
+    {
+      "group": "composição",
+      "name": "pt 768×1024@1x: legendas visíveis e sem sobreposição",
+      "ok": true,
+      "detail": "opacidades 1,1,0.999995,0.99912"
+    },
+    {
+      "group": "nitidez",
+      "name": "pt 768×1024@1x: buffer = caixa em pixels do dispositivo",
+      "ok": true,
+      "detail": "367×592 para 367.0×592.0"
+    },
+    {
+      "group": "composição",
+      "name": "pt 768×1024@1x: alvos de toque ≥ 28 px (≥ 44 px até 1000 px)",
+      "ok": true,
+      "detail": "menor alvo 44.0 px"
+    },
+    {
+      "group": "composição",
+      "name": "pt 390×844@3x: WebGL2 ativo, sem erros",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "composição",
+      "name": "pt 390×844@3x: sem rolagem horizontal",
+      "ok": true,
+      "detail": "scrollWidth − innerWidth = 0"
+    },
+    {
+      "group": "composição",
+      "name": "pt 390×844@3x: um único h1 \"Caio Henrique\"",
+      "ok": true,
+      "detail": "Caio Henrique"
+    },
+    {
+      "group": "composição",
+      "name": "pt 390×844@3x: nenhuma linha de texto sob a silhueta da torre",
+      "ok": true,
+      "detail": "0 px²"
+    },
+    {
+      "group": "composição",
+      "name": "pt 390×844@3x: legendas visíveis e sem sobreposição",
+      "ok": true,
+      "detail": "opacidades 1,1,0.999906,0.997919"
+    },
+    {
+      "group": "nitidez",
+      "name": "pt 390×844@3x: buffer = caixa em pixels do dispositivo",
+      "ok": true,
+      "detail": "626×1224 para 626.4×1224.0"
+    },
+    {
+      "group": "composição",
+      "name": "pt 390×844@3x: alvos de toque ≥ 28 px (≥ 44 px até 1000 px)",
+      "ok": true,
+      "detail": "menor alvo 44.0 px"
+    },
+    {
+      "group": "composição",
+      "name": "pt 320×568@2x: WebGL2 ativo, sem erros",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "composição",
+      "name": "pt 320×568@2x: sem rolagem horizontal",
+      "ok": true,
+      "detail": "scrollWidth − innerWidth = 0"
+    },
+    {
+      "group": "composição",
+      "name": "pt 320×568@2x: um único h1 \"Caio Henrique\"",
+      "ok": true,
+      "detail": "Caio Henrique"
+    },
+    {
+      "group": "composição",
+      "name": "pt 320×568@2x: nenhuma linha de texto sob a silhueta da torre",
+      "ok": true,
+      "detail": "0 px²"
+    },
+    {
+      "group": "composição",
+      "name": "pt 320×568@2x: legendas visíveis e sem sobreposição",
+      "ok": true,
+      "detail": "opacidades 1,1,0.999906,0.997917"
+    },
+    {
+      "group": "nitidez",
+      "name": "pt 320×568@2x: buffer = caixa em pixels do dispositivo",
+      "ok": true,
+      "detail": "344×736 para 343.7×736.0"
+    },
+    {
+      "group": "composição",
+      "name": "pt 320×568@2x: alvos de toque ≥ 28 px (≥ 44 px até 1000 px)",
+      "ok": true,
+      "detail": "menor alvo 44.0 px"
+    },
+    {
+      "group": "composição",
+      "name": "pt 1440×900@2x: WebGL2 ativo, sem erros",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "composição",
+      "name": "pt 1440×900@2x: sem rolagem horizontal",
+      "ok": true,
+      "detail": "scrollWidth − innerWidth = 0"
+    },
+    {
+      "group": "composição",
+      "name": "pt 1440×900@2x: um único h1 \"Caio Henrique\"",
+      "ok": true,
+      "detail": "Caio Henrique"
+    },
+    {
+      "group": "composição",
+      "name": "pt 1440×900@2x: nenhuma linha de texto sob a silhueta da torre",
+      "ok": true,
+      "detail": "0 px²"
+    },
+    {
+      "group": "composição",
+      "name": "pt 1440×900@2x: legendas visíveis e sem sobreposição",
+      "ok": true,
+      "detail": "opacidades 1,1,0.999986,0.998888"
+    },
+    {
+      "group": "nitidez",
+      "name": "pt 1440×900@2x: buffer = caixa em pixels do dispositivo",
+      "ok": true,
+      "detail": "1538×1651 para 1537.9×1651.2"
+    },
+    {
+      "group": "composição",
+      "name": "pt 1440×900@2x: alvos de toque ≥ 28 px (≥ 44 px até 1000 px)",
+      "ok": true,
+      "detail": "menor alvo 28.0 px"
+    },
+    {
+      "group": "composição",
+      "name": "pt 1920×1080@2x: WebGL2 ativo, sem erros",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "composição",
+      "name": "pt 1920×1080@2x: sem rolagem horizontal",
+      "ok": true,
+      "detail": "scrollWidth − innerWidth = 0"
+    },
+    {
+      "group": "composição",
+      "name": "pt 1920×1080@2x: um único h1 \"Caio Henrique\"",
+      "ok": true,
+      "detail": "Caio Henrique"
+    },
+    {
+      "group": "composição",
+      "name": "pt 1920×1080@2x: nenhuma linha de texto sob a silhueta da torre",
+      "ok": true,
+      "detail": "0 px²"
+    },
+    {
+      "group": "composição",
+      "name": "pt 1920×1080@2x: legendas visíveis e sem sobreposição",
+      "ok": true,
+      "detail": "opacidades 1,1,0.999906,0.997917"
+    },
+    {
+      "group": "nitidez",
+      "name": "pt 1920×1080@2x: buffer = caixa em pixels do dispositivo",
+      "ok": true,
+      "detail": "1632×2011 para 1632.0×2011.2"
+    },
+    {
+      "group": "composição",
+      "name": "pt 1920×1080@2x: alvos de toque ≥ 28 px (≥ 44 px até 1000 px)",
+      "ok": true,
+      "detail": "menor alvo 28.0 px"
+    },
+    {
+      "group": "composição",
+      "name": "pt 3840×2160@1x: WebGL2 ativo, sem erros",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "composição",
+      "name": "pt 3840×2160@1x: sem rolagem horizontal",
+      "ok": true,
+      "detail": "scrollWidth − innerWidth = 0"
+    },
+    {
+      "group": "composição",
+      "name": "pt 3840×2160@1x: um único h1 \"Caio Henrique\"",
+      "ok": true,
+      "detail": "Caio Henrique"
+    },
+    {
+      "group": "composição",
+      "name": "pt 3840×2160@1x: nenhuma linha de texto sob a silhueta da torre",
+      "ok": true,
+      "detail": "0 px²"
+    },
+    {
+      "group": "composição",
+      "name": "pt 3840×2160@1x: legendas visíveis e sem sobreposição",
+      "ok": true,
+      "detail": "opacidades 1,1,1,0.999802"
+    },
+    {
+      "group": "nitidez",
+      "name": "pt 3840×2160@1x: buffer = caixa em pixels do dispositivo",
+      "ok": true,
+      "detail": "816×1024 para 816.0×1024.0"
+    },
+    {
+      "group": "composição",
+      "name": "pt 3840×2160@1x: alvos de toque ≥ 28 px (≥ 44 px até 1000 px)",
+      "ok": true,
+      "detail": "menor alvo 28.0 px"
+    },
+    {
+      "group": "composição",
+      "name": "en 1920×1080@1x: WebGL2 ativo, sem erros",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "composição",
+      "name": "en 1920×1080@1x: sem rolagem horizontal",
+      "ok": true,
+      "detail": "scrollWidth − innerWidth = 0"
+    },
+    {
+      "group": "composição",
+      "name": "en 1920×1080@1x: um único h1 \"Caio Henrique\"",
+      "ok": true,
+      "detail": "Caio Henrique"
+    },
+    {
+      "group": "composição",
+      "name": "en 1920×1080@1x: nenhuma linha de texto sob a silhueta da torre",
+      "ok": true,
+      "detail": "0 px²"
+    },
+    {
+      "group": "composição",
+      "name": "en 1920×1080@1x: legendas visíveis e sem sobreposição",
+      "ok": true,
+      "detail": "opacidades 1,1,1,0.999717"
+    },
+    {
+      "group": "nitidez",
+      "name": "en 1920×1080@1x: buffer = caixa em pixels do dispositivo",
+      "ok": true,
+      "detail": "816×1006 para 816.0×1005.6"
+    },
+    {
+      "group": "composição",
+      "name": "en 1920×1080@1x: alvos de toque ≥ 28 px (≥ 44 px até 1000 px)",
+      "ok": true,
+      "detail": "menor alvo 28.0 px"
+    },
+    {
+      "group": "composição",
+      "name": "en 1440×900@1x: WebGL2 ativo, sem erros",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "composição",
+      "name": "en 1440×900@1x: sem rolagem horizontal",
+      "ok": true,
+      "detail": "scrollWidth − innerWidth = 0"
+    },
+    {
+      "group": "composição",
+      "name": "en 1440×900@1x: um único h1 \"Caio Henrique\"",
+      "ok": true,
+      "detail": "Caio Henrique"
+    },
+    {
+      "group": "composição",
+      "name": "en 1440×900@1x: nenhuma linha de texto sob a silhueta da torre",
+      "ok": true,
+      "detail": "0 px²"
+    },
+    {
+      "group": "composição",
+      "name": "en 1440×900@1x: legendas visíveis e sem sobreposição",
+      "ok": true,
+      "detail": "opacidades 1,1,0.999944,0.998291"
+    },
+    {
+      "group": "nitidez",
+      "name": "en 1440×900@1x: buffer = caixa em pixels do dispositivo",
+      "ok": true,
+      "detail": "769×826 para 769.0×825.6"
+    },
+    {
+      "group": "composição",
+      "name": "en 1440×900@1x: alvos de toque ≥ 28 px (≥ 44 px até 1000 px)",
+      "ok": true,
+      "detail": "menor alvo 28.0 px"
+    },
+    {
+      "group": "composição",
+      "name": "en 768×1024@1x: WebGL2 ativo, sem erros",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "composição",
+      "name": "en 768×1024@1x: sem rolagem horizontal",
+      "ok": true,
+      "detail": "scrollWidth − innerWidth = 0"
+    },
+    {
+      "group": "composição",
+      "name": "en 768×1024@1x: um único h1 \"Caio Henrique\"",
+      "ok": true,
+      "detail": "Caio Henrique"
+    },
+    {
+      "group": "composição",
+      "name": "en 768×1024@1x: nenhuma linha de texto sob a silhueta da torre",
+      "ok": true,
+      "detail": "0 px²"
+    },
+    {
+      "group": "composição",
+      "name": "en 768×1024@1x: legendas visíveis e sem sobreposição",
+      "ok": true,
+      "detail": "opacidades 1,1,0.999944,0.998294"
+    },
+    {
+      "group": "nitidez",
+      "name": "en 768×1024@1x: buffer = caixa em pixels do dispositivo",
+      "ok": true,
+      "detail": "367×592 para 367.0×592.0"
+    },
+    {
+      "group": "composição",
+      "name": "en 768×1024@1x: alvos de toque ≥ 28 px (≥ 44 px até 1000 px)",
+      "ok": true,
+      "detail": "menor alvo 44.0 px"
+    },
+    {
+      "group": "composição",
+      "name": "en 390×844@3x: WebGL2 ativo, sem erros",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "composição",
+      "name": "en 390×844@3x: sem rolagem horizontal",
+      "ok": true,
+      "detail": "scrollWidth − innerWidth = 0"
+    },
+    {
+      "group": "composição",
+      "name": "en 390×844@3x: um único h1 \"Caio Henrique\"",
+      "ok": true,
+      "detail": "Caio Henrique"
+    },
+    {
+      "group": "composição",
+      "name": "en 390×844@3x: nenhuma linha de texto sob a silhueta da torre",
+      "ok": true,
+      "detail": "0 px²"
+    },
+    {
+      "group": "composição",
+      "name": "en 390×844@3x: legendas visíveis e sem sobreposição",
+      "ok": true,
+      "detail": "opacidades 1,1,0.999907,0.997921"
+    },
+    {
+      "group": "nitidez",
+      "name": "en 390×844@3x: buffer = caixa em pixels do dispositivo",
+      "ok": true,
+      "detail": "626×1224 para 626.4×1224.0"
+    },
+    {
+      "group": "composição",
+      "name": "en 390×844@3x: alvos de toque ≥ 28 px (≥ 44 px até 1000 px)",
+      "ok": true,
+      "detail": "menor alvo 44.0 px"
+    },
+    {
+      "group": "composição",
+      "name": "en 320×568@2x: WebGL2 ativo, sem erros",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "composição",
+      "name": "en 320×568@2x: sem rolagem horizontal",
+      "ok": true,
+      "detail": "scrollWidth − innerWidth = 0"
+    },
+    {
+      "group": "composição",
+      "name": "en 320×568@2x: um único h1 \"Caio Henrique\"",
+      "ok": true,
+      "detail": "Caio Henrique"
+    },
+    {
+      "group": "composição",
+      "name": "en 320×568@2x: nenhuma linha de texto sob a silhueta da torre",
+      "ok": true,
+      "detail": "0 px²"
+    },
+    {
+      "group": "composição",
+      "name": "en 320×568@2x: legendas visíveis e sem sobreposição",
+      "ok": true,
+      "detail": "opacidades 1,1,0.999906,0.997918"
+    },
+    {
+      "group": "nitidez",
+      "name": "en 320×568@2x: buffer = caixa em pixels do dispositivo",
+      "ok": true,
+      "detail": "344×736 para 343.7×736.0"
+    },
+    {
+      "group": "composição",
+      "name": "en 320×568@2x: alvos de toque ≥ 28 px (≥ 44 px até 1000 px)",
+      "ok": true,
+      "detail": "menor alvo 44.0 px"
+    },
+    {
+      "group": "composição",
+      "name": "en 1440×900@2x: WebGL2 ativo, sem erros",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "composição",
+      "name": "en 1440×900@2x: sem rolagem horizontal",
+      "ok": true,
+      "detail": "scrollWidth − innerWidth = 0"
+    },
+    {
+      "group": "composição",
+      "name": "en 1440×900@2x: um único h1 \"Caio Henrique\"",
+      "ok": true,
+      "detail": "Caio Henrique"
+    },
+    {
+      "group": "composição",
+      "name": "en 1440×900@2x: nenhuma linha de texto sob a silhueta da torre",
+      "ok": true,
+      "detail": "0 px²"
+    },
+    {
+      "group": "composição",
+      "name": "en 1440×900@2x: legendas visíveis e sem sobreposição",
+      "ok": true,
+      "detail": "opacidades 1,1,0.999944,0.998294"
+    },
+    {
+      "group": "nitidez",
+      "name": "en 1440×900@2x: buffer = caixa em pixels do dispositivo",
+      "ok": true,
+      "detail": "1538×1651 para 1537.9×1651.2"
+    },
+    {
+      "group": "composição",
+      "name": "en 1440×900@2x: alvos de toque ≥ 28 px (≥ 44 px até 1000 px)",
+      "ok": true,
+      "detail": "menor alvo 28.0 px"
+    },
+    {
+      "group": "composição",
+      "name": "en 1920×1080@2x: WebGL2 ativo, sem erros",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "composição",
+      "name": "en 1920×1080@2x: sem rolagem horizontal",
+      "ok": true,
+      "detail": "scrollWidth − innerWidth = 0"
+    },
+    {
+      "group": "composição",
+      "name": "en 1920×1080@2x: um único h1 \"Caio Henrique\"",
+      "ok": true,
+      "detail": "Caio Henrique"
+    },
+    {
+      "group": "composição",
+      "name": "en 1920×1080@2x: nenhuma linha de texto sob a silhueta da torre",
+      "ok": true,
+      "detail": "0 px²"
+    },
+    {
+      "group": "composição",
+      "name": "en 1920×1080@2x: legendas visíveis e sem sobreposição",
+      "ok": true,
+      "detail": "opacidades 1,1,0.999855,0.997495"
+    },
+    {
+      "group": "nitidez",
+      "name": "en 1920×1080@2x: buffer = caixa em pixels do dispositivo",
+      "ok": true,
+      "detail": "1632×2011 para 1632.0×2011.2"
+    },
+    {
+      "group": "composição",
+      "name": "en 1920×1080@2x: alvos de toque ≥ 28 px (≥ 44 px até 1000 px)",
+      "ok": true,
+      "detail": "menor alvo 28.0 px"
+    },
+    {
+      "group": "composição",
+      "name": "en 3840×2160@1x: WebGL2 ativo, sem erros",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "composição",
+      "name": "en 3840×2160@1x: sem rolagem horizontal",
+      "ok": true,
+      "detail": "scrollWidth − innerWidth = 0"
+    },
+    {
+      "group": "composição",
+      "name": "en 3840×2160@1x: um único h1 \"Caio Henrique\"",
+      "ok": true,
+      "detail": "Caio Henrique"
+    },
+    {
+      "group": "composição",
+      "name": "en 3840×2160@1x: nenhuma linha de texto sob a silhueta da torre",
+      "ok": true,
+      "detail": "0 px²"
+    },
+    {
+      "group": "composição",
+      "name": "en 3840×2160@1x: legendas visíveis e sem sobreposição",
+      "ok": true,
+      "detail": "opacidades 1,1,0.999587,0.995809"
+    },
+    {
+      "group": "nitidez",
+      "name": "en 3840×2160@1x: buffer = caixa em pixels do dispositivo",
+      "ok": true,
+      "detail": "816×1024 para 816.0×1024.0"
+    },
+    {
+      "group": "composição",
+      "name": "en 3840×2160@1x: alvos de toque ≥ 28 px (≥ 44 px até 1000 px)",
+      "ok": true,
+      "detail": "menor alvo 28.0 px"
+    },
+    {
+      "group": "renderização",
+      "name": "canvas desenhado (cobertura não transparente)",
+      "ok": true,
+      "detail": "20.5% dos pixels"
+    },
+    {
+      "group": "execução",
+      "name": "laço contínuo enquanto visível",
+      "ok": true,
+      "detail": "72 quadros em 0,6 s"
+    },
+    {
+      "group": "execução",
+      "name": "pausa: nenhum quadro depois de assentar",
+      "ok": true,
+      "detail": "0 quadros em 0,8 s"
+    },
+    {
+      "group": "execução",
+      "name": "pausado, uma interação ainda redesenha sob demanda",
+      "ok": true,
+      "detail": "32 quadros"
+    },
+    {
+      "group": "execução",
+      "name": "retomada do movimento",
+      "ok": true,
+      "detail": "62 quadros em 0,5 s"
+    },
+    {
+      "group": "execução",
+      "name": "hero fora da tela: laço parado",
+      "ok": true,
+      "detail": "0 quadros em 0,8 s"
+    },
+    {
+      "group": "execução",
+      "name": "hero de volta à tela: laço retomado",
+      "ok": true,
+      "detail": "61 quadros em 0,5 s"
+    },
+    {
+      "group": "execução",
+      "name": "página oculta: laço parado",
+      "ok": true,
+      "detail": "0 quadros em 0,8 s"
+    },
+    {
+      "group": "interação",
+      "name": "arrastar gira a escultura",
+      "ok": true,
+      "detail": "yaw alvo -1.22 rad"
+    },
+    {
+      "group": "interação",
+      "name": "volta sozinha à pose inicial depois de soltar",
+      "ok": true,
+      "detail": "yaw alvo 0.00 rad"
+    },
+    {
+      "group": "interação",
+      "name": "clique sem arrasto alterna montado/explodido",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "interação",
+      "name": "passar sobre uma legenda destaca o estrato",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "interação",
+      "name": "sair da legenda remove o destaque",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "interação",
+      "name": "apontar para cada estrato no canvas identifica o estrato",
+      "ok": true,
+      "detail": "0,1,2,3"
+    },
+    {
+      "group": "interação",
+      "name": "botão Malha alterna superfície/malha",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "teclado",
+      "name": "setas giram e inclinam",
+      "ok": true,
+      "detail": "yaw 0.40, pitch 0.10"
+    },
+    {
+      "group": "teclado",
+      "name": "Home restaura a pose",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "teclado",
+      "name": "Enter alterna montado/explodido",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "teclado",
+      "name": "Espaço alterna de volta",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "teclado",
+      "name": "tecla 3 fixa o destaque em Dados",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "teclado",
+      "name": "Esc remove o destaque",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "teclado",
+      "name": "foco visível no canvas",
+      "ok": true,
+      "detail": "opacidade do contorno 1"
+    },
+    {
+      "group": "teclado",
+      "name": "ordem de tabulação: ações → figura → legendas → controles → laboratório",
+      "ok": true,
+      "detail": "btn.primary → btn.secondary → text-link → canvas → core-layer → core-layer → core-layer → core-layer → explode → wire → motion → a"
+    },
+    {
+      "group": "teclado",
+      "name": "todo controle do hero tem contorno de foco",
+      "ok": true,
+      "detail": "11/11"
+    },
+    {
+      "group": "robustez",
+      "name": "contexto perdido: laço suspenso, sem exceções",
+      "ok": true,
+      "detail": "0 quadros"
+    },
+    {
+      "group": "robustez",
+      "name": "contexto restaurado: recursos recriados e desenho de volta",
+      "ok": true,
+      "detail": "48 quadros, cobertura 20.2%"
+    },
+    {
+      "group": "robustez",
+      "name": "nenhum erro de página durante a sessão",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "regulador",
+      "name": "taxa limitada (30 q/s): resolução testada e restaurada",
+      "ok": true,
+      "detail": "769×826 → 769×826"
+    },
+    {
+      "group": "regulador",
+      "name": "GPU como gargalo: resolução reduzida e mantida",
+      "ok": true,
+      "detail": "769×826 → 596×640"
+    },
+    {
+      "group": "movimento reduzido",
+      "name": "pt: quadro estático, sem laço nem animações CSS",
+      "ok": true,
+      "detail": "0 quadros, 0 animações"
+    },
+    {
+      "group": "movimento reduzido",
+      "name": "pt: núcleo já aberto e legendas visíveis",
+      "ok": true,
+      "detail": "cobertura 20.5%"
+    },
+    {
+      "group": "movimento reduzido",
+      "name": "pt: interação continua disponível",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "sem JavaScript",
+      "name": "pt: imagem estática carregada, com texto alternativo",
+      "ok": true,
+      "detail": "core-still-640.webp"
+    },
+    {
+      "group": "sem JavaScript",
+      "name": "pt: controles ocultos, legendas e links presentes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "sem JavaScript",
+      "name": "pt: link do laboratório toroidal responde",
+      "ok": true,
+      "detail": "200 http://127.0.0.1:4311/lab/toroidal-knot/"
+    },
+    {
+      "group": "sem WebGL2",
+      "name": "pt: criação do contexto falha → imagem estática",
+      "ok": true,
+      "detail": "core-still-640.webp"
+    },
+    {
+      "group": "movimento reduzido",
+      "name": "en: quadro estático, sem laço nem animações CSS",
+      "ok": true,
+      "detail": "0 quadros, 0 animações"
+    },
+    {
+      "group": "movimento reduzido",
+      "name": "en: núcleo já aberto e legendas visíveis",
+      "ok": true,
+      "detail": "cobertura 20.5%"
+    },
+    {
+      "group": "movimento reduzido",
+      "name": "en: interação continua disponível",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "sem JavaScript",
+      "name": "en: imagem estática carregada, com texto alternativo",
+      "ok": true,
+      "detail": "core-still-640.webp"
+    },
+    {
+      "group": "sem JavaScript",
+      "name": "en: controles ocultos, legendas e links presentes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "sem JavaScript",
+      "name": "en: link do laboratório toroidal responde",
+      "ok": true,
+      "detail": "200 http://127.0.0.1:4311/en/lab/toroidal-knot/"
+    },
+    {
+      "group": "sem WebGL2",
+      "name": "en: criação do contexto falha → imagem estática",
+      "ok": true,
+      "detail": "core-still-640.webp"
+    },
+    {
+      "group": "sem WebGL2",
+      "name": "Chrome com --disable-gpu: imagem estática em vez de WebGL por software",
+      "ok": true,
+      "detail": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "baseline": "cde0d54",
+  "before": {
+    "index.html": {
+      "bytes": 41123,
+      "gzip": 9421
+    },
+    "en/index.html": {
+      "bytes": 39475,
+      "gzip": 9004
+    },
+    "style.css": {
+      "bytes": 37867,
+      "gzip": 8650
+    },
+    "nucleo.js": {
+      "bytes": 867,
+      "gzip": 404
+    },
+    "nucleo-core.js": {
+      "bytes": 5902,
+      "gzip": 2626
+    },
+    "malha-core.js": {
+      "bytes": 12325,
+      "gzip": 4037
+    },
+    "assets/nucleo-computacional.webp": {
+      "bytes": 55334,
+      "gzip": null
+    }
+  },
+  "after": {
+    "index.html": {
+      "bytes": 42229,
+      "gzip": 9761
+    },
+    "en/index.html": {
+      "bytes": 40603,
+      "gzip": 9342
+    },
+    "style.css": {
+      "bytes": 34299,
+      "gzip": 7910
+    },
+    "hero/hero.css": {
+      "bytes": 18510,
+      "gzip": 5303
+    },
+    "hero/hero.js": {
+      "bytes": 15831,
+      "gzip": 5691
+    },
+    "hero/core.js": {
+      "bytes": 13096,
+      "gzip": 4792
+    },
+    "hero/sculpture.js": {
+      "bytes": 15602,
+      "gzip": 4974
+    },
+    "hero/renderer.js": {
+      "bytes": 13176,
+      "gzip": 4517
+    },
+    "hero/shaders.js": {
+      "bytes": 9972,
+      "gzip": 3909
+    },
+    "hero/math.js": {
+      "bytes": 3600,
+      "gzip": 1552
+    },
+    "hero/core-still.webp": {
+      "bytes": 203276,
+      "gzip": null,
+      "note": "baixada apenas sem JavaScript ou sem WebGL2 por hardware"
+    },
+    "hero/core-still-640.webp": {
+      "bytes": 90250,
+      "gzip": null,
+      "note": "baixada apenas sem JavaScript ou sem WebGL2 por hardware"
+    }
+  },
+  "heroRuntimeGzip": {
+    "before": {
+      "scripts": 7067,
+      "still (sempre baixada)": 55334
+    },
+    "after": {
+      "scripts": 25435,
+      "css": 5303,
+      "still (só no fallback; 640w ou 1100w)": [
+        90250,
+        203276
+      ]
+    }
+  },
+  "pageGzip": {
+    "index.html": {
+      "before": 9421,
+      "after": 9761
+    },
+    "en/index.html": {
+      "before": 9004,
+      "after": 9342
+    },
+    "style.css": {
+      "before": 8650,
+      "after": 7910
+    }
+  }
+}
