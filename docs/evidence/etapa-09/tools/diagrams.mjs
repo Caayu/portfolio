@@ -9,7 +9,7 @@ async function sheet(name,panels) {
  for(const mobile of [false,true]) {
   const w=mobile?320:1000,h=mobile?n*350:370;
   const groups=panels.map((p,i)=>`<g transform="translate(${mobile?10:15+i*330},${mobile?10+i*350:15})">${p}</g>`).join('');
-  await fs.writeFile(root+name+(mobile?'-mobile':'')+'.svg',`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}"><style>text{font:17px sans-serif;fill:#10110f}path{stroke-width:2} .title{font-weight:bold}</style><rect width="100%" height="100%" fill="#eceadd"/>${groups}</svg>`);
+  await fs.writeFile(root+name+(mobile?'-mobile':'')+'.svg',`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}"><style>rect{shape-rendering:crispEdges}text{font:17px sans-serif;fill:#10110f}path{stroke-width:2} .title{font-weight:bold}</style><rect width="100%" height="100%" fill="#eceadd"/>${groups}</svg>`);
  }
 }
 const signal=(freq,fn,title,color)=>text(10,24,title)+line(20,180,290,180)+line(20,60,20,290)+`<path d="${path(Array.from({length:241},(_,i)=>[20+270*i/240,180-fn(freq*tau*i/240)*90]))}" fill="none" stroke="${color}"/>`+text(20,320,'0')+text(255,320,'2π');
