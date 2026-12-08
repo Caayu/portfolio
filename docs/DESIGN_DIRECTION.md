@@ -1,5 +1,12 @@
 # Direção de design — identidade preservada
 
+## Internacionalização — Etapa 10
+
+- Preservar identidade, composição do hero, paleta, fontes, ritmo e diagramas dos estudos. Inglês natural pode mudar quebras e alturas; não reduzir conteúdo técnico para imitar a quantidade de linhas portuguesa.
+- Seletor discreto PT/EN com idioma atual sublinhado/lima, links reais e foco existente. Cabeçalho flexível nos estudos; ajuste local da marca/controles até 380 px evita sobreposição. Navegação mobile sem JS fica visível em linha adicional.
+- Recursos compartilhados, incluindo SVGs com uma geometria e rótulos PT/EN via fragmento #en. Capturas originais preservadas, legendas e alt localizados; não reconstruir screenshots.
+- Mesmos IDs e estrutura nos pares; validar cinco tamanhos e scripting ligado/desligado. Ver evidence/etapa-10/TEXT_EXPANSION.md, glossário e arquitetura para manutenção.
+
 ## Nó toroidal — laboratório de computação gráfica (Etapa 09)
 
 - Preservar a matriz visual do hero: canvas620×430, centro(325,209), orientação inicial, paleta, retícula5px, marcas e faixas fora de registro. Link discreto Como funciona e reset ficam sob a legenda, sem alterar a caixa do hero ou o canvas.

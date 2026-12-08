@@ -17,7 +17,7 @@
   <meta name="author" content="Caio Henrique — Caayu">
   <link rel="canonical" href="https://caayu.github.io/portfolio/en/projects/agi-engine/">
   <link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../../../style.css?v=estudo-05">
+  <link rel="stylesheet" href="../../../style.css?v=i18n-10">
   <link rel="stylesheet" href="../../../case-study.css?v=estudo-05">
 
     <link rel="alternate" hreflang="pt-BR" href="https://caayu.github.io/portfolio/projects/agi-engine/" />
@@ -109,7 +109,7 @@
         <section class="case-chapter case-wrap" id="rendering" aria-labelledby="titulo-rendering">
           <div class="case-heading"><span>03</span><h2 id="titulo-rendering">The frame has an owner.</h2></div>
           <div class="case-split">
-            <div class="case-copy"><p>The backend records the frame into a graphics command list, submitted to a <code>DIRECT</code>queue. Two slots maintain their own allocators, upload arenas, and fence values. Before recycling a slot, <code>beginFrame</code> checks its fence: memory safety is part of the pipeline.</p><p>RTV and DSV heaps describe render targets and depth. The shader-visible CBV/SRV/UAV heap supplies texture and shadow tables; per-object constant buffers are bound by GPU addresses in root CBVs.</p></div>
+            <div class="case-copy"><p>The backend records the frame into a graphics command list, submitted to a <code>DIRECT</code> queue. Two slots maintain their own allocators, upload arenas, and fence values. Before recycling a slot, <code>beginFrame</code> checks its fence: memory safety is part of the pipeline.</p><p>RTV and DSV heaps describe render targets and depth. The shader-visible CBV/SRV/UAV heap supplies texture and shadow tables; per-object constant buffers are bound by GPU addresses in root CBVs.</p></div>
             <aside class="case-note"><p><strong>RAII does not finish the GPU's work.</strong> Destroying the wrapper schedules the resource and its descriptors for disposal after the corresponding fence. On failure, the backend stops normal operation; it does not reuse an arena as though submission had completed.</p><p>Initialization uploads have a separate synchronous command list. Its existence does not demonstrate asynchronous execution on a dedicated copy queue.</p></aside>
           </div>
           <figure class="case-diagram case-pipeline">
@@ -166,7 +166,7 @@
           </figure>
           <div class="case-split">
             <div class="case-copy"><h3>Trial A specification</h3><p><strong>Hardware:</strong> Ryzen 7 5800X, Radeon RX 7700 XT, Windows 11. MSVC Release <code>/O2</code>, no LTO/PGO, High priority, affinity <code>0xFF00</code>. Measured code: <code>d61094c</code>; reference in the same binary, with A/A control in separate processes.</p><p><strong>Workload:</strong> an irregular synthetic world, with approximately 10% dynamic bodies. Setup moves these bodies outside the measured interval; the timed call updates proxies and generates pairs. There is no rendering, so resolution does not apply.</p></div>
-            <div class="case-copy"><h3>Method and limitation</h3><p>Five processes per variant. Tree: warmup/samples of 20/200, 20/200, and 10/100; reference: 5/40, 2/12, and 1/4, respectively. Different counts limit interpretation of the tails. Bars show historical medians only.</p><p>No hardware counters, clocks, or temperatures. The benchmark does not demonstrate FPS gains or certify the current <code>main</code> . In the cluster of 4,096 overlapping bodies, the same campaign records 2,944.450 µs versus 5,991.150 µs: the advantage depends on distribution.</p><span class="case-ref"><a href="#fonte-benchmark">[10] Data, protocol, and measured code</a></span></div>
+            <div class="case-copy"><h3>Method and limitation</h3><p>Five processes per variant. Tree: warmup/samples of 20/200, 20/200, and 10/100; reference: 5/40, 2/12, and 1/4, respectively. Different counts limit interpretation of the tails. Bars show historical medians only.</p><p>No hardware counters, clocks, or temperatures. The benchmark does not demonstrate FPS gains or certify the current <code>main</code>. In the cluster of 4,096 overlapping bodies, the same campaign records 2,944.450 µs versus 5,991.150 µs: the advantage depends on distribution.</p><span class="case-ref"><a href="#fonte-benchmark">[10] Data, protocol, and measured code</a></span></div>
           </div>
           <div class="case-brief">
             <div><strong>0.388 ms</strong><span>Loop P50 / 1440p exploration</span></div>

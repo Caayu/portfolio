@@ -5,6 +5,13 @@ import {execFileSync} from 'node:child_process';
 export const root='github-pages';
 export const pages=['index.html',...['agi-engine','vale-verde','cerne','material-studio','vendaguard'].map(x=>`projects/${x}/index.html`),'lab/toroidal-knot/index.html'];
 export const norm=s=>s.replace(/\s+/g,' ').trim();
+// Displayed mathematical literals are localized; identifiers and commands stay exact.
+export const equationFormatting=new Map([
+ ['L = 0,2126 R + 0,7152 G + 0,0722 B','L = 0.2126 R + 0.7152 G + 0.0722 B'],
+ ['ψ = −0,34','ψ = −0.34'],['φ = 0,65','φ = 0.65'],
+ ['[[0,98; 0,20], [−0,20; 0,98]]','[[0.98; 0.20], [−0.20; 0.98]]']
+]);
+export const normalizedCode=s=>equationFormatting.get(s)??s;
 export const source=file=>execFileSync('git',['-C',root,'show',`dc88123d45faba1409248fd7029e432071c65381:${file}`],{encoding:'utf8',maxBuffer:1024*1024});
 export function chunks(html) {
  const entries=[],seen=new Set();let skip=false;
@@ -38,6 +45,7 @@ export async function translate(file) {
   return s.replace(/\S[\s\S]*\S|\S/,map.get(norm(s)));
  });
  html=html.replace('lang="pt-BR"','lang="en-US"').replaceAll('content="pt_BR"','content="en_US"');
+ html=html.replace(/<code>([^<]*)<\/code>/g,(m,s)=>`<code>${normalizedCode(s)}</code>`).replace(/<\/code>\s+([.,;:])/g,'</code>$1');
  const url=new URL(file==='index.html'?'':file.replace('index.html',''),'https://caayu.github.io/portfolio/').href;
  html=html.replaceAll(url,url.replace('/portfolio/','/portfolio/en/'));
  const dest=`en/${file}`,base=path.posix.dirname(file),destbase=path.posix.dirname(dest);
@@ -53,5 +61,5 @@ export async function translate(file) {
  if(file==='lab/toroidal-knot/index.html')html=html.replace(/((?:curve|tube|halftone)(?:-mobile)?\.svg)(?=["\s])/g,'$1#en');
  await fs.mkdir(path.dirname(`${root}/${dest}`),{recursive:true});await fs.writeFile(`${root}/${dest}`,html);
 }
-if(process.argv[2]==='extract')for(const file of pages){const entries=chunks(await fs.readFile(`${root}/${file}`,'utf8'));console.log('\nFILE '+file+' '+entries.length);entries.forEach((s,i)=>console.log(i+' '+s));}
+if(process.argv[2]==='extract')for(const file of pages){const entries=chunks(source(file));console.log('\nFILE '+file+' '+entries.length);entries.forEach((s,i)=>console.log(i+' '+s));}
 if(process.argv[2]==='build')for(const file of process.argv.slice(3).length?process.argv.slice(3):pages)await translate(file);

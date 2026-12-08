@@ -1,0 +1,698 @@
+{
+  "pages": [
+    {
+      "file": "index.html",
+      "url": "https://caayu.github.io/portfolio/",
+      "metadata": "PASS",
+      "reciprocity": "PASS"
+    },
+    {
+      "file": "en/index.html",
+      "url": "https://caayu.github.io/portfolio/en/",
+      "metadata": "PASS",
+      "reciprocity": "PASS"
+    },
+    {
+      "file": "projects/agi-engine/index.html",
+      "url": "https://caayu.github.io/portfolio/projects/agi-engine/",
+      "metadata": "PASS",
+      "reciprocity": "PASS"
+    },
+    {
+      "file": "en/projects/agi-engine/index.html",
+      "url": "https://caayu.github.io/portfolio/en/projects/agi-engine/",
+      "metadata": "PASS",
+      "reciprocity": "PASS"
+    },
+    {
+      "file": "projects/vale-verde/index.html",
+      "url": "https://caayu.github.io/portfolio/projects/vale-verde/",
+      "metadata": "PASS",
+      "reciprocity": "PASS"
+    },
+    {
+      "file": "en/projects/vale-verde/index.html",
+      "url": "https://caayu.github.io/portfolio/en/projects/vale-verde/",
+      "metadata": "PASS",
+      "reciprocity": "PASS"
+    },
+    {
+      "file": "projects/cerne/index.html",
+      "url": "https://caayu.github.io/portfolio/projects/cerne/",
+      "metadata": "PASS",
+      "reciprocity": "PASS"
+    },
+    {
+      "file": "en/projects/cerne/index.html",
+      "url": "https://caayu.github.io/portfolio/en/projects/cerne/",
+      "metadata": "PASS",
+      "reciprocity": "PASS"
+    },
+    {
+      "file": "projects/material-studio/index.html",
+      "url": "https://caayu.github.io/portfolio/projects/material-studio/",
+      "metadata": "PASS",
+      "reciprocity": "PASS"
+    },
+    {
+      "file": "en/projects/material-studio/index.html",
+      "url": "https://caayu.github.io/portfolio/en/projects/material-studio/",
+      "metadata": "PASS",
+      "reciprocity": "PASS"
+    },
+    {
+      "file": "projects/vendaguard/index.html",
+      "url": "https://caayu.github.io/portfolio/projects/vendaguard/",
+      "metadata": "PASS",
+      "reciprocity": "PASS"
+    },
+    {
+      "file": "en/projects/vendaguard/index.html",
+      "url": "https://caayu.github.io/portfolio/en/projects/vendaguard/",
+      "metadata": "PASS",
+      "reciprocity": "PASS"
+    },
+    {
+      "file": "lab/toroidal-knot/index.html",
+      "url": "https://caayu.github.io/portfolio/lab/toroidal-knot/",
+      "metadata": "PASS",
+      "reciprocity": "PASS"
+    },
+    {
+      "file": "en/lab/toroidal-knot/index.html",
+      "url": "https://caayu.github.io/portfolio/en/lab/toroidal-knot/",
+      "metadata": "PASS",
+      "reciprocity": "PASS"
+    }
+  ],
+  "resources": [
+    {
+      "page": "index.html",
+      "target": "favicon.svg"
+    },
+    {
+      "page": "index.html",
+      "target": "style.css"
+    },
+    {
+      "page": "index.html",
+      "target": "app.js"
+    },
+    {
+      "page": "index.html",
+      "target": "malha.js"
+    },
+    {
+      "page": "index.html",
+      "target": "language.js"
+    },
+    {
+      "page": "index.html",
+      "target": "assets/no-toroidal.png"
+    },
+    {
+      "page": "index.html",
+      "target": "assets/engine.webp"
+    },
+    {
+      "page": "index.html",
+      "target": "assets/fazendinha.png"
+    },
+    {
+      "page": "index.html",
+      "target": "assets/cerne.webp"
+    },
+    {
+      "page": "index.html",
+      "target": "assets/material.webp"
+    },
+    {
+      "page": "index.html",
+      "target": "assets/vendaguard.svg"
+    },
+    {
+      "page": "index.html",
+      "target": "assets/vendaguard-acoes.webp"
+    },
+    {
+      "page": "en/index.html",
+      "target": "favicon.svg"
+    },
+    {
+      "page": "en/index.html",
+      "target": "style.css"
+    },
+    {
+      "page": "en/index.html",
+      "target": "app.js"
+    },
+    {
+      "page": "en/index.html",
+      "target": "malha.js"
+    },
+    {
+      "page": "en/index.html",
+      "target": "language.js"
+    },
+    {
+      "page": "en/index.html",
+      "target": "assets/no-toroidal.png"
+    },
+    {
+      "page": "en/index.html",
+      "target": "assets/engine.webp"
+    },
+    {
+      "page": "en/index.html",
+      "target": "assets/fazendinha.png"
+    },
+    {
+      "page": "en/index.html",
+      "target": "assets/cerne.webp"
+    },
+    {
+      "page": "en/index.html",
+      "target": "assets/material.webp"
+    },
+    {
+      "page": "en/index.html",
+      "target": "assets/vendaguard.svg"
+    },
+    {
+      "page": "en/index.html",
+      "target": "assets/vendaguard-acoes.webp"
+    },
+    {
+      "page": "projects/agi-engine/index.html",
+      "target": "favicon.svg"
+    },
+    {
+      "page": "projects/agi-engine/index.html",
+      "target": "style.css"
+    },
+    {
+      "page": "projects/agi-engine/index.html",
+      "target": "case-study.css"
+    },
+    {
+      "page": "projects/agi-engine/index.html",
+      "target": "language.js"
+    },
+    {
+      "page": "projects/agi-engine/index.html",
+      "target": "assets/agi-engine/village-800.webp"
+    },
+    {
+      "page": "projects/agi-engine/index.html",
+      "target": "assets/agi-engine/village-1600.webp"
+    },
+    {
+      "page": "projects/agi-engine/index.html",
+      "target": "assets/agi-engine/collision-800.webp"
+    },
+    {
+      "page": "projects/agi-engine/index.html",
+      "target": "assets/agi-engine/collision-1600.webp"
+    },
+    {
+      "page": "projects/agi-engine/index.html",
+      "target": "assets/agi-engine/lab-960.webp"
+    },
+    {
+      "page": "en/projects/agi-engine/index.html",
+      "target": "favicon.svg"
+    },
+    {
+      "page": "en/projects/agi-engine/index.html",
+      "target": "style.css"
+    },
+    {
+      "page": "en/projects/agi-engine/index.html",
+      "target": "case-study.css"
+    },
+    {
+      "page": "en/projects/agi-engine/index.html",
+      "target": "language.js"
+    },
+    {
+      "page": "en/projects/agi-engine/index.html",
+      "target": "assets/agi-engine/village-800.webp"
+    },
+    {
+      "page": "en/projects/agi-engine/index.html",
+      "target": "assets/agi-engine/village-1600.webp"
+    },
+    {
+      "page": "en/projects/agi-engine/index.html",
+      "target": "assets/agi-engine/collision-800.webp"
+    },
+    {
+      "page": "en/projects/agi-engine/index.html",
+      "target": "assets/agi-engine/collision-1600.webp"
+    },
+    {
+      "page": "en/projects/agi-engine/index.html",
+      "target": "assets/agi-engine/lab-960.webp"
+    },
+    {
+      "page": "projects/vale-verde/index.html",
+      "target": "favicon.svg"
+    },
+    {
+      "page": "projects/vale-verde/index.html",
+      "target": "style.css"
+    },
+    {
+      "page": "projects/vale-verde/index.html",
+      "target": "case-study.css"
+    },
+    {
+      "page": "projects/vale-verde/index.html",
+      "target": "projects/vale-verde/vale-verde.css"
+    },
+    {
+      "page": "projects/vale-verde/index.html",
+      "target": "language.js"
+    },
+    {
+      "page": "projects/vale-verde/index.html",
+      "target": "assets/vale-verde/farm.png"
+    },
+    {
+      "page": "projects/vale-verde/index.html",
+      "target": "assets/vale-verde/farm.png"
+    },
+    {
+      "page": "projects/vale-verde/index.html",
+      "target": "assets/vale-verde/hd2d-morning.webp"
+    },
+    {
+      "page": "projects/vale-verde/index.html",
+      "target": "assets/vale-verde/hd2d-winter.webp"
+    },
+    {
+      "page": "projects/vale-verde/index.html",
+      "target": "assets/vale-verde/house.png"
+    },
+    {
+      "page": "en/projects/vale-verde/index.html",
+      "target": "favicon.svg"
+    },
+    {
+      "page": "en/projects/vale-verde/index.html",
+      "target": "style.css"
+    },
+    {
+      "page": "en/projects/vale-verde/index.html",
+      "target": "case-study.css"
+    },
+    {
+      "page": "en/projects/vale-verde/index.html",
+      "target": "projects/vale-verde/vale-verde.css"
+    },
+    {
+      "page": "en/projects/vale-verde/index.html",
+      "target": "language.js"
+    },
+    {
+      "page": "en/projects/vale-verde/index.html",
+      "target": "assets/vale-verde/farm.png"
+    },
+    {
+      "page": "en/projects/vale-verde/index.html",
+      "target": "assets/vale-verde/farm.png"
+    },
+    {
+      "page": "en/projects/vale-verde/index.html",
+      "target": "assets/vale-verde/hd2d-morning.webp"
+    },
+    {
+      "page": "en/projects/vale-verde/index.html",
+      "target": "assets/vale-verde/hd2d-winter.webp"
+    },
+    {
+      "page": "en/projects/vale-verde/index.html",
+      "target": "assets/vale-verde/house.png"
+    },
+    {
+      "page": "projects/cerne/index.html",
+      "target": "favicon.svg"
+    },
+    {
+      "page": "projects/cerne/index.html",
+      "target": "style.css"
+    },
+    {
+      "page": "projects/cerne/index.html",
+      "target": "case-study.css"
+    },
+    {
+      "page": "projects/cerne/index.html",
+      "target": "projects/cerne/cerne.css"
+    },
+    {
+      "page": "projects/cerne/index.html",
+      "target": "language.js"
+    },
+    {
+      "page": "projects/cerne/index.html",
+      "target": "assets/cerne/aos-soa.webp"
+    },
+    {
+      "page": "projects/cerne/index.html",
+      "target": "assets/cerne/cache.webp"
+    },
+    {
+      "page": "projects/cerne/index.html",
+      "target": "assets/cerne/transformacoes.webp"
+    },
+    {
+      "page": "projects/cerne/index.html",
+      "target": "assets/cerne/debugger.webp"
+    },
+    {
+      "page": "projects/cerne/index.html",
+      "target": "assets/cerne/performance.webp"
+    },
+    {
+      "page": "en/projects/cerne/index.html",
+      "target": "favicon.svg"
+    },
+    {
+      "page": "en/projects/cerne/index.html",
+      "target": "style.css"
+    },
+    {
+      "page": "en/projects/cerne/index.html",
+      "target": "case-study.css"
+    },
+    {
+      "page": "en/projects/cerne/index.html",
+      "target": "projects/cerne/cerne.css"
+    },
+    {
+      "page": "en/projects/cerne/index.html",
+      "target": "language.js"
+    },
+    {
+      "page": "en/projects/cerne/index.html",
+      "target": "assets/cerne/aos-soa.webp"
+    },
+    {
+      "page": "en/projects/cerne/index.html",
+      "target": "assets/cerne/cache.webp"
+    },
+    {
+      "page": "en/projects/cerne/index.html",
+      "target": "assets/cerne/transformacoes.webp"
+    },
+    {
+      "page": "en/projects/cerne/index.html",
+      "target": "assets/cerne/debugger.webp"
+    },
+    {
+      "page": "en/projects/cerne/index.html",
+      "target": "assets/cerne/performance.webp"
+    },
+    {
+      "page": "projects/material-studio/index.html",
+      "target": "favicon.svg"
+    },
+    {
+      "page": "projects/material-studio/index.html",
+      "target": "style.css"
+    },
+    {
+      "page": "projects/material-studio/index.html",
+      "target": "case-study.css"
+    },
+    {
+      "page": "projects/material-studio/index.html",
+      "target": "projects/material-studio/material-studio.css"
+    },
+    {
+      "page": "projects/material-studio/index.html",
+      "target": "language.js"
+    },
+    {
+      "page": "projects/material-studio/index.html",
+      "target": "assets/material-studio/viewer.webp"
+    },
+    {
+      "page": "projects/material-studio/index.html",
+      "target": "assets/material-studio/albedo.png"
+    },
+    {
+      "page": "projects/material-studio/index.html",
+      "target": "assets/material-studio/normal.png"
+    },
+    {
+      "page": "projects/material-studio/index.html",
+      "target": "assets/material-studio/roughness.png"
+    },
+    {
+      "page": "projects/material-studio/index.html",
+      "target": "assets/material-studio/metallic.png"
+    },
+    {
+      "page": "projects/material-studio/index.html",
+      "target": "assets/material-studio/ao.png"
+    },
+    {
+      "page": "projects/material-studio/index.html",
+      "target": "assets/material-studio/height.png"
+    },
+    {
+      "page": "en/projects/material-studio/index.html",
+      "target": "favicon.svg"
+    },
+    {
+      "page": "en/projects/material-studio/index.html",
+      "target": "style.css"
+    },
+    {
+      "page": "en/projects/material-studio/index.html",
+      "target": "case-study.css"
+    },
+    {
+      "page": "en/projects/material-studio/index.html",
+      "target": "projects/material-studio/material-studio.css"
+    },
+    {
+      "page": "en/projects/material-studio/index.html",
+      "target": "language.js"
+    },
+    {
+      "page": "en/projects/material-studio/index.html",
+      "target": "assets/material-studio/viewer.webp"
+    },
+    {
+      "page": "en/projects/material-studio/index.html",
+      "target": "assets/material-studio/albedo.png"
+    },
+    {
+      "page": "en/projects/material-studio/index.html",
+      "target": "assets/material-studio/normal.png"
+    },
+    {
+      "page": "en/projects/material-studio/index.html",
+      "target": "assets/material-studio/roughness.png"
+    },
+    {
+      "page": "en/projects/material-studio/index.html",
+      "target": "assets/material-studio/metallic.png"
+    },
+    {
+      "page": "en/projects/material-studio/index.html",
+      "target": "assets/material-studio/ao.png"
+    },
+    {
+      "page": "en/projects/material-studio/index.html",
+      "target": "assets/material-studio/height.png"
+    },
+    {
+      "page": "projects/vendaguard/index.html",
+      "target": "favicon.svg"
+    },
+    {
+      "page": "projects/vendaguard/index.html",
+      "target": "style.css"
+    },
+    {
+      "page": "projects/vendaguard/index.html",
+      "target": "case-study.css"
+    },
+    {
+      "page": "projects/vendaguard/index.html",
+      "target": "projects/vendaguard/vendaguard.css"
+    },
+    {
+      "page": "projects/vendaguard/index.html",
+      "target": "language.js"
+    },
+    {
+      "page": "projects/vendaguard/index.html",
+      "target": "assets/vendaguard/galeria-topo.webp"
+    },
+    {
+      "page": "projects/vendaguard/index.html",
+      "target": "assets/vendaguard/acoes-detail.webp"
+    },
+    {
+      "page": "projects/vendaguard/index.html",
+      "target": "assets/vendaguard/composicao.webp"
+    },
+    {
+      "page": "en/projects/vendaguard/index.html",
+      "target": "favicon.svg"
+    },
+    {
+      "page": "en/projects/vendaguard/index.html",
+      "target": "style.css"
+    },
+    {
+      "page": "en/projects/vendaguard/index.html",
+      "target": "case-study.css"
+    },
+    {
+      "page": "en/projects/vendaguard/index.html",
+      "target": "projects/vendaguard/vendaguard.css"
+    },
+    {
+      "page": "en/projects/vendaguard/index.html",
+      "target": "language.js"
+    },
+    {
+      "page": "en/projects/vendaguard/index.html",
+      "target": "assets/vendaguard/galeria-topo.webp"
+    },
+    {
+      "page": "en/projects/vendaguard/index.html",
+      "target": "assets/vendaguard/acoes-detail.webp"
+    },
+    {
+      "page": "en/projects/vendaguard/index.html",
+      "target": "assets/vendaguard/composicao.webp"
+    },
+    {
+      "page": "lab/toroidal-knot/index.html",
+      "target": "favicon.svg"
+    },
+    {
+      "page": "lab/toroidal-knot/index.html",
+      "target": "style.css"
+    },
+    {
+      "page": "lab/toroidal-knot/index.html",
+      "target": "case-study.css"
+    },
+    {
+      "page": "lab/toroidal-knot/index.html",
+      "target": "lab/toroidal-knot/lab.css"
+    },
+    {
+      "page": "lab/toroidal-knot/index.html",
+      "target": "lab/toroidal-knot/lab.js"
+    },
+    {
+      "page": "lab/toroidal-knot/index.html",
+      "target": "language.js"
+    },
+    {
+      "page": "lab/toroidal-knot/index.html",
+      "target": "assets/no-toroidal.png"
+    },
+    {
+      "page": "lab/toroidal-knot/index.html",
+      "target": "lab/toroidal-knot/curve-mobile.svg"
+    },
+    {
+      "page": "lab/toroidal-knot/index.html",
+      "target": "lab/toroidal-knot/curve.svg"
+    },
+    {
+      "page": "lab/toroidal-knot/index.html",
+      "target": "lab/toroidal-knot/tube-mobile.svg"
+    },
+    {
+      "page": "lab/toroidal-knot/index.html",
+      "target": "lab/toroidal-knot/tube.svg"
+    },
+    {
+      "page": "lab/toroidal-knot/index.html",
+      "target": "lab/toroidal-knot/halftone-mobile.svg"
+    },
+    {
+      "page": "lab/toroidal-knot/index.html",
+      "target": "lab/toroidal-knot/halftone.svg"
+    },
+    {
+      "page": "en/lab/toroidal-knot/index.html",
+      "target": "favicon.svg"
+    },
+    {
+      "page": "en/lab/toroidal-knot/index.html",
+      "target": "style.css"
+    },
+    {
+      "page": "en/lab/toroidal-knot/index.html",
+      "target": "case-study.css"
+    },
+    {
+      "page": "en/lab/toroidal-knot/index.html",
+      "target": "lab/toroidal-knot/lab.css"
+    },
+    {
+      "page": "en/lab/toroidal-knot/index.html",
+      "target": "lab/toroidal-knot/lab.js"
+    },
+    {
+      "page": "en/lab/toroidal-knot/index.html",
+      "target": "language.js"
+    },
+    {
+      "page": "en/lab/toroidal-knot/index.html",
+      "target": "assets/no-toroidal.png"
+    },
+    {
+      "page": "en/lab/toroidal-knot/index.html",
+      "target": "lab/toroidal-knot/curve-mobile.svg"
+    },
+    {
+      "page": "en/lab/toroidal-knot/index.html",
+      "target": "lab/toroidal-knot/curve.svg"
+    },
+    {
+      "page": "en/lab/toroidal-knot/index.html",
+      "target": "lab/toroidal-knot/tube-mobile.svg"
+    },
+    {
+      "page": "en/lab/toroidal-knot/index.html",
+      "target": "lab/toroidal-knot/tube.svg"
+    },
+    {
+      "page": "en/lab/toroidal-knot/index.html",
+      "target": "lab/toroidal-knot/halftone-mobile.svg"
+    },
+    {
+      "page": "en/lab/toroidal-knot/index.html",
+      "target": "lab/toroidal-knot/halftone.svg"
+    }
+  ],
+  "sitemap": [
+    "https://caayu.github.io/portfolio/",
+    "https://caayu.github.io/portfolio/en/",
+    "https://caayu.github.io/portfolio/projects/agi-engine/",
+    "https://caayu.github.io/portfolio/en/projects/agi-engine/",
+    "https://caayu.github.io/portfolio/projects/vale-verde/",
+    "https://caayu.github.io/portfolio/en/projects/vale-verde/",
+    "https://caayu.github.io/portfolio/projects/cerne/",
+    "https://caayu.github.io/portfolio/en/projects/cerne/",
+    "https://caayu.github.io/portfolio/projects/material-studio/",
+    "https://caayu.github.io/portfolio/en/projects/material-studio/",
+    "https://caayu.github.io/portfolio/projects/vendaguard/",
+    "https://caayu.github.io/portfolio/en/projects/vendaguard/",
+    "https://caayu.github.io/portfolio/lab/toroidal-knot/",
+    "https://caayu.github.io/portfolio/en/lab/toroidal-knot/"
+  ]
+}

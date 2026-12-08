@@ -1,0 +1,126 @@
+{
+  "base": "dc88123d45faba1409248fd7029e432071c65381",
+  "pages": [
+    {
+      "key": "home",
+      "sourceSegments": 223,
+      "translatedSegments": 146
+    },
+    {
+      "key": "agi-engine",
+      "sourceSegments": 319,
+      "translatedSegments": 275
+    },
+    {
+      "key": "vale-verde",
+      "sourceSegments": 294,
+      "translatedSegments": 266
+    },
+    {
+      "key": "cerne",
+      "sourceSegments": 391,
+      "translatedSegments": 348
+    },
+    {
+      "key": "material-studio",
+      "sourceSegments": 213,
+      "translatedSegments": 180
+    },
+    {
+      "key": "vendaguard",
+      "sourceSegments": 222,
+      "translatedSegments": 179
+    },
+    {
+      "key": "toroidal-knot",
+      "sourceSegments": 171,
+      "translatedSegments": 143
+    }
+  ],
+  "numericExceptions": [
+    {
+      "key": "agi-engine",
+      "i": "72",
+      "pt": "Ações, cápsula do personagem, câmera em 1ª/3ª pessoa.",
+      "en": "Actions, character capsule, first/third-person camera.",
+      "reason": "1ª/3ª pessoa rendered as first/third-person; same camera modes."
+    },
+    {
+      "key": "cerne",
+      "i": "15",
+      "pt": ", 03/12/2026, Apple M5). O mapa é calculado pelo modelo: os bytes desenhados não são uma leitura da cache física.",
+      "en": ", Dec 3, 2026, Apple M5). The map is computed by the model: the drawn bytes are not a reading of the physical cache. Original screenshot in Portuguese.",
+      "reason": "Date rendered with an English month name; reviewed manually."
+    },
+    {
+      "key": "cerne",
+      "i": "146",
+      "pt": ", 03/12/2026. A etiqueta “Calculado pelo modelo” acompanha os totais. Toque na captura para ampliar.",
+      "en": ", Dec 3, 2026. The “Computed by the model” label accompanies totals. Select the screenshot to enlarge it. Original screenshot in Portuguese.",
+      "reason": "Date rendered with an English month name; reviewed manually."
+    },
+    {
+      "key": "cerne",
+      "i": "157",
+      "pt": ", 03/12/2026. Captura histórica, preservada sem recorte; abrir para ler os parâmetros.",
+      "en": ", Dec 3, 2026. Historical screenshot, preserved without cropping; open it to read the parameters. Original screenshot in Portuguese.",
+      "reason": "Date rendered with an English month name; reviewed manually."
+    },
+    {
+      "key": "cerne",
+      "i": "212",
+      "pt": ", 03/12/2026, Apple M5 / container AArch64. O Assembly desta captura histórica não é x86-64 do Windows.",
+      "en": ", Dec 3, 2026, Apple M5 / AArch64 container. The Assembly in this historical screenshot is not Windows x86-64.",
+      "reason": "Date rendered with an English month name; reviewed manually."
+    },
+    {
+      "key": "cerne",
+      "i": "244",
+      "pt": ", 04/12/2026. Dez rodadas × cinco lotes por variante; aquecimento de 120 ms; região mínima de 5 ms; ordem aleatória, seed de ordem 1. Dados do arquivo",
+      "en": ", Dec 4, 2026. Ten rounds × five batches per variant; 120 ms warmup; minimum 5 ms region; random order, order seed 1. Data from file",
+      "reason": "Date rendered with an English month name; reviewed manually."
+    },
+    {
+      "key": "cerne",
+      "i": "298",
+      "pt": ". O registro mais recente é de 06/12/2026, em",
+      "en": ". The latest record is dated Dec 6, 2026, at",
+      "reason": "Date rendered with an English month name; reviewed manually."
+    },
+    {
+      "key": "vendaguard",
+      "i": "43",
+      "pt": "Aprovado pelo proprietário em 02/12/2026",
+      "en": "Approved by the owner on Dec 2, 2026",
+      "reason": "Date rendered with an English month name; reviewed manually."
+    },
+    {
+      "key": "vendaguard",
+      "i": "101",
+      "pt": "A aprovação visual do proprietário, em 02/12/2026, é distinta da autoavaliação e da revisão independente registradas no projeto. Não foi transformada em nota retroativa.",
+      "en": "The owner's visual approval on Dec 2, 2026 is distinct from the self-assessment and independent review recorded in the project. It has not been converted into a retroactive score.",
+      "reason": "Date rendered with an English month name; reviewed manually."
+    },
+    {
+      "key": "vendaguard",
+      "i": "114",
+      "pt": "Medição local de 02/12/2026, build de produção, Lighthouse 13.6.0 / Chrome 158, Windows 11 e Ryzen 7 5800X. Três execuções por rota, mediana como gate.",
+      "en": "Local measurement on Dec 2, 2026, production build, Lighthouse 13.6.0 / Chrome 158, Windows 11, and Ryzen 7 5800X. Three runs per route, median used as the gate.",
+      "reason": "Date rendered with an English month name; reviewed manually."
+    },
+    {
+      "key": "vendaguard",
+      "i": "152",
+      "pt": "No encerramento de 02/12/2026, a execução",
+      "en": "At completion on Dec 2, 2026, run",
+      "reason": "Date rendered with an English month name; reviewed manually."
+    },
+    {
+      "key": "vendaguard",
+      "i": "200",
+      "pt": "Encerramento v0.3.1 e aprovação de 02/12/2026",
+      "en": "v0.3.1 completion and approval on Dec 2, 2026",
+      "reason": "Date rendered with an English month name; reviewed manually."
+    }
+  ]
+}

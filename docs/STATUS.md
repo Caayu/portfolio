@@ -1,5 +1,15 @@
 # Status — Portfolio 2.0
 
+## Etapa 10 — concluída tecnicamente na branch; editorial final pendente
+
+- Data: 2026-12-08 (America/Sao_Paulo), base dc88123d45faba1409248fd7029e432071c65381, feat/portfolio-v2. 14 páginas: sete PT-BR preservadas e sete EN-US estáticas sob en/. Sem merge, publicação ou início da Etapa 11.
+- Home, cinco estudos e seis capítulos do laboratório traduzidos, com atributos acessíveis, controles, estados e mensagens. Mesmos cargos/períodos, limites, autoria e números históricos. Revisão em duas passagens por IA, sem alegação de falante nativo humano; aprovação editorial final do proprietário pendente.
+- Seletor PT/EN por links reais, idioma atual explícito, teclado/foco e página correspondente sem JS; âncora preservada por melhoria progressiva. CSS/fontes/43 assets únicos; malha-core.js e algoritmos intactos. SVGs explicativos com uma geometria e dois vocabulários selecionados por fragmento CSS.
+- SEO localizado em todos os pares: canonical, hreflang recíproco, x-default PT e sitemap com 14 destinos futuros. 148 caminhos relativos de recursos nos 14 HTMLs verificados, incluindo /portfolio/en/. Não se alegou publicação.
+- Matriz final: 140 casos nos cinco viewports com/sem JS, 274 links locais, sem overflow/sobreposição/console/recursos/imagens com falha; sete pares com estrutura/IDs e comandos preservados; quatro fórmulas com notação decimal localizada. Bancada e mensagens PT/EN verificadas; nove testes matemáticos PASS; 280 comparações do canvas idênticas à base.
+- Lighthouse: 84 execuções (14 páginas, mobile/desktop, três cada). Performance 99–100; demais categorias mínimos 100/100/100; CLS máximo 0,030783, metas cumpridas em todas; 0 warnings. Método anterior reutilizado; medição local do portfólio, sem auditoria geral da Etapa 13.
+- [Evidências, screenshots, glossário e manutenção](evidence/etapa-10/README.md). Expansão do inglês registrada separadamente. Chrome/Windows e mobile emulado; aparelho físico/outros motores/leitor de tela não avaliados. Pendências profissionais anteriores preservadas. A 459f4d7, B ff0b8d4, C f7a5046 e commit D que contém esta seção; push restrito à branch autorizada.
+
 ## Etapa 09 — concluída na branch; não publicada
 
 - Data: 2026-12-07 (America/Sao_Paulo). Base aprovada 072e95c8d0ce6692caaccac0961354d51a3c36fd, branch feat/portfolio-v2. Commits incrementais de núcleo/interação, laboratório e evidências. Sem merge/publicação ou Etapa 10.

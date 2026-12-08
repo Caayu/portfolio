@@ -75,7 +75,7 @@
   "100": "[4] Controller and PhysicsWorld",
   "101": "The frame has an owner.",
   "102": "The backend records the frame into a graphics command list, submitted to a",
-  "103": "queue. Two slots maintain their own allocators, upload arenas, and fence values. Before recycling a slot,",
+  "103": " queue. Two slots maintain their own allocators, upload arenas, and fence values. Before recycling a slot,",
   "104": "checks its fence: memory safety is part of the pipeline.",
   "105": "RTV and DSV heaps describe render targets and depth. The shader-visible CBV/SRV/UAV heap supplies texture and shadow tables; per-object constant buffers are bound by GPU addresses in root CBVs.",
   "106": "RAII does not finish the GPU's work.",

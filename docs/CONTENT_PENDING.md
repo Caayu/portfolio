@@ -12,7 +12,7 @@ Nada nesta lista foi inferido como fato profissional novo. Texto atual é refer�
 | 08 — Material Studio | Estudo em projects/material-studio, main 2f660aa, v0.1.0 candidata; seis capítulos, arquitetura, pipeline, inspeção, decisões e S01 real. | Entrega editorial concluída. No projeto: Rust/Tauri/build/WebGL/Gemini sem gate completo comprovado, 4K experimental e sem instalador validado. Captura e PNGs S01 são evidência pontual, não validação integral. Ver evidence/etapa-08/MATERIAL_STUDIO_SOURCES.md. |
 | 08 — VendaGuard | Estudo em projects/vendaguard, main 4cc8bb2, encerramento v0.3.1; seis capítulos, identidade, monorepo, server-first e qualidade. | Entrega editorial concluída. Monitoramento/filas/notificações/checkout são futuros. Capturas v0.3.1 com dados demonstrativos e testes históricos identificados; home mantém a captura aprovada v0.3.0. Leitor de tela real segue pendente no projeto. Ver evidence/etapa-08/VENDAGUARD_SOURCES.md. |
 | 09 | Explicação do toro baseada no código aprovado, intenção de impressão preservada e limites conhecidos. | Concluída em lab/toroidal-knot, cinco modos, equações reais e diagramas sem JS. Auditoria matemática, medições e validação em evidence/etapa-09. Não é WebGL, Frenet–Serret, perspectiva ou Lambert convencional. |
-| 10 | Traduções aprovadas, nomenclatura profissional PT/EN e preferência de idioma. | Site atual somente PT-BR. |
+| 10 | Traduções PT/EN, terminologia profissional e técnica. | 14 páginas implementadas e revisadas em duas passagens por IA. Aprovação editorial final do proprietário pendente; sem revisão humana nativa alegada. Ver evidence/etapa-10. |
 | 11 | Currículos PT/EN aprovados, links profissionais desejados e confirmação de e-mail. | Não há currículo/LinkedIn no site; e-mail existente não foi testado com envio. |
 | 12 | Artigos reais, datas, código/figuras autorizados e temas que o autor quer sustentar. | Journal não existe; não gerar histórico fictício. |
 
@@ -78,3 +78,10 @@ Pendências não bloqueiam a conclusão da auditoria. Na Etapa 02, bastará prim
 - Os ensaios comparativos são exploratórios: houve interferência de diagnósticos no mesmo computador e variação importante no controle Malha. Uma futura decisão de otimização exige repetir com carga controlada; medianas menores do candidato não certificam ganho estável na cauda.
 - Validação restrita a Chrome/Windows e toque/DPR emulados. Aparelhos físicos, outros motores e leitor de tela seguem não testados; não impedem a documentação do recorte existente. Publicação exige outra autorização; não ocorreu nesta etapa.
 - Etapa13: investigar LCP mobile histórico do Cerne1.881ms, Material Studio2.156ms e VendaGuard1.857ms. Nenhuma dessas páginas foi alterada na Etapa09. Experiências profissionais, traduções/currículos e demais pendências anteriores permanecem abertas; Etapa10 não iniciada.
+
+## Etapa 10 — aprovação editorial final pendente
+
+- 14 páginas PT/EN concluídas tecnicamente e revisadas por agente em fidelidade e naturalidade. Proprietário ainda deve aprovar a redação final, especialmente cargos e posicionamento. Não houve revisão por falante nativo humano.
+- Confirmar disponibilidade atual/tipo de oportunidade e possíveis experiências anteriores a abril de 2019; seleção e sobreposições preservadas nos dois idiomas.
+- Limites, autoria assistida por IA, maturidade dos produtos e métricas históricas mantidos. Não foram criadas releases, resultados atuais ou alegações de operação.
+- As URLs canônicas inglesas são destinos futuros; esta etapa não publicou o site. Currículos, Journal e Etapa 11 continuam fora do escopo.

@@ -18,7 +18,9 @@ Títulos adaptados ao contexto: “Anatomy of a Frame”, “A World in the Maki
 
 Revisados tempos verbais de implementação versus planos; vocabulário de resource lifetime, frame budget, broadphase/narrowphase, orthographic projection, wireframe e halftone; cargos, legendas, alt, controles e mensagens. Mantidos nomes próprios e identificadores. Meses ingleses evitam ambiguidade DD/MM; separadores numéricos foram localizados sem mudar valores. As capturas continuam nos idiomas originais; legendas esclarecem português quando necessário.
 
-`editorial-numbers.json` compara números nos segmentos traduzidos. Exceções revisadas: datas numéricas convertidas para mês por extenso e “1ª/3ª pessoa” convertido para “first/third-person”. Não são alterações de valor. Testes de estrutura e blocos de código complementam essa revisão, sem provar equivalência semântica sozinhos.
+`editorial-numbers.json` compara números nos segmentos traduzidos. Exceções revisadas: datas numéricas convertidas para mês por extenso e “1ª/3ª pessoa” convertido para “first/third-person”. Não são alterações de valor. Quatro expressões matemáticas dentro de `code` localizam apenas vírgula decimal para ponto: luminância do Material Studio, yaw, pitch e matriz plana do laboratório. Identificadores/comandos permanecem exatos; a paridade de código normaliza exclusivamente essas quatro apresentações. Testes estruturais complementam a revisão sem provar equivalência semântica sozinhos.
+
+A leitura dos parágrafos completos também corrigiu espaços entre código e prosa (`DIRECT queue`, `.faz files`, `destroy event`) e o artigo em `an Update chain`. Esses ajustes estão no conteúdo final e no mapa reproduzível da tradução inicial. A revalidação editorial dirigida cobre as cinco páginas inglesas afetadas, nos mesmos cinco tamanhos e com/sem JS, após o Lighthouse; não houve alteração de runtime ou conteúdo da abertura por essas correções.
 
 ## Pendências preservadas
 

@@ -6,11 +6,13 @@ for(const file of process.argv.slice(2).length?process.argv.slice(2):pages) {
  const slug=file.replace(/index.html$/,'');
  for(const en of [false,true]) {
   const f=(en?'en/':'')+file;let html=await fs.readFile(`${root}/${f}`,'utf8');
+  html=html.replace(/<(?:script|link)\b[^>]*>/g,tag=>tag.replace(/((?:style\.css|app\.js|lab\.js))(?:\?[^"\s]*)?(?=")/g,'$1?v=i18n-10'));
+  html=html.replace(/(href="https:[^"]+)\?v=i18n-10"/g,'$1"');
   if(html.includes('class="language-switch"')){
    if(!html.includes('property="og:image:alt"')){
     html=html.replace('</head>',`<meta property="og:image:alt" content="${html.match(/<img\b[^>]*\balt="([^"]+)"/)?.[1]||'Caayu'}" />\n</head>`);
-    await fs.writeFile(`${root}/${f}`,html);
    }
+   await fs.writeFile(`${root}/${f}`,html);
    continue;
   }
   const dir=path.posix.dirname(f),rel=t=>path.posix.relative(dir,t)||'./';
