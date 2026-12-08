@@ -6,10 +6,16 @@
 <meta name="description" content="Estudo técnico do Cerne: arquitetura local, aprendizagem por evidências, modelos computacionais, execução C++, GDB e benchmarks reais. Fontes, decisões e limites.">
 <meta property="og:title" content="Cerne — Aprender observando o software"><meta property="og:description" content="Um caderno de laboratório: dos modelos didáticos à compilação, depuração e medição real de C++."><meta property="og:type" content="article"><meta property="og:locale" content="pt_BR"><meta property="og:url" content="https://caayu.github.io/portfolio/projects/cerne/"><meta property="og:image" content="https://caayu.github.io/portfolio/assets/cerne/aos-soa.webp"><meta property="og:image:alt" content="Captura histórica do experimento AoS e SoA do Cerne, com mapa de bytes e previsão."><meta name="twitter:card" content="summary_large_image"><meta name="author" content="Caio Henrique — Caayu">
 <link rel="canonical" href="https://caayu.github.io/portfolio/projects/cerne/"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../../style.css?v=4.1"><link rel="stylesheet" href="../../case-study.css?v=5"><link rel="stylesheet" href="cerne.css?v=7">
+
+    <link rel="alternate" hreflang="pt-BR" href="https://caayu.github.io/portfolio/projects/cerne/" />
+    <link rel="alternate" hreflang="en-US" href="https://caayu.github.io/portfolio/en/projects/cerne/" />
+    <link rel="alternate" hreflang="x-default" href="https://caayu.github.io/portfolio/projects/cerne/" />
+    <script src="../../language.js" defer></script>
+<meta property="og:locale:alternate" content="en_US" />
 </head>
 <body class="case-study cerne-study">
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
-<header class="case-top case-wrap"><a class="case-brand" href="../../" aria-label="Caayu, início">Caayu</a><a href="../../#cerne">← Voltar aos projetos</a></header>
+<header class="case-top case-wrap"><a class="case-brand" href="../../" aria-label="Caayu, início">Caayu</a><a href="../../#cerne">← Voltar aos projetos</a><nav class="language-switch" aria-label="Idioma"><a href="index.html" lang="pt-BR" hreflang="pt-BR" aria-current="page" aria-label="Português (idioma atual)">PT</a><span aria-hidden="true">/</span><a href="../../en/projects/cerne/index.html" lang="en-US" hreflang="en-US" aria-label="English">EN</a></nav></header>
 <main id="conteudo"><article>
 <header class="case-hero case-wrap"><p class="case-label">Estudo de caso 03 / investigação computacional</p><h1>CERNE</h1><div class="case-deck"><h2>Aprender observando o software.</h2><p>Do conceito ao experimento; do código à evidência. Uma plataforma local de formação em Gameplay Engineering com C++ e Unreal Engine, construída para tornar o comportamento do software observável e verificável.</p></div>
 <figure class="case-cover"><img src="../../assets/cerne/aos-soa.webp" width="1440" height="1000" alt="Memory Workbench do Cerne: layout AoS, 64 entidades e campos de vida destacados em um mapa de linhas de memória." fetchpriority="high" decoding="async"><figcaption>Fig. 01 — AoS × SoA, captura histórica da Fase 2 (<code>fb3d0a8</code>, 03/12/2026, Apple M5). O mapa é calculado pelo modelo: os bytes desenhados não são uma leitura da cache física. <a href="../../assets/cerne/aos-soa.webp">Abrir em tamanho real</a> · <a href="#fonte-imagens">origem e contexto [10]</a>.</figcaption></figure>

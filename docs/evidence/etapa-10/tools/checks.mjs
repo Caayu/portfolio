@@ -46,7 +46,10 @@ try {
  for(const link of links) {
   if(targets.length<7&&link.includes('/en/')&&!targets.some(f=>new URL(link).pathname.endsWith('/en/'+f.replace(/index.html$/,''))))continue;
   const u=new URL(link),response=await fetch(u.origin+u.pathname);assert.equal(response.status,200,link);
-  if(u.hash){const html=await response.text();assert(html.includes(`id="${decodeURIComponent(u.hash.slice(1))}"`),link);}
+  if(u.hash){const html=await response.text(),id=decodeURIComponent(u.hash.slice(1));
+   if(u.pathname.endsWith('.md'))assert([...html.matchAll(/^#+ (.+)$/gm)].some(m=>m[1].toLowerCase().replace(/[^\p{L}\p{N} _-]/gu,'').replaceAll(' ','-')===id),link);
+   else assert(html.includes(`id="${id}"`),link);
+  }
   result.links.push({url:link,status:response.status});
  }
  for(const file of targets){
